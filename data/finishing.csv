@@ -1,0 +1,162 @@
+player,player_id,team,team_id,league,league_id,season,goals,expected_goals,difference,model_version,data_to
+Kylian Mbappé,kylian-mbappe,Real Madrid,real-madrid,LaLiga,laliga,2026,17,14.9,2.1,shots-1,2026-12-21
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,2026,24,13.3,10.7,shots-1,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,2026,12,9.0,3.0,shots-1,2026-12-21
+Ante Budimir,ante-budimir,Osasuna,osasuna,LaLiga,laliga,2026,10,9.0,1.0,shots-1,2026-12-21
+Yassir Zabiri,yassir-zabiri,Racing de Santander,racing-santander,LaLiga,laliga,2026,13,8.2,4.8,shots-1,2026-12-21
+Toni Martínez,toni-martinez,Deportivo Alavés,alaves,LaLiga,laliga,2026,6,7.8,-1.8,shots-1,2026-12-21
+Roberto Fernández,roberto-fernandez,Espanyol,espanyol,LaLiga,laliga,2026,9,7.1,1.9,shots-1,2026-12-21
+Georges Mikautadze,georges-mikautadze,Villarreal,villarreal,LaLiga,laliga,2026,8,6.9,1.1,shots-1,2026-12-21
+Lucas Boyé,lucas-boye,Deportivo Alavés,alaves,LaLiga,laliga,2026,8,5.8,2.2,shots-1,2026-12-21
+Orri Óskarsson,orri-oskarsson,Real Sociedad,real-sociedad,LaLiga,laliga,2026,4,5.7,-1.7,shots-1,2026-12-21
+Roger Brugué,roger-brugue,Levante,levante,LaLiga,laliga,2026,5,5.2,-0.2,shots-1,2026-12-21
+Karim Adeyemi,karim-adeyemi,FC Barcelona,barcelona,LaLiga,laliga,2026,3,5.1,-2.1,shots-1,2026-12-21
+Álex Grimaldo,alex-grimaldo,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026,8,5.1,2.9,shots-1,2026-12-21
+Mikel Oyarzabal,mikel-oyarzabal,Real Sociedad,real-sociedad,LaLiga,laliga,2026,4,5.1,-1.1,shots-1,2026-12-21
+Arda Güler,arda-guler,Real Madrid,real-madrid,LaLiga,laliga,2026,5,4.9,0.1,shots-1,2026-12-21
+Álex Berenguer,alex-berenguer,Athletic Club,athletic-club,LaLiga,laliga,2026,6,4.7,1.3,shots-1,2026-12-21
+Sergio Camello,sergio-camello,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026,7,4.7,2.3,shots-1,2026-12-21
+Iñaki Williams,inaki-williams,Athletic Club,athletic-club,LaLiga,laliga,2026,3,4.7,-1.7,shots-1,2026-12-21
+Adrián Niño,adrian-nino,Málaga,malaga,LaLiga,laliga,2026,9,4.5,4.5,shots-1,2026-12-21
+Iván Romero,ivan-romero,Levante,levante,LaLiga,laliga,2026,4,4.5,-0.5,shots-1,2026-12-21
+Arnaut Danjuma,arnaut-danjuma,Valencia,valencia,LaLiga,laliga,2026,3,4.5,-1.5,shots-1,2026-12-21
+Fermín López,fermin-lopez,FC Barcelona,barcelona,LaLiga,laliga,2026,10,4.4,5.6,shots-1,2026-12-21
+Fer Niño,fer-nino,Elche,elche,LaLiga,laliga,2026,6,4.3,1.7,shots-1,2026-12-21
+Jude Bellingham,jude-bellingham,Real Madrid,real-madrid,LaLiga,laliga,2026,6,4.3,1.7,shots-1,2026-12-21
+Anthony Gordon,anthony-gordon,FC Barcelona,barcelona,LaLiga,laliga,2026,3,4.2,-1.2,shots-1,2026-12-21
+Chupe,chupe,Málaga,malaga,LaLiga,laliga,2026,1,4.2,-3.2,shots-1,2026-12-21
+Nico Williams,nico-williams,Athletic Club,athletic-club,LaLiga,laliga,2026,4,4.2,-0.2,shots-1,2026-12-21
+Pierre Aubameyang,pierre-aubameyang,Deportivo de A Coruña,deportivo,LaLiga,laliga,2026,7,4.1,2.9,shots-1,2026-12-21
+Oihan Sancet,oihan-sancet,Athletic Club,athletic-club,LaLiga,laliga,2026,3,4.1,-1.1,shots-1,2026-12-21
+Pablo Durán,pablo-duran,Celta de Vigo,celta,LaLiga,laliga,2026,3,4.0,-1.0,shots-1,2026-12-21
+Kylian Mbappé,kylian-mbappe,Real Madrid,real-madrid,LaLiga,laliga,2025,25,20.6,4.4,shots-1,2026-12-21
+Vedat Muriqi,vedat-muriqi-mallorca,Mallorca,mallorca,LaLiga,laliga,2025,23,18.9,4.1,shots-1,2026-12-21
+Ante Budimir,ante-budimir,Osasuna,osasuna,LaLiga,laliga,2025,17,17.8,-0.8,shots-1,2026-12-21
+Mikel Oyarzabal,mikel-oyarzabal,Real Sociedad,real-sociedad,LaLiga,laliga,2025,15,13.5,1.5,shots-1,2026-12-21
+Vinícius Júnior,vinicius-junior,Real Madrid,real-madrid,LaLiga,laliga,2025,16,12.8,3.2,shots-1,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,2025,16,12.2,3.8,shots-1,2026-12-21
+Cucho Hernández,cucho-hernandez,Real Betis,real-betis,LaLiga,laliga,2025,11,11.4,-0.4,shots-1,2026-12-21
+Georges Mikautadze,georges-mikautadze,Villarreal,villarreal,LaLiga,laliga,2025,13,11.2,1.8,shots-1,2026-12-21
+Robert Lewandowski,robert-lewandowski,FC Barcelona,barcelona,LaLiga,laliga,2025,14,10.8,3.2,shots-1,2026-12-21
+Jorge De Frutos,jorge-de-frutos,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2025,10,10.5,-0.5,shots-1,2026-12-21
+Gorka Guruzeta,gorka-guruzeta,Athletic Club,athletic-club,LaLiga,laliga,2025,10,10.4,-0.4,shots-1,2026-12-21
+Ferran Torres,ferran-torres,FC Barcelona,barcelona,LaLiga,laliga,2025,16,10.2,5.8,shots-1,2026-12-21
+Toni Martínez,toni-martinez,Deportivo Alavés,alaves,LaLiga,laliga,2025,14,10.0,4.0,shots-1,2026-12-21
+Lucas Boyé,lucas-boye,Deportivo Alavés,alaves,LaLiga,laliga,2025,11,9.9,1.1,shots-1,2026-12-21
+Borja Iglesias,borja-iglesias,Celta de Vigo,celta,LaLiga,laliga,2025,14,9.4,4.6,shots-1,2026-12-21
+Álvaro Rodríguez,alvaro-rodriguez-elche,Elche,elche,LaLiga,laliga,2025,7,9.4,-2.4,shots-1,2026-12-21
+Antony,antony,Real Betis,real-betis,LaLiga,laliga,2025,8,9.3,-1.3,shots-1,2026-12-21
+André Silva,andre-silva-elche,Elche,elche,LaLiga,laliga,2025,10,9.3,0.7,shots-1,2026-12-21
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,2025,13,8.7,4.3,shots-1,2026-12-21
+Abde Ezzalzouli,abde-ezzalzouli,Real Betis,real-betis,LaLiga,laliga,2025,10,8.5,1.5,shots-1,2026-12-21
+Akor Adams,akor-adams,Sevilla,sevilla,LaLiga,laliga,2025,10,8.5,1.5,shots-1,2026-12-21
+Enrique García,enrique-garcia,Espanyol,espanyol,LaLiga,laliga,2025,8,8.2,-0.2,shots-1,2026-12-21
+Julián Álvarez,julian-alvarez,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,8,8.2,-0.2,shots-1,2026-12-21
+Alexander Sørloth,alexander-sorloth,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,13,8.1,4.9,shots-1,2026-12-21
+Iván Romero,ivan-romero,Levante,levante,LaLiga,laliga,2025,7,8.0,-1.0,shots-1,2026-12-21
+Roberto Fernández,roberto-fernandez,Espanyol,espanyol,LaLiga,laliga,2025,7,7.7,-0.7,shots-1,2026-12-21
+Mauro Arambarri,mauro-arambarri,Getafe,getafe,LaLiga,laliga,2025,6,7.7,-1.7,shots-1,2026-12-21
+Carlos Espí,carlos-espi,Levante,levante,LaLiga,laliga,2025,11,7.7,3.3,shots-1,2026-12-21
+Nicolas Pépé,nicolas-pepe,Villarreal,villarreal,LaLiga,laliga,2025,8,7.5,0.5,shots-1,2026-12-21
+Vladyslav Vanat,vladyslav-vanat,Girona,girona,LaLiga,laliga,2025,9,7.5,1.5,shots-1,2026-12-21
+Federico Viñas,federico-vinas,Real Oviedo,oviedo,LaLiga,laliga,2025,9,7.4,1.6,shots-1,2026-12-21
+Marcus Rashford,marcus-rashford,FC Barcelona,barcelona,LaLiga,laliga,2025,8,7.1,0.9,shots-1,2026-12-21
+Hugo Duro,hugo-duro,Valencia,valencia,LaLiga,laliga,2025,10,7.0,3.0,shots-1,2026-12-21
+Gerard Moreno,gerard-moreno,Villarreal,villarreal,LaLiga,laliga,2025,10,6.9,3.1,shots-1,2026-12-21
+Jude Bellingham,jude-bellingham,Real Madrid,real-madrid,LaLiga,laliga,2025,6,6.9,-0.9,shots-1,2026-12-21
+Pere Milla,pere-milla,Espanyol,espanyol,LaLiga,laliga,2025,7,6.8,0.2,shots-1,2026-12-21
+Fermín López,fermin-lopez,FC Barcelona,barcelona,LaLiga,laliga,2025,6,6.8,-0.8,shots-1,2026-12-21
+Iñaki Williams,inaki-williams,Athletic Club,athletic-club,LaLiga,laliga,2025,3,6.7,-3.7,shots-1,2026-12-21
+Ilyas Chaira,ilyas-chaira,Real Oviedo,oviedo,LaLiga,laliga,2025,6,6.7,-0.7,shots-1,2026-12-21
+Largie Ramazani,largie-ramazani,Valencia,valencia,LaLiga,laliga,2025,6,6.6,-0.6,shots-1,2026-12-21
+Rafa Mir,rafa-mir,Elche,elche,LaLiga,laliga,2025,8,6.6,1.4,shots-1,2026-12-21
+Viktor Tsygankov,viktor-tsygankov,Girona,girona,LaLiga,laliga,2025,6,6.4,-0.4,shots-1,2026-12-21
+Dani Olmo,dani-olmo,FC Barcelona,barcelona,LaLiga,laliga,2025,7,6.4,0.6,shots-1,2026-12-21
+Oihan Sancet,oihan-sancet,Athletic Club,athletic-club,LaLiga,laliga,2025,4,6.2,-2.2,shots-1,2026-12-21
+Víctor Muñoz,victor-munoz,Osasuna,osasuna,LaLiga,laliga,2025,6,6.0,-0.0,shots-1,2026-12-21
+Antoine Griezmann,antoine-griezmann,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,7,6.0,1.0,shots-1,2026-12-21
+Etta Eyong,etta-eyong,Levante,levante,LaLiga,laliga,2025,6,5.8,0.2,shots-1,2026-12-21
+Alberto Moleiro,alberto-moleiro,Villarreal,villarreal,LaLiga,laliga,2025,10,5.7,4.3,shots-1,2026-12-21
+Álvaro García,alvaro-garcia,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2025,4,5.7,-1.7,shots-1,2026-12-21
+Isi Palazón,isi-palazon,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2025,3,5.5,-2.5,shots-1,2026-12-21
+Nico Williams,nico-williams,Athletic Club,athletic-club,LaLiga,laliga,2025,6,5.4,0.6,shots-1,2026-12-21
+Mateo Joseph,mateo-joseph,Mallorca,mallorca,LaLiga,laliga,2025,2,5.3,-3.3,shots-1,2026-12-21
+Raúl García,raul-garcia,Osasuna,osasuna,LaLiga,laliga,2025,7,5.1,1.9,shots-1,2026-12-21
+Brais Méndez,brais-mendez,Real Sociedad,real-sociedad,LaLiga,laliga,2025,6,5.1,0.9,shots-1,2026-12-21
+Ferran Jutglà,ferran-jutgla,Celta de Vigo,celta,LaLiga,laliga,2025,9,5.0,4.0,shots-1,2026-12-21
+Adrián De la Fuente,adrian-de-la-fuente,Levante,levante,LaLiga,laliga,2025,3,4.8,-1.8,shots-1,2026-12-21
+Isaac Romero,isaac-romero,Sevilla,sevilla,LaLiga,laliga,2025,4,4.8,-0.8,shots-1,2026-12-21
+Arnaut Danjuma,arnaut-danjuma,Valencia,valencia,LaLiga,laliga,2025,3,4.8,-1.8,shots-1,2026-12-21
+Pablo Ibáñez,pablo-ibanez,Deportivo Alavés,alaves,LaLiga,laliga,2025,1,4.8,-3.8,shots-1,2026-12-21
+Cristhian Stuani,cristhian-stuani,Girona,girona,LaLiga,laliga,2025,5,4.7,0.3,shots-1,2026-12-21
+Santi Comesaña,santi-comesana,Villarreal,villarreal,LaLiga,laliga,2025,3,4.6,-1.6,shots-1,2026-12-21
+Joel Roca,joel-roca,Girona,girona,LaLiga,laliga,2025,3,4.6,-1.6,shots-1,2026-12-21
+Pablo Fornals,pablo-fornals,Real Betis,real-betis,LaLiga,laliga,2025,9,4.5,4.5,shots-1,2026-12-21
+Pape Gueye,pape-gueye,Villarreal,villarreal,LaLiga,laliga,2025,5,4.4,0.6,shots-1,2026-12-21
+Nicolas Gonzalez,nicolas-gonzalez,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,5,4.4,0.6,shots-1,2026-12-21
+Rubén Vargas,ruben-vargas,Sevilla,sevilla,LaLiga,laliga,2025,3,4.4,-1.4,shots-1,2026-12-21
+Orri Óskarsson,orri-oskarsson,Real Sociedad,real-sociedad,LaLiga,laliga,2025,9,4.4,4.6,shots-1,2026-12-21
+Arda Güler,arda-guler,Real Madrid,real-madrid,LaLiga,laliga,2025,4,4.2,-0.2,shots-1,2026-12-21
+Giuliano Simeone,giuliano-simeone,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,4,4.1,-0.1,shots-1,2026-12-21
+Azzedine Ounahi,azzedine-ounahi,Girona,girona,LaLiga,laliga,2025,5,4.1,0.9,shots-1,2026-12-21
+Iago Aspas,iago-aspas,Celta de Vigo,celta,LaLiga,laliga,2025,5,4.1,0.9,shots-1,2026-12-21
+Robert Lewandowski,robert-lewandowski,FC Barcelona,barcelona,LaLiga,laliga,2024,27,22.9,4.1,shots-1,2026-12-21
+Kylian Mbappé,kylian-mbappe,Real Madrid,real-madrid,LaLiga,laliga,2024,31,22.5,8.5,shots-1,2026-12-21
+Ante Budimir,ante-budimir,Osasuna,osasuna,LaLiga,laliga,2024,21,19.5,1.5,shots-1,2026-12-21
+Alexander Sørloth,alexander-sorloth,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,20,12.7,7.3,shots-1,2026-12-21
+Julián Álvarez,julian-alvarez,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,17,12.2,4.8,shots-1,2026-12-21
+Thierno Barry,thierno-barry,Villarreal,villarreal,LaLiga,laliga,2024,11,12.1,-1.1,shots-1,2026-12-21
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,2024,18,11.3,6.7,shots-1,2026-12-21
+Vinícius Júnior,vinicius-junior,Real Madrid,real-madrid,LaLiga,laliga,2024,11,10.3,0.7,shots-1,2026-12-21
+Jude Bellingham,jude-bellingham,Real Madrid,real-madrid,LaLiga,laliga,2024,9,10.3,-1.3,shots-1,2026-12-21
+Javi Puado,javi-puado,Espanyol,espanyol,LaLiga,laliga,2024,12,9.6,2.4,shots-1,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,2024,9,9.5,-0.5,shots-1,2026-12-21
+Ayoze Pérez,ayoze-perez,Villarreal,villarreal,LaLiga,laliga,2024,19,9.3,9.7,shots-1,2026-12-21
+Enrique García,enrique-garcia,Deportivo Alavés,alaves,LaLiga,laliga,2024,13,9.2,3.8,shots-1,2026-12-21
+Mikel Oyarzabal,mikel-oyarzabal,Real Sociedad,real-sociedad,LaLiga,laliga,2024,9,8.9,0.1,shots-1,2026-12-21
+Dodi Lukébakio,dodi-lukebakio,Sevilla,sevilla,LaLiga,laliga,2024,11,8.8,2.2,shots-1,2026-12-21
+Vedat Muriqi,vedat-muriqi-mallorca,Mallorca,mallorca,LaLiga,laliga,2024,7,8.8,-1.8,shots-1,2026-12-21
+Cristhian Stuani,cristhian-stuani,Girona,girona,LaLiga,laliga,2024,11,8.7,2.3,shots-1,2026-12-21
+Iago Aspas,iago-aspas,Celta de Vigo,celta,LaLiga,laliga,2024,10,8.1,1.9,shots-1,2026-12-21
+Mauro Arambarri,mauro-arambarri,Getafe,getafe,LaLiga,laliga,2024,10,8.1,1.9,shots-1,2026-12-21
+Oihan Sancet,oihan-sancet,Athletic Club,athletic-club,LaLiga,laliga,2024,15,8.0,7.0,shots-1,2026-12-21
+Isco,isco,Real Betis,real-betis,LaLiga,laliga,2024,9,7.9,1.1,shots-1,2026-12-21
+Dani Raba,dani-raba,Leganés,leganes,LaLiga,laliga,2024,8,7.6,0.4,shots-1,2026-12-21
+Borja Iglesias,borja-iglesias,Celta de Vigo,celta,LaLiga,laliga,2024,11,7.4,3.6,shots-1,2026-12-21
+Fábio Silva,fabio-silva,Las Palmas,las-palmas,LaLiga,laliga,2024,10,7.4,2.6,shots-1,2026-12-21
+Hugo Duro,hugo-duro,Valencia,valencia,LaLiga,laliga,2024,11,7.3,3.7,shots-1,2026-12-21
+Abde Ezzalzouli,abde-ezzalzouli,Real Betis,real-betis,LaLiga,laliga,2024,2,7.2,-5.2,shots-1,2026-12-21
+Iñaki Williams,inaki-williams,Athletic Club,athletic-club,LaLiga,laliga,2024,6,7.2,-1.2,shots-1,2026-12-21
+Antoine Griezmann,antoine-griezmann,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,8,7.0,1.0,shots-1,2026-12-21
+Álex Baena,alex-baena,Villarreal,villarreal,LaLiga,laliga,2024,7,6.8,0.2,shots-1,2026-12-21
+Álvaro García,alvaro-garcia,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2024,4,6.6,-2.6,shots-1,2026-12-21
+Cyle Larin,cyle-larin,Mallorca,mallorca,LaLiga,laliga,2024,7,6.5,0.5,shots-1,2026-12-21
+Ferran Torres,ferran-torres,FC Barcelona,barcelona,LaLiga,laliga,2024,10,6.3,3.7,shots-1,2026-12-21
+Isaac Romero,isaac-romero,Sevilla,sevilla,LaLiga,laliga,2024,4,6.2,-2.2,shots-1,2026-12-21
+Gorka Guruzeta,gorka-guruzeta,Athletic Club,athletic-club,LaLiga,laliga,2024,7,5.8,1.2,shots-1,2026-12-21
+Álex Berenguer,alex-berenguer,Athletic Club,athletic-club,LaLiga,laliga,2024,6,5.6,0.4,shots-1,2026-12-21
+Orri Óskarsson,orri-oskarsson,Real Sociedad,real-sociedad,LaLiga,laliga,2024,3,5.4,-2.4,shots-1,2026-12-21
+Jorge De Frutos,jorge-de-frutos,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2024,6,5.2,0.8,shots-1,2026-12-21
+Alberto Moleiro,alberto-moleiro,Las Palmas,las-palmas,LaLiga,laliga,2024,6,5.0,1.0,shots-1,2026-12-21
+Diego López,diego-lopez-valencia,Valencia,valencia,LaLiga,laliga,2024,8,4.9,3.1,shots-1,2026-12-21
+Giovani Lo Celso,giovani-lo-celso,Real Betis,real-betis,LaLiga,laliga,2024,8,4.8,3.2,shots-1,2026-12-21
+Samuel Lino,samuel-lino,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,3,4.7,-1.7,shots-1,2026-12-21
+Aimar Oroz,aimar-oroz,Osasuna,osasuna,LaLiga,laliga,2024,5,4.7,0.3,shots-1,2026-12-21
+Mamadou Sylla,mamadou-sylla,Real Valladolid,valladolid,LaLiga,laliga,2024,5,4.7,0.3,shots-1,2026-12-21
+Vitor Roque,vitor-roque,Real Betis,real-betis,LaLiga,laliga,2024,4,4.7,-0.7,shots-1,2026-12-21
+Dani Olmo,dani-olmo,FC Barcelona,barcelona,LaLiga,laliga,2024,10,4.6,5.4,shots-1,2026-12-21
+Miguel De La Fuente,miguel-de-la-fuente,Leganés,leganes,LaLiga,laliga,2024,1,4.5,-3.5,shots-1,2026-12-21
+Rodrygo,rodrygo,Real Madrid,real-madrid,LaLiga,laliga,2024,6,4.5,1.5,shots-1,2026-12-21
+Santi Comesaña,santi-comesana,Villarreal,villarreal,LaLiga,laliga,2024,4,4.4,-0.4,shots-1,2026-12-21
+Nico Williams,nico-williams,Athletic Club,athletic-club,LaLiga,laliga,2024,5,4.4,0.6,shots-1,2026-12-21
+Nicolas Pépé,nicolas-pepe,Villarreal,villarreal,LaLiga,laliga,2024,3,4.2,-1.2,shots-1,2026-12-21
+Florian Lejeune,florian-lejeune,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2024,2,4.2,-2.2,shots-1,2026-12-21
+Pape Gueye,pape-gueye,Villarreal,villarreal,LaLiga,laliga,2024,4,4.2,-0.2,shots-1,2026-12-21
+Juan Latasa,juan-latasa,Real Valladolid,valladolid,LaLiga,laliga,2024,3,4.2,-1.2,shots-1,2026-12-21
+Sandro Ramírez,sandro-ramirez,Las Palmas,las-palmas,LaLiga,laliga,2024,9,4.2,4.8,shots-1,2026-12-21
+Oliver McBurnie,oliver-mcburnie,Las Palmas,las-palmas,LaLiga,laliga,2024,3,4.2,-1.2,shots-1,2026-12-21
+Brahim Díaz,brahim-diaz,Real Madrid,real-madrid,LaLiga,laliga,2024,4,4.2,-0.2,shots-1,2026-12-21
+Gerard Moreno,gerard-moreno,Villarreal,villarreal,LaLiga,laliga,2024,3,4.1,-1.1,shots-1,2026-12-21
+Ángel Correa,angel-correa,Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,4,4.1,-0.1,shots-1,2026-12-21
+Joan Jordán,joan-jordan,Deportivo Alavés,alaves,LaLiga,laliga,2024,5,4.0,1.0,shots-1,2026-12-21
+Isi Palazón,isi-palazon,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2024,4,4.0,-0.0,shots-1,2026-12-21

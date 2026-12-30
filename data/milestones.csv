@@ -1,0 +1,39 @@
+name,name_id,team,team_id,league,league_id,what,count,milestone,to_go,reached_on,since_season,data_to
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,goals,24,25,1,,2026,2026-12-21
+Real Madrid,real-madrid,Real Madrid,real-madrid,LaLiga,laliga,goals,2781,2750,0,2026-09-15,1993,2026-12-21
+Deportivo,deportivo,Deportivo de A Coruña,deportivo,LaLiga,laliga,matches,899,900,1,,1993,2026-12-21
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,goals,24,20,0,2026-12-05,2026,2026-12-21
+Atlético,atletico-madrid,Atlético de Madrid,atletico-madrid,LaLiga,laliga,matches,1204,1200,0,2026-11-28,1993,2026-12-21
+Atlético,atletico-madrid,Atlético de Madrid,atletico-madrid,LaLiga,laliga,wins,600,600,0,2026-12-20,1993,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,assists,11,10,0,2026-11-29,2026,2026-12-21
+Villarreal,villarreal,Villarreal,villarreal,LaLiga,laliga,matches,1005,1000,0,2026-11-08,1993,2026-12-21
+Yassir Zabiri,yassir-zabiri,Racing de Santander,racing-santander,LaLiga,laliga,goals,13,15,2,,2026,2026-12-21
+Betis,real-betis,Real Betis,real-betis,LaLiga,laliga,wins,397,400,3,,1993,2026-12-21
+Kylian Mbappé,kylian-mbappe,Real Madrid,real-madrid,LaLiga,laliga,goals,17,15,0,2026-12-13,2026,2026-12-21
+Getafe,getafe,Getafe,getafe,LaLiga,laliga,matches,815,800,0,2026-08-23,1993,2026-12-21
+Adrián Niño,adrian-nino,Málaga,malaga,LaLiga,laliga,goals,9,10,1,,2026,2026-12-21
+Roberto Fernández,roberto-fernandez,Espanyol,espanyol,LaLiga,laliga,goals,9,10,1,,2026,2026-12-21
+Racing,racing-santander,Racing de Santander,racing-santander,LaLiga,laliga,matches,709,700,0,2026-10-11,1993,2026-12-21
+Rayo,rayo-vallecano,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,matches,709,700,0,2026-10-19,1993,2026-12-21
+Lucas Boyé,lucas-boye,Deportivo Alavés,alaves,LaLiga,laliga,goals,8,10,2,,2026,2026-12-21
+Álex Grimaldo,alex-grimaldo,Atlético de Madrid,atletico-madrid,LaLiga,laliga,goals,8,10,2,,2026,2026-12-21
+Georges Mikautadze,georges-mikautadze,Villarreal,villarreal,LaLiga,laliga,goals,8,10,2,,2026,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,goals,12,10,0,2026-10-31,2026,2026-12-21
+Yassir Zabiri,yassir-zabiri,Racing de Santander,racing-santander,LaLiga,laliga,goals,13,10,0,2026-11-22,2026,2026-12-21
+Ante Budimir,ante-budimir,Osasuna,osasuna,LaLiga,laliga,goals,10,10,0,2026-12-06,2026,2026-12-21
+Fermín López,fermin-lopez,FC Barcelona,barcelona,LaLiga,laliga,goals,10,10,0,2026-12-12,2026,2026-12-21
+Las Palmas,las-palmas,Las Palmas,las-palmas,Segunda,segunda,matches,896,900,4,,1996,2026-12-21
+Córdoba,cordoba,Córdoba,cordoba,Segunda,segunda,matches,816,800,0,2026-08-30,1996,2026-12-21
+Israel Suero,israel-suero,Castellón,castellon,Segunda,segunda,goals,9,10,1,,2026,2026-12-21
+Miguel De La Fuente,miguel-de-la-fuente,Almería,almeria,Segunda,segunda,goals,9,10,1,,2026,2026-12-21
+Enric Gallego,enric-gallego,Tenerife,tenerife,Segunda,segunda,goals,9,10,1,,2026,2026-12-21
+Sabadell,sabadell,Sabadell,sabadell,Segunda,segunda,goals,249,250,1,,1996,2026-12-21
+Valladolid,valladolid,Real Valladolid,valladolid,Segunda,segunda,goals,744,750,6,,1996,2026-12-21
+Adrián Arnu,adrian-arnu,Real Valladolid,valladolid,Segunda,segunda,goals,10,10,0,2026-12-19,2026,2026-12-21
+Álvaro Marín,alvaro-marin,Celta Fortuna,celta-fortuna,Segunda,segunda,goals,10,10,0,2026-12-21,2026,2026-12-21
+Diego Percan,diego-percan,Córdoba,cordoba,Segunda,segunda,goals,10,10,0,2026-12-19,2026,2026-12-21
+Mallorca,mallorca,Mallorca,mallorca,Segunda,segunda,matches,308,300,0,2026-10-24,1996,2026-12-21
+Burgos,burgos,Burgos,burgos,Segunda,segunda,wins,101,100,0,2026-12-07,1996,2026-12-21
+Burgos,burgos,Burgos,burgos,Segunda,segunda,goals,274,250,0,2026-08-31,1996,2026-12-21
+Sanse,real-sociedad-b,Real Sociedad B,real-sociedad-b,Segunda,segunda,matches,103,100,0,2026-11-28,1996,2026-12-21
+Eldense,eldense,Eldense,eldense,Segunda,segunda,matches,103,100,0,2026-11-28,1996,2026-12-21

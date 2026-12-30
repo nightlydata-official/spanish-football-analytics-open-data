@@ -1,0 +1,46 @@
+{
+ "title": "Spanish Football Analytics Open Data (Chutazo)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly analytics for Spanish football: club ratings since 1993, match and season models with their track record, our own expected goals, goal timing, comebacks, scorers whose goals moved points, streaks, head-to-head balance and more than thirty seasons of league history. LaLiga since 1993/94, Segunda since 1996/97. Rebuilt every week by <a href=\"https://chutazo.com\">Chutazo</a>.</p>",
+ "creators": [
+  {
+   "name": "Chutazo",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.30",
+ "keywords": [
+  "football",
+  "soccer",
+  "laliga",
+  "segunda division",
+  "spain",
+  "sports analytics",
+  "tabular",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://chutazo.com",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/spanish-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/spanish-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/spanish-football-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

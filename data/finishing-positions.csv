@@ -1,0 +1,362 @@
+team,team_id,league,league_id,position,probability,model_version,data_to
+AD Ceuta,ceuta,Segunda,segunda,17,0.0024,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,18,0.0049,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,19,0.0147,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,20,0.0431,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,21,0.1297,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,22,0.8036,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,5,0.002,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,6,0.0039,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,7,0.0095,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,8,0.0135,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,9,0.0199,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,10,0.0262,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,11,0.0419,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,12,0.0559,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,13,0.0683,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,14,0.091,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,15,0.1003,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,16,0.1165,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,17,0.1298,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,18,0.122,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,19,0.0981,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,20,0.0637,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,21,0.0311,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,22,0.005,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,1,0.0911,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2,0.3649,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,3,0.1971,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,4,0.1286,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,5,0.0806,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,6,0.0498,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,7,0.0322,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,8,0.0229,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,9,0.0135,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,10,0.0085,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,11,0.0054,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,12,0.0029,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,13,0.0015,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,1,0.0038,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2,0.0382,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,3,0.0746,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,4,0.0972,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,5,0.1115,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,6,0.1185,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,7,0.1112,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,8,0.0989,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,9,0.0911,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,10,0.0724,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,11,0.0527,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,12,0.0479,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,13,0.0307,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,14,0.0202,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,15,0.0143,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,16,0.0097,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,17,0.0051,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,18,0.0013,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,1,0.8394,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2,0.1112,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,3,0.0325,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,4,0.0099,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,5,0.005,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,6,0.0015,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,9,0.0011,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,10,0.0016,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,11,0.0035,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,12,0.0057,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,13,0.0105,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,14,0.0184,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,15,0.0317,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,16,0.0462,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,17,0.0712,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,18,0.1102,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,19,0.1717,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,20,0.2307,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,21,0.2408,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,22,0.0556,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,10,0.0016,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,11,0.0022,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,12,0.0037,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,13,0.0079,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,14,0.0129,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,15,0.0207,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,16,0.0339,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,17,0.0555,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,18,0.0974,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,19,0.158,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,20,0.2212,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,21,0.3043,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,22,0.0797,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,1,0.003,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2,0.0277,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,3,0.0561,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,4,0.0773,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,5,0.0973,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,6,0.1095,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,7,0.1103,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,8,0.1039,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,9,0.0973,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,10,0.0754,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,11,0.0665,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,12,0.0544,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,13,0.044,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,14,0.0305,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,15,0.0214,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,16,0.0125,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,17,0.0072,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,18,0.0041,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1,0.009,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2,0.0843,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,3,0.1294,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,4,0.1419,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,5,0.1387,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,6,0.1212,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,7,0.1074,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,8,0.0796,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,9,0.058,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,10,0.0443,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,11,0.0312,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,12,0.0227,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,13,0.0151,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,14,0.0084,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,15,0.0044,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,16,0.0024,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,17,0.0012,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,3,0.0012,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,4,0.0032,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,5,0.009,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,6,0.0126,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,7,0.0199,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,8,0.029,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,9,0.0425,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,10,0.055,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,11,0.0701,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,12,0.0791,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,13,0.092,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,14,0.0999,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,15,0.113,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,16,0.1063,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,17,0.0975,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,18,0.0773,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,19,0.0529,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,20,0.0262,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,21,0.0119,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,3,0.0022,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,4,0.0049,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,5,0.0109,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,6,0.017,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,7,0.0207,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,8,0.033,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,9,0.0441,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,10,0.0569,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,11,0.0733,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,12,0.0851,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,13,0.0998,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,14,0.1046,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,15,0.1055,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,16,0.0979,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,17,0.0899,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,18,0.0691,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,19,0.0473,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,20,0.0284,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,21,0.008,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,22,0.0011,match-1,2026-12-21
+Girona,girona,Segunda,segunda,1,0.0213,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2,0.1493,match-1,2026-12-21
+Girona,girona,Segunda,segunda,3,0.1798,match-1,2026-12-21
+Girona,girona,Segunda,segunda,4,0.1687,match-1,2026-12-21
+Girona,girona,Segunda,segunda,5,0.1375,match-1,2026-12-21
+Girona,girona,Segunda,segunda,6,0.1031,match-1,2026-12-21
+Girona,girona,Segunda,segunda,7,0.0739,match-1,2026-12-21
+Girona,girona,Segunda,segunda,8,0.0533,match-1,2026-12-21
+Girona,girona,Segunda,segunda,9,0.0385,match-1,2026-12-21
+Girona,girona,Segunda,segunda,10,0.0275,match-1,2026-12-21
+Girona,girona,Segunda,segunda,11,0.0189,match-1,2026-12-21
+Girona,girona,Segunda,segunda,12,0.0123,match-1,2026-12-21
+Girona,girona,Segunda,segunda,13,0.007,match-1,2026-12-21
+Girona,girona,Segunda,segunda,14,0.0046,match-1,2026-12-21
+Girona,girona,Segunda,segunda,15,0.0018,match-1,2026-12-21
+Girona,girona,Segunda,segunda,16,0.0014,match-1,2026-12-21
+Girona,girona,Segunda,segunda,17,0.001,match-1,2026-12-21
+Granada,granada,Segunda,segunda,1,0.002,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2,0.0275,match-1,2026-12-21
+Granada,granada,Segunda,segunda,3,0.0512,match-1,2026-12-21
+Granada,granada,Segunda,segunda,4,0.073,match-1,2026-12-21
+Granada,granada,Segunda,segunda,5,0.0926,match-1,2026-12-21
+Granada,granada,Segunda,segunda,6,0.1001,match-1,2026-12-21
+Granada,granada,Segunda,segunda,7,0.1131,match-1,2026-12-21
+Granada,granada,Segunda,segunda,8,0.1086,match-1,2026-12-21
+Granada,granada,Segunda,segunda,9,0.098,match-1,2026-12-21
+Granada,granada,Segunda,segunda,10,0.0833,match-1,2026-12-21
+Granada,granada,Segunda,segunda,11,0.0736,match-1,2026-12-21
+Granada,granada,Segunda,segunda,12,0.0567,match-1,2026-12-21
+Granada,granada,Segunda,segunda,13,0.038,match-1,2026-12-21
+Granada,granada,Segunda,segunda,14,0.0343,match-1,2026-12-21
+Granada,granada,Segunda,segunda,15,0.0197,match-1,2026-12-21
+Granada,granada,Segunda,segunda,16,0.0137,match-1,2026-12-21
+Granada,granada,Segunda,segunda,17,0.0092,match-1,2026-12-21
+Granada,granada,Segunda,segunda,18,0.0035,match-1,2026-12-21
+Granada,granada,Segunda,segunda,19,0.0014,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2,0.0116,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,3,0.0255,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,4,0.0482,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,5,0.0611,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,6,0.08,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,7,0.0894,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,8,0.1052,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,9,0.102,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,10,0.1023,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,11,0.0881,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,12,0.0781,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,13,0.0674,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,14,0.0491,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,15,0.0366,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,16,0.0258,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,17,0.0167,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,18,0.0071,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,19,0.0031,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,20,0.0011,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,5,0.001,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,6,0.0026,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,7,0.0035,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,8,0.0073,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,9,0.0119,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,10,0.016,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,11,0.0265,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,12,0.038,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,13,0.0548,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,14,0.0705,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,15,0.0869,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,16,0.1082,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,17,0.136,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,18,0.1482,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,19,0.1273,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,20,0.0987,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,21,0.0541,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,22,0.0078,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,1,0.0286,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2,0.169,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,3,0.2072,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,4,0.1656,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,5,0.1278,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,6,0.0958,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,7,0.0682,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,8,0.0504,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,9,0.0311,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,10,0.0239,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,11,0.0133,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,12,0.0096,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,13,0.0048,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,14,0.002,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,15,0.0016,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2,0.0055,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,3,0.0156,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,4,0.0281,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,5,0.0416,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,6,0.0602,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,7,0.0706,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,8,0.0842,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,9,0.0991,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,10,0.1038,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,11,0.1001,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,12,0.0897,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,13,0.0802,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,14,0.0706,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,15,0.0578,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,16,0.04,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,17,0.0234,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,18,0.0173,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,19,0.0074,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,20,0.0035,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,9,0.0015,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,10,0.0028,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,11,0.0048,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,12,0.0098,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,13,0.0134,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,14,0.027,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,15,0.0365,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,16,0.0582,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,17,0.0791,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,18,0.1277,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,19,0.1841,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,20,0.2151,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,21,0.1942,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,22,0.0446,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2,0.005,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,3,0.012,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,4,0.0227,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,5,0.0363,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,6,0.0518,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,7,0.0683,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,8,0.0796,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,9,0.0868,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,10,0.0998,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,11,0.1003,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,12,0.0926,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,13,0.0907,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,14,0.0748,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,15,0.0631,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,16,0.0494,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,17,0.0322,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,18,0.0191,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,19,0.0101,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,20,0.0037,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,21,0.0015,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,3,0.0016,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,4,0.0042,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,5,0.0081,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,6,0.0136,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,7,0.0186,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,8,0.0318,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,9,0.0406,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,10,0.0565,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,11,0.0711,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,12,0.0871,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,13,0.0967,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,14,0.104,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,15,0.1131,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,16,0.1059,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,17,0.0957,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,18,0.0718,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,19,0.0479,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,20,0.0234,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,21,0.0074,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2,0.0044,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,3,0.0121,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,4,0.0232,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,5,0.0342,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,6,0.0504,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,7,0.0692,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,8,0.0775,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,9,0.0963,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,10,0.098,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,11,0.0995,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,12,0.1012,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,13,0.0904,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,14,0.0752,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,15,0.059,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,16,0.0472,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,17,0.0341,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,18,0.0146,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,19,0.0093,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,20,0.0033,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,3,0.0011,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,4,0.0021,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,5,0.0048,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,6,0.008,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,7,0.0128,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,8,0.0197,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,9,0.0262,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,10,0.0441,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,11,0.057,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,12,0.0675,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,13,0.0868,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,14,0.1009,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,15,0.112,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,16,0.1233,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,17,0.1126,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,18,0.1036,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,19,0.0649,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,20,0.0367,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,21,0.0147,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,22,0.001,match-1,2026-12-21

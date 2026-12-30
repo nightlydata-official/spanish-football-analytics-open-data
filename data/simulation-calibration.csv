@@ -1,0 +1,56 @@
+league,league_id,target,band,cases,forecast_avg,observed,model_version,data_to
+LaLiga,laliga,all,0-2%,1005,0.2,0.2,match-1,2026-12-21
+LaLiga,laliga,all,2-10%,192,5.3,5.7,match-1,2026-12-21
+LaLiga,laliga,all,10-25%,144,16.3,18.8,match-1,2026-12-21
+LaLiga,laliga,all,25-50%,101,35.9,32.7,match-1,2026-12-21
+LaLiga,laliga,all,50-75%,62,61.6,56.5,match-1,2026-12-21
+LaLiga,laliga,all,75-90%,46,81.7,87.0,match-1,2026-12-21
+LaLiga,laliga,all,90-100%,70,97.6,97.1,match-1,2026-12-21
+LaLiga,laliga,top places,0-2%,293,0.3,0.0,match-1,2026-12-21
+LaLiga,laliga,top places,2-10%,73,5.1,5.5,match-1,2026-12-21
+LaLiga,laliga,top places,10-25%,50,16.0,8.0,match-1,2026-12-21
+LaLiga,laliga,top places,25-50%,26,38.6,38.5,match-1,2026-12-21
+LaLiga,laliga,top places,50-75%,20,61.7,75.0,match-1,2026-12-21
+LaLiga,laliga,top places,75-90%,23,82.5,91.3,match-1,2026-12-21
+LaLiga,laliga,top places,90-100%,55,98.4,98.2,match-1,2026-12-21
+LaLiga,laliga,relegation,0-2%,248,0.3,0.8,match-1,2026-12-21
+LaLiga,laliga,relegation,2-10%,97,5.4,6.2,match-1,2026-12-21
+LaLiga,laliga,relegation,10-25%,73,16.3,24.7,match-1,2026-12-21
+LaLiga,laliga,relegation,25-50%,66,35.0,31.8,match-1,2026-12-21
+LaLiga,laliga,relegation,50-75%,32,60.4,43.8,match-1,2026-12-21
+LaLiga,laliga,relegation,75-90%,14,80.5,78.6,match-1,2026-12-21
+LaLiga,laliga,relegation,90-100%,10,94.3,90.0,match-1,2026-12-21
+LaLiga,laliga,title,0-2%,464,0.1,0.0,match-1,2026-12-21
+LaLiga,laliga,title,2-10%,22,5.7,4.5,match-1,2026-12-21
+LaLiga,laliga,title,10-25%,21,17.0,23.8,match-1,2026-12-21
+LaLiga,laliga,title,25-50%,9,34.9,22.2,match-1,2026-12-21
+LaLiga,laliga,title,50-75%,10,65.3,60.0,match-1,2026-12-21
+LaLiga,laliga,title,75-90%,9,81.4,88.9,match-1,2026-12-21
+LaLiga,laliga,title,90-100%,5,96.0,100,match-1,2026-12-21
+Segunda,segunda,all,0-2%,1013,0.3,0.2,match-1,2026-12-21
+Segunda,segunda,all,2-10%,309,5.0,4.9,match-1,2026-12-21
+Segunda,segunda,all,10-25%,193,16.3,17.6,match-1,2026-12-21
+Segunda,segunda,all,25-50%,141,36.2,36.9,match-1,2026-12-21
+Segunda,segunda,all,50-75%,81,61.0,63.0,match-1,2026-12-21
+Segunda,segunda,all,75-90%,31,81.6,71.0,match-1,2026-12-21
+Segunda,segunda,all,90-100%,14,95.5,92.9,match-1,2026-12-21
+Segunda,segunda,top places,0-2%,368,0.4,0.5,match-1,2026-12-21
+Segunda,segunda,top places,2-10%,89,4.9,3.4,match-1,2026-12-21
+Segunda,segunda,top places,10-25%,60,15.4,16.7,match-1,2026-12-21
+Segunda,segunda,top places,25-50%,46,37.8,32.6,match-1,2026-12-21
+Segunda,segunda,top places,50-75%,19,61.3,73.7,match-1,2026-12-21
+Segunda,segunda,top places,75-90%,9,81.4,77.8,match-1,2026-12-21
+Segunda,segunda,top places,90-100%,3,92.9,100,match-1,2026-12-21
+Segunda,segunda,relegation,0-2%,208,0.4,0.0,match-1,2026-12-21
+Segunda,segunda,relegation,2-10%,135,5.0,4.4,match-1,2026-12-21
+Segunda,segunda,relegation,10-25%,97,16.6,18.6,match-1,2026-12-21
+Segunda,segunda,relegation,25-50%,70,35.6,40.0,match-1,2026-12-21
+Segunda,segunda,relegation,50-75%,54,61.4,61.1,match-1,2026-12-21
+Segunda,segunda,relegation,75-90%,19,81.8,68.4,match-1,2026-12-21
+Segunda,segunda,relegation,90-100%,11,96.2,90.9,match-1,2026-12-21
+Segunda,segunda,title,0-2%,437,0.2,0.0,match-1,2026-12-21
+Segunda,segunda,title,2-10%,85,4.9,7.1,match-1,2026-12-21
+Segunda,segunda,title,10-25%,36,16.9,16.7,match-1,2026-12-21
+Segunda,segunda,title,25-50%,25,35.0,36.0,match-1,2026-12-21
+Segunda,segunda,title,50-75%,8,57.8,50.0,match-1,2026-12-21
+Segunda,segunda,title,75-90%,3,80.8,66.7,match-1,2026-12-21

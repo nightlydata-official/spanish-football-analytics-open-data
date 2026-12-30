@@ -1,0 +1,3883 @@
+{
+ "name": "spanish-football-analytics-open-data",
+ "title": "Spanish Football Analytics Open Data (Chutazo)",
+ "description": "Weekly analytics for Spanish football: club ratings since 1993, match and season models with their track record, our own expected goals, goal timing, comebacks, scorers whose goals moved points, streaks, head-to-head balance and more than thirty seasons of league history. LaLiga since 1993/94, Segunda since 1996/97.",
+ "version": "2026.12.30",
+ "created": "2026-12-30T07:07:33+00:00",
+ "homepage": "https://chutazo.com",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chutazo, from official and public sources",
+   "path": "https://chutazo.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Chutazo",
+   "path": "https://chutazo.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "football",
+  "soccer",
+  "laliga",
+  "segunda division",
+  "spain",
+  "sports analytics",
+  "tabular",
+  "open data"
+ ],
+ "point_in_time": {
+  "as_of_utc": "2026-12-30T07:07:33+00:00",
+  "data_to": "2026-12-21",
+  "season": "2026/27",
+  "model_versions": [
+   "match-1",
+   "shots-1"
+  ]
+ },
+ "resources": [
+  {
+   "name": "team-strength",
+   "path": "data/team-strength.csv",
+   "title": "Team strength",
+   "description": "What each club is worth to our model today: one rating that moves with every match, plus an attack and a defence factor.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "day",
+      "type": "date",
+      "description": "Last day in the calculation"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "Place in our list for the league"
+     },
+     {
+      "name": "rating",
+      "type": "number",
+      "description": "Strength: 1500 is the average club of that league, so it does not compare clubs of different leagues"
+     },
+     {
+      "name": "attack",
+      "type": "number",
+      "description": "1 is the league average; 1.20 means 20% more goals against the same opponents"
+     },
+     {
+      "name": "defence",
+      "type": "number",
+      "description": "1 is the league average; higher means fewer goals allowed to the same opponents"
+     },
+     {
+      "name": "change_30_days",
+      "type": "number",
+      "description": "Rating points gained or lost in thirty days"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-ratings",
+   "path": "data/season-ratings.csv",
+   "title": "Ratings season by season",
+   "description": "How strong each club was at the end of every season, and the peak it reached along the way.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 1364,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "rating_at_end",
+      "type": "number",
+      "description": "Rating after the last match (latest match in the current season)"
+     },
+     {
+      "name": "peak_rating",
+      "type": "number",
+      "description": "Highest rating of the season"
+     },
+     {
+      "name": "peak_day",
+      "type": "date",
+      "description": "Day of the peak"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "expected-points",
+   "path": "data/expected-points.csv",
+   "title": "Expected points",
+   "description": "Points that the chances created and allowed are worth on average, by our shot model. Only matches with shot data count. Segunda is not included.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 20,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "shots-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches with shot data"
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Real points in those matches"
+     },
+     {
+      "name": "expected_points",
+      "type": "number",
+      "description": "Points those chances are worth on average"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "Real points minus expected points"
+     },
+     {
+      "name": "xg_for",
+      "type": "number",
+      "description": "Value of the club's shots"
+     },
+     {
+      "name": "xg_against",
+      "type": "number",
+      "description": "Value of the opponents' shots"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "streaks",
+   "path": "data/streaks.csv",
+   "title": "Streaks",
+   "description": "Ten kinds of streak for each club: the one still open and the longest of this league season.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 420,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "streak",
+      "type": "string",
+      "description": "What repeats"
+     },
+     {
+      "name": "open",
+      "type": "integer",
+      "description": "Matches in the streak still running; 0 if it has ended"
+     },
+     {
+      "name": "longest",
+      "type": "integer",
+      "description": "Longest of the season"
+     },
+     {
+      "name": "from",
+      "type": "string",
+      "description": "First day of the longest"
+     },
+     {
+      "name": "to",
+      "type": "string",
+      "description": "Last day of the longest"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "rare-performances",
+   "path": "data/rare-performances.csv",
+   "title": "Rare performances",
+   "description": "The most unusual combinations of the season: how often they had been seen before, and among how many performances. It names what makes the combination, not the figures.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 55,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Player, or club when the rarity is a team one"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Day of the match"
+     },
+     {
+      "name": "items",
+      "type": "string",
+      "description": "What together makes it rare"
+     },
+     {
+      "name": "seen_before",
+      "type": "integer",
+      "description": "How many times it had happened"
+     },
+     {
+      "name": "performances_checked",
+      "type": "integer",
+      "description": "How many performances were searched"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "rarity",
+      "type": "number",
+      "description": "Rarity score: higher is rarer"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-difficulty",
+   "path": "data/schedule-difficulty.csv",
+   "title": "Schedule difficulty",
+   "description": "How hard the next five league matches are, from 1 (easy) to 5 (very hard), from opponent strength and venue.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Coming matches counted"
+     },
+     {
+      "name": "difficulty_avg",
+      "type": "number",
+      "description": "Average, 1 to 5"
+     },
+     {
+      "name": "difficulty_for_attack",
+      "type": "number",
+      "description": "How hard it will be to score, 1 to 5"
+     },
+     {
+      "name": "difficulty_for_defence",
+      "type": "number",
+      "description": "How hard it will be to keep a clean sheet, 1 to 5"
+     },
+     {
+      "name": "hard_matches",
+      "type": "integer",
+      "description": "Matches rated 4 or more"
+     },
+     {
+      "name": "home_matches",
+      "type": "integer",
+      "description": "How many are at home"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-simulation",
+   "path": "data/season-simulation.csv",
+   "title": "Season simulation",
+   "description": "The season played out thousands of times by our model: final points and chances of each target. An empty cell means the model has not yet proved reliable for that target. 0 and 100 mean never and always in our runs, not a certainty.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "day",
+      "type": "date",
+      "description": "Day of the calculation"
+     },
+     {
+      "name": "final_points_avg",
+      "type": "number",
+      "description": "Average final points"
+     },
+     {
+      "name": "points_low",
+      "type": "integer",
+      "description": "One run in ten ends below"
+     },
+     {
+      "name": "points_high",
+      "type": "integer",
+      "description": "One run in ten ends above"
+     },
+     {
+      "name": "first_place_pct",
+      "type": "number",
+      "description": "Chance of finishing first, %"
+     },
+     {
+      "name": "champions_league_pct",
+      "type": "number",
+      "description": "Chance of a Champions League place, %"
+     },
+     {
+      "name": "promotion_pct",
+      "type": "number",
+      "description": "Chance of promotion, %"
+     },
+     {
+      "name": "relegation_pct",
+      "type": "number",
+      "description": "Chance of relegation, %"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-record",
+   "path": "data/model-record.csv",
+   "title": "The model's record",
+   "description": "How often the favourite won and how far off the model was. Backtest rows replay past seasons with only what was known before each match; live rows are forecasts published before kick-off and never changed.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 22,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2016,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2016,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Backtest or live"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "favourite_won_pct",
+      "type": "number",
+      "description": "How often the likeliest result came in, %"
+     },
+     {
+      "name": "model_error",
+      "type": "number",
+      "description": "Log loss: lower is better"
+     },
+     {
+      "name": "baseline_error",
+      "type": "number",
+      "description": "Log loss of someone who only knows the averages"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "upcoming-forecasts",
+   "path": "data/upcoming-forecasts.csv",
+   "title": "Upcoming match forecasts",
+   "description": "Our probabilities for the league matches still to be played. They move as ratings move, and freeze at kick-off.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 461,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "type": "string",
+      "description": "Stable match key"
+     },
+     {
+      "name": "kickoff_utc",
+      "type": "datetime",
+      "description": "Kick-off, UTC; empty while the time is not confirmed"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "home_team",
+      "type": "string",
+      "description": "Home club"
+     },
+     {
+      "name": "home_team_id",
+      "type": "string",
+      "description": "Stable key of home_team"
+     },
+     {
+      "name": "away_team",
+      "type": "string",
+      "description": "Away club"
+     },
+     {
+      "name": "away_team_id",
+      "type": "string",
+      "description": "Stable key of away_team"
+     },
+     {
+      "name": "p_home",
+      "type": "number",
+      "description": "Probability of a home win, 0 to 1"
+     },
+     {
+      "name": "p_draw",
+      "type": "number",
+      "description": "Probability of a draw, 0 to 1"
+     },
+     {
+      "name": "p_away",
+      "type": "number",
+      "description": "Probability of an away win, 0 to 1"
+     },
+     {
+      "name": "goals_expected_home",
+      "type": "number",
+      "description": "Goals the model expects from the home side"
+     },
+     {
+      "name": "goals_expected_away",
+      "type": "number",
+      "description": "Goals the model expects from the away side"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-forecasts-checked",
+   "path": "data/season-forecasts-checked.csv",
+   "title": "This season's forecasts, checked",
+   "description": "For every league match played this season, what the model gives using only what was known before that day, next to what happened. The forecast column says whether it was saved before kick-off or rebuilt later.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 381,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "type": "string",
+      "description": "Stable match key"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Day of the match, local calendar"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "home_team",
+      "type": "string",
+      "description": "Home club"
+     },
+     {
+      "name": "home_team_id",
+      "type": "string",
+      "description": "Stable key of home_team"
+     },
+     {
+      "name": "away_team",
+      "type": "string",
+      "description": "Away club"
+     },
+     {
+      "name": "away_team_id",
+      "type": "string",
+      "description": "Stable key of away_team"
+     },
+     {
+      "name": "p_home",
+      "type": "number",
+      "description": "Probability of a home win, 0 to 1"
+     },
+     {
+      "name": "p_draw",
+      "type": "number",
+      "description": "Probability of a draw, 0 to 1"
+     },
+     {
+      "name": "p_away",
+      "type": "number",
+      "description": "Probability of an away win, 0 to 1"
+     },
+     {
+      "name": "outcome",
+      "type": "string",
+      "description": "H home win, D draw, A away win"
+     },
+     {
+      "name": "p_of_outcome",
+      "type": "number",
+      "description": "Probability we had given to what happened"
+     },
+     {
+      "name": "forecast",
+      "type": "string",
+      "description": "Before: saved before kick-off and never touched; rebuilt: computed later with what was known that morning"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "forecast-calibration",
+   "path": "data/forecast-calibration.csv",
+   "title": "Are the forecasts honest?",
+   "description": "All home, draw and away probabilities of this season grouped by size: when the model says 30%, does it happen three times in ten? Includes forecasts rebuilt after the match.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 14,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "band",
+      "type": "string",
+      "description": "Range of the forecast probability"
+     },
+     {
+      "name": "cases",
+      "type": "integer",
+      "description": "Cases counted"
+     },
+     {
+      "name": "forecast_avg",
+      "type": "number",
+      "description": "Average forecast in the band, %"
+     },
+     {
+      "name": "observed",
+      "type": "number",
+      "description": "How often it happened, %"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fixture-difficulty",
+   "path": "data/fixture-difficulty.csv",
+   "title": "Fixture difficulty, match by match",
+   "description": "Each club's next ten league matches with a difficulty from 1 to 5.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 420,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "order",
+      "type": "integer",
+      "description": "1 is the next league match"
+     },
+     {
+      "name": "match_id",
+      "type": "string",
+      "description": "Stable match key"
+     },
+     {
+      "name": "kickoff_utc",
+      "type": "datetime",
+      "description": "Kick-off, UTC; empty while the time is not confirmed"
+     },
+     {
+      "name": "opponent",
+      "type": "string",
+      "description": "Opponent"
+     },
+     {
+      "name": "opponent_id",
+      "type": "string",
+      "description": "Stable key of opponent"
+     },
+     {
+      "name": "venue",
+      "type": "string",
+      "description": "H home, A away"
+     },
+     {
+      "name": "difficulty",
+      "type": "number",
+      "description": "1 easy to 5 very hard"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Model: from our ratings; position: from the opponent's league place"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fixture-runs",
+   "path": "data/fixture-runs.csv",
+   "title": "Hardest runs ahead",
+   "description": "Who has the toughest next three, five and ten league matches, and how much rest comes with them.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 126,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "next_matches",
+      "type": "integer",
+      "description": "How many coming matches are in the window"
+     },
+     {
+      "name": "home_matches",
+      "type": "integer",
+      "description": "How many are at home"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "avg_rest_days",
+      "type": "number",
+      "description": "Average days of rest before each match, where dates are certain"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Model: from our ratings; position: from the opponent's league place"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weekly-ratings",
+   "path": "data/weekly-ratings.csv",
+   "title": "Ratings week by week",
+   "description": "Every club's rating at the end of each week of the current season.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 650,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "week_start",
+      "type": "date",
+      "description": "Monday of the week"
+     },
+     {
+      "name": "rating",
+      "type": "number",
+      "description": "Our strength rating: 1500 is the average club of that league on that day, so it does not compare clubs of different leagues"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "finishing-positions",
+   "path": "data/finishing-positions.csv",
+   "title": "Every possible finish",
+   "description": "Probability of each final position for each club, from thousands of simulated seasons. Positions below 0.1% are left out. LaLiga is not included.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 361,
+   "coverage": [
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "position",
+      "type": "integer",
+      "description": "League position"
+     },
+     {
+      "name": "probability",
+      "type": "number",
+      "description": "Probability, 0 to 1"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "simulation-calibration",
+   "path": "data/simulation-calibration.csv",
+   "title": "Testing the season simulation",
+   "description": "The simulation run on past seasons from the same point of the year: what it said and what happened, by probability band.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 55,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1999,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1999,
+     "to_season": 2025
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "target",
+      "type": "string",
+      "description": "All, title, top places or relegation"
+     },
+     {
+      "name": "band",
+      "type": "string",
+      "description": "Range of the forecast probability"
+     },
+     {
+      "name": "cases",
+      "type": "integer",
+      "description": "Cases counted"
+     },
+     {
+      "name": "forecast_avg",
+      "type": "number",
+      "description": "Average forecast in the band, %"
+     },
+     {
+      "name": "observed",
+      "type": "number",
+      "description": "How often it happened, %"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-so-far",
+   "path": "data/schedule-so-far.csv",
+   "title": "The road already travelled",
+   "description": "How strong each club's opponents have been so far, and its points against what our ratings expected from those matches.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "opponents_rating",
+      "type": "number",
+      "description": "Average rating of the opponents already met, on the day of each match"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "expected_points_per_match",
+      "type": "number",
+      "description": "Points per match our ratings expected in the same matches"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "First value minus second"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "points-versus-goals",
+   "path": "data/points-versus-goals.csv",
+   "title": "Points against goals",
+   "description": "Every club season: points won, and the points those goals usually bring. A large positive gap is a season of narrow wins.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 1364,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Points won on the pitch, three for a win"
+     },
+     {
+      "name": "points_from_goals",
+      "type": "number",
+      "description": "Points that the goals scored and conceded usually bring"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "First value minus second"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "league-balance",
+   "path": "data/league-balance.csv",
+   "title": "How even was the league",
+   "description": "One row per league season: how far apart the clubs finished, on points won on the pitch at three per win.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 63,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "clubs",
+      "type": "integer",
+      "description": "Clubs in the league"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points_spread",
+      "type": "number",
+      "description": "Standard deviation of points per match among clubs: lower means a tighter league"
+     },
+     {
+      "name": "gap_first_second",
+      "type": "integer",
+      "description": "Points between first and second"
+     },
+     {
+      "name": "gap_first_last",
+      "type": "integer",
+      "description": "Points between first and last"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "home-advantage",
+   "path": "data/home-advantage.csv",
+   "title": "Home advantage over the years",
+   "description": "Share of home wins, draws and away wins in every league season.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 63,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "home_wins_pct",
+      "type": "number",
+      "description": "Home wins, %"
+     },
+     {
+      "name": "draws_pct",
+      "type": "number",
+      "description": "Draws, %"
+     },
+     {
+      "name": "away_wins_pct",
+      "type": "number",
+      "description": "Away wins, %"
+     },
+     {
+      "name": "home_points_share",
+      "type": "number",
+      "description": "Share of all points won by home sides, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "half-time-to-full-time",
+   "path": "data/half-time-to-full-time.csv",
+   "title": "From the break to the end",
+   "description": "What a lead at half-time turned into. Share is within the same half-time situation.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 18,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "half_time",
+      "type": "string",
+      "description": "Who led at the break: H home, D level, A away"
+     },
+     {
+      "name": "outcome",
+      "type": "string",
+      "description": "H home win, D draw, A away win"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "share_pct",
+      "type": "number",
+      "description": "Share of the total, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "points-by-position",
+   "path": "data/points-by-position.csv",
+   "title": "What each position costs",
+   "description": "Points of the clubs that finished in each place, at three points per win, split by number of clubs in the league.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 84,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "clubs",
+      "type": "integer",
+      "description": "Clubs in the league"
+     },
+     {
+      "name": "position",
+      "type": "integer",
+      "description": "League position"
+     },
+     {
+      "name": "seasons",
+      "type": "integer",
+      "description": "Seasons counted"
+     },
+     {
+      "name": "average",
+      "type": "number",
+      "description": "Average"
+     },
+     {
+      "name": "lowest",
+      "type": "integer",
+      "description": "Lowest value seen"
+     },
+     {
+      "name": "highest",
+      "type": "integer",
+      "description": "Highest value seen"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "leaders-at-each-stage",
+   "path": "data/leaders-at-each-stage.csv",
+   "title": "Do leaders stay first?",
+   "description": "After each number of matches, how often the club on top went on to finish first. Finished seasons only.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 84,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches_played",
+      "type": "integer",
+      "description": "League matches played at that point"
+     },
+     {
+      "name": "seasons",
+      "type": "integer",
+      "description": "Seasons counted"
+     },
+     {
+      "name": "finished_first_pct",
+      "type": "number",
+      "description": "Leaders at that point who finished first, %"
+     },
+     {
+      "name": "average_lead",
+      "type": "number",
+      "description": "Average lead over second at that point, points"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "after-ten-matches",
+   "path": "data/after-ten-matches.csv",
+   "title": "What ten matches tell you",
+   "description": "Clubs grouped by their points after ten matches, and where they finished. Finished seasons only.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 53,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "points_after_10",
+      "type": "integer",
+      "description": "Points after ten matches"
+     },
+     {
+      "name": "cases",
+      "type": "integer",
+      "description": "Cases counted"
+     },
+     {
+      "name": "average_finish",
+      "type": "number",
+      "description": "Average final position"
+     },
+     {
+      "name": "top_three_pct",
+      "type": "number",
+      "description": "Finished in the top three, %"
+     },
+     {
+      "name": "bottom_three_pct",
+      "type": "number",
+      "description": "Finished in the bottom three, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-halves",
+   "path": "data/season-halves.csv",
+   "title": "Two halves of a season",
+   "description": "Points in the first and second half of every finished club season, with the position at halfway and at the end.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 1322,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2025
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2025
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "first_half_points",
+      "type": "integer",
+      "description": "Points in the first half of the season"
+     },
+     {
+      "name": "second_half_points",
+      "type": "integer",
+      "description": "Points in the second half of the season"
+     },
+     {
+      "name": "difference",
+      "type": "integer",
+      "description": "First value minus second"
+     },
+     {
+      "name": "position_at_halfway",
+      "type": "integer",
+      "description": "Position at halfway, from points on the pitch"
+     },
+     {
+      "name": "position_at_end",
+      "type": "integer",
+      "description": "Final position, from points on the pitch"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "rounds-on-top",
+   "path": "data/rounds-on-top.csv",
+   "title": "Time spent on top",
+   "description": "After how many matches of each season a club was first. Ties on points are split by goal difference, then goals scored.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 300,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "rounds_on_top",
+      "type": "integer",
+      "description": "Match counts after which the club was first"
+     },
+     {
+      "name": "position_at_end",
+      "type": "integer",
+      "description": "Final position, from points on the pitch"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "league-archive-table",
+   "path": "data/league-archive-table.csv",
+   "title": "The long table",
+   "description": "Every club in the archive, ranked by points per match at three points per win. At least 30 matches.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 142,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "seasons",
+      "type": "integer",
+      "description": "Seasons counted"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "win_pct",
+      "type": "number",
+      "description": "Matches won, %"
+     },
+     {
+      "name": "goal_difference_per_match",
+      "type": "number",
+      "description": "Goal difference per match"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "head-to-head",
+   "path": "data/head-to-head.csv",
+   "title": "Head to head",
+   "description": "The balance between pairs of clubs that have met at least six times in the archive, all covered leagues together.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 1380,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team_a",
+      "type": "string",
+      "description": "First club, alphabetical"
+     },
+     {
+      "name": "team_a_id",
+      "type": "string",
+      "description": "Stable key of team_a"
+     },
+     {
+      "name": "team_b",
+      "type": "string",
+      "description": "Second club"
+     },
+     {
+      "name": "team_b_id",
+      "type": "string",
+      "description": "Stable key of team_b"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "wins_a",
+      "type": "integer",
+      "description": "Won by team_a"
+     },
+     {
+      "name": "draws",
+      "type": "integer",
+      "description": "Draws"
+     },
+     {
+      "name": "wins_b",
+      "type": "integer",
+      "description": "Won by team_b"
+     },
+     {
+      "name": "points_edge_a",
+      "type": "number",
+      "description": "Points per match of team_a minus team_b in their meetings"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "longest-runs",
+   "path": "data/longest-runs.csv",
+   "title": "The longest runs in the archive",
+   "description": "The 25 longest runs of each kind in each league, counted inside a single season.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 350,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "run",
+      "type": "string",
+      "description": "What repeats"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "length",
+      "type": "integer",
+      "description": "Matches in a row, inside one season"
+     },
+     {
+      "name": "from",
+      "type": "date",
+      "description": "First match of the run"
+     },
+     {
+      "name": "to",
+      "type": "date",
+      "description": "Last match of the run"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "newcomers",
+   "path": "data/newcomers.csv",
+   "title": "Newly arrived clubs",
+   "description": "Clubs that were not in the league the season before, and how their first year went.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 314,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "seasons_away",
+      "type": "integer",
+      "description": "Seasons since the club was last in this league, as far as the archive goes; empty if never seen before"
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Points won on the pitch, three for a win"
+     },
+     {
+      "name": "position_at_end",
+      "type": "integer",
+      "description": "Final position, from points on the pitch"
+     },
+     {
+      "name": "clubs",
+      "type": "integer",
+      "description": "Clubs in the league"
+     },
+     {
+      "name": "still_there",
+      "type": "integer",
+      "description": "1 if the club was in the same league the season after"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "seasons-in-the-league",
+   "path": "data/seasons-in-the-league.csv",
+   "title": "Who has been there longest",
+   "description": "How many seasons each club has spent in each league, as far as the archive goes.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 143,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "seasons",
+      "type": "integer",
+      "description": "Seasons counted"
+     },
+     {
+      "name": "seasons_in_a_row",
+      "type": "integer",
+      "description": "Seasons in a row in this league, up to the current one; 0 if not there now"
+     },
+     {
+      "name": "last_season",
+      "type": "integer",
+      "description": "Last season in this league"
+     },
+     {
+      "name": "best_finish",
+      "type": "integer",
+      "description": "Best final position"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "rest-and-points",
+   "path": "data/rest-and-points.csv",
+   "title": "Does rest matter?",
+   "description": "Points per match by days since the previous league match, next to what our ratings expected. Cups and internationals are not counted as matches.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 14,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "rest_days",
+      "type": "string",
+      "description": "Days since the previous league match"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "expected_points_per_match",
+      "type": "number",
+      "description": "Points per match our ratings expected in the same matches"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "First value minus second"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "form",
+   "path": "data/form.csv",
+   "title": "Current form",
+   "description": "Points in the last five and ten league matches, and how they compare with the season average.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "points_last_5",
+      "type": "integer",
+      "description": "Points in the last five"
+     },
+     {
+      "name": "points_last_10",
+      "type": "integer",
+      "description": "Points in the last ten"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "trend",
+      "type": "number",
+      "description": "Points per match in the last ten minus the season average"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goal-timing",
+   "path": "data/goal-timing.csv",
+   "title": "When goals come",
+   "description": "Goals scored and conceded by each club in six parts of the match, this season.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 252,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "minutes",
+      "type": "string",
+      "description": "Part of the match"
+     },
+     {
+      "name": "goals_for",
+      "type": "integer",
+      "description": "Goals scored"
+     },
+     {
+      "name": "for_share_pct",
+      "type": "number",
+      "description": "Share of the club's goals scored in that part, %"
+     },
+     {
+      "name": "goals_against",
+      "type": "integer",
+      "description": "Goals conceded"
+     },
+     {
+      "name": "against_share_pct",
+      "type": "number",
+      "description": "Share of the goals conceded in that part, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "leads-and-comebacks",
+   "path": "data/leads-and-comebacks.csv",
+   "title": "Leads kept and lost",
+   "description": "What each club does this season after going ahead and after falling behind.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches_led",
+      "type": "integer",
+      "description": "Matches in which the club led"
+     },
+     {
+      "name": "points_per_match_led",
+      "type": "number",
+      "description": "Points per match in those"
+     },
+     {
+      "name": "points_dropped_from_ahead",
+      "type": "integer",
+      "description": "Points lost after leading"
+     },
+     {
+      "name": "matches_trailed",
+      "type": "integer",
+      "description": "Matches in which the club trailed"
+     },
+     {
+      "name": "points_per_match_trailed",
+      "type": "number",
+      "description": "Points per match in those"
+     },
+     {
+      "name": "points_won_from_behind",
+      "type": "integer",
+      "description": "Points won after trailing"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "results-by-opponent-level",
+   "path": "data/results-by-opponent-level.csv",
+   "title": "Against the best, against the rest",
+   "description": "Points per match this season against the top, middle and bottom of today's table.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 126,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "opponents",
+      "type": "string",
+      "description": "Top, middle or bottom of the table today"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Points won on the pitch, three for a win"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "half-time-table",
+   "path": "data/half-time-table.csv",
+   "title": "The half-time table",
+   "description": "This season's table if every match had ended at the break. Penalties ignored in both.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "position_at_half_time",
+      "type": "integer",
+      "description": "Place in that imaginary table"
+     },
+     {
+      "name": "points_at_half_time",
+      "type": "integer",
+      "description": "Points if every match had ended at the break"
+     },
+     {
+      "name": "points",
+      "type": "integer",
+      "description": "Points won on the pitch, three for a win"
+     },
+     {
+      "name": "difference",
+      "type": "integer",
+      "description": "First value minus second"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "coaches",
+   "path": "data/coaches.csv",
+   "title": "Coaches against expectations",
+   "description": "Points per match under each head coach this season, next to what our ratings expected from the same matches.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 58,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "match-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "coach",
+      "type": "string",
+      "description": "Head coach"
+     },
+     {
+      "name": "order",
+      "type": "integer",
+      "description": "1 is the first of the season"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "points_per_match",
+      "type": "number",
+      "description": "Points per match"
+     },
+     {
+      "name": "expected_points_per_match",
+      "type": "number",
+      "description": "Points per match our ratings expected in the same matches"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "First value minus second"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "referees",
+   "path": "data/referees.csv",
+   "title": "Referees against the league average",
+   "description": "How each referee's yellow cards compare with the league average this season. At least five matches; a small sample is not a verdict.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "referee",
+      "type": "string",
+      "description": "Referee"
+     },
+     {
+      "name": "referee_id",
+      "type": "string",
+      "description": "Stable referee key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "matches",
+      "type": "integer",
+      "description": "Matches counted"
+     },
+     {
+      "name": "card_index",
+      "type": "number",
+      "description": "Yellow cards per match against the league average: 100 is the average"
+     },
+     {
+      "name": "away_card_share_pct",
+      "type": "number",
+      "description": "Share of the yellow cards shown to away sides, %"
+     },
+     {
+      "name": "home_wins_pct",
+      "type": "number",
+      "description": "Home wins, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goals-that-matter",
+   "path": "data/goals-that-matter.csv",
+   "title": "Goals that move points",
+   "description": "How many points each scorer's goals added at the moment they were scored. A fifth goal in a rout is worth nothing here. At least three goals.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 138,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "type": "string",
+      "description": "Player name"
+     },
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "Stable player key"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "goals",
+      "type": "integer",
+      "description": "League goals this season, own goals excluded"
+     },
+     {
+      "name": "goals_that_changed",
+      "type": "integer",
+      "description": "Goals that turned a defeat into a draw or a draw into a win, at that moment"
+     },
+     {
+      "name": "points_gained",
+      "type": "integer",
+      "description": "Points his goals added: each goal is worth the points the score gave after it minus those before it"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "where-goals-come-from",
+   "path": "data/where-goals-come-from.csv",
+   "title": "Where goals come from",
+   "description": "How each club spreads its goals this season, including those by players who came on.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "goals_for",
+      "type": "integer",
+      "description": "Goals scored"
+     },
+     {
+      "name": "scorers",
+      "type": "integer",
+      "description": "Different scorers"
+     },
+     {
+      "name": "top_scorer_share_pct",
+      "type": "number",
+      "description": "Share of the club's goals by its top scorer, %"
+     },
+     {
+      "name": "even_scorers",
+      "type": "number",
+      "description": "How many equally prolific scorers would give the same spread"
+     },
+     {
+      "name": "bench_goals",
+      "type": "integer",
+      "description": "Goals by players who came on"
+     },
+     {
+      "name": "bench_share_pct",
+      "type": "number",
+      "description": "Share of goals by players who came on, %"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scoring-rate",
+   "path": "data/scoring-rate.csv",
+   "title": "Scoring rate",
+   "description": "Minutes per goal and share of the club's goals, for players with at least four league goals this season. Rank 1 is the fastest.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 77,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "type": "string",
+      "description": "Player name"
+     },
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "Stable player key"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "goals",
+      "type": "integer",
+      "description": "League goals this season, own goals excluded"
+     },
+     {
+      "name": "without_penalties",
+      "type": "integer",
+      "description": "Goals without penalties"
+     },
+     {
+      "name": "minutes_per_goal",
+      "type": "number",
+      "description": "Minutes played per goal"
+     },
+     {
+      "name": "share_pct",
+      "type": "number",
+      "description": "Share of the total, %"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "partnerships",
+   "path": "data/partnerships.csv",
+   "title": "Who sets up whom",
+   "description": "Pairs with at least two goals together this season, passer first.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 72,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "assist_by",
+      "type": "string",
+      "description": "Who gave the last pass"
+     },
+     {
+      "name": "assist_by_id",
+      "type": "string",
+      "description": "Stable key of the passer"
+     },
+     {
+      "name": "goal_by",
+      "type": "string",
+      "description": "Who scored"
+     },
+     {
+      "name": "goal_by_id",
+      "type": "string",
+      "description": "Stable key of the scorer"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "goals_together",
+      "type": "integer",
+      "description": "Goals made by the pair, that way round"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "squad-age",
+   "path": "data/squad-age.csv",
+   "title": "Age on the pitch",
+   "description": "Average age of who actually plays, weighted by minutes. Rank 1 is the oldest.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 42,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "average_age",
+      "type": "number",
+      "description": "Average age weighted by minutes"
+     },
+     {
+      "name": "under_21_share_pct",
+      "type": "number",
+      "description": "Minutes played by under-21s, %"
+     },
+     {
+      "name": "over_30_share_pct",
+      "type": "number",
+      "description": "Minutes played by players aged 30 or more, %"
+     },
+     {
+      "name": "minutes_covered_pct",
+      "type": "number",
+      "description": "Minutes of players whose birth date we know, %"
+     },
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "1 is the top value in the league; in Serie C fixture runs, in the group"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "expected-goals-by-match",
+   "path": "data/expected-goals-by-match.csv",
+   "title": "Expected goals, match by match",
+   "description": "Our own expected goals for every match with shot data. They come from our model of distance, angle and type of chance, not from any provider. Segunda is not included.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 590,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2024,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "shots-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "type": "string",
+      "description": "Stable match key"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Day of the match, local calendar"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "home_team",
+      "type": "string",
+      "description": "Home club"
+     },
+     {
+      "name": "home_team_id",
+      "type": "string",
+      "description": "Stable key of home_team"
+     },
+     {
+      "name": "away_team",
+      "type": "string",
+      "description": "Away club"
+     },
+     {
+      "name": "away_team_id",
+      "type": "string",
+      "description": "Stable key of away_team"
+     },
+     {
+      "name": "xg_home",
+      "type": "number",
+      "description": "Our expected goals, home side"
+     },
+     {
+      "name": "xg_away",
+      "type": "number",
+      "description": "Our expected goals, away side"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "finishing",
+   "path": "data/finishing.csv",
+   "title": "Finishing against expectation",
+   "description": "Goals and our expected goals for players with at least four expected goals in a season. Segunda is not included.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 161,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2024,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "shots-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "type": "string",
+      "description": "Player name"
+     },
+     {
+      "name": "player_id",
+      "type": "string",
+      "description": "Stable player key"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "season",
+      "type": "integer",
+      "description": "First year of the season: 2016 means 2016/17"
+     },
+     {
+      "name": "goals",
+      "type": "integer",
+      "description": "League goals this season, own goals excluded"
+     },
+     {
+      "name": "expected_goals",
+      "type": "number",
+      "description": "Our expected goals"
+     },
+     {
+      "name": "difference",
+      "type": "number",
+      "description": "First value minus second"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-model-calibration",
+   "path": "data/shot-model-calibration.csv",
+   "title": "Testing the shot model",
+   "description": "This season's Serie A and LaLiga shots, kept out of training, grouped by the chance we gave them: what we said and how many went in. Segunda is not included.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 6,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 2026,
+     "to_season": 2026
+    }
+   ],
+   "model_version": "shots-1",
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "band",
+      "type": "string",
+      "description": "Range of the forecast probability"
+     },
+     {
+      "name": "cases",
+      "type": "integer",
+      "description": "Cases counted"
+     },
+     {
+      "name": "forecast_avg",
+      "type": "number",
+      "description": "Average forecast in the band, %"
+     },
+     {
+      "name": "observed",
+      "type": "number",
+      "description": "How often it happened, %"
+     },
+     {
+      "name": "model_version",
+      "type": "string",
+      "description": "Version of our model behind the row"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  },
+  {
+   "name": "milestones",
+   "path": "data/milestones.csv",
+   "title": "Milestones reached and near",
+   "description": "Round numbers reached this season or within reach, counted from our archive only: not career totals.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "rows": 38,
+   "coverage": [
+    {
+     "league_id": "laliga",
+     "from_season": 1993,
+     "to_season": 2026
+    },
+    {
+     "league_id": "segunda",
+     "from_season": 1996,
+     "to_season": 2026
+    }
+   ],
+   "model_version": null,
+   "data_to": "2026-12-21",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Club or player"
+     },
+     {
+      "name": "name_id",
+      "type": "string",
+      "description": "Stable key of the club or player"
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "description": "Club name"
+     },
+     {
+      "name": "team_id",
+      "type": "string",
+      "description": "Stable club key"
+     },
+     {
+      "name": "league",
+      "type": "string",
+      "description": "League name"
+     },
+     {
+      "name": "league_id",
+      "type": "string",
+      "description": "Stable league key"
+     },
+     {
+      "name": "what",
+      "type": "string",
+      "description": "What is counted"
+     },
+     {
+      "name": "count",
+      "type": "integer",
+      "description": "How many so far"
+     },
+     {
+      "name": "milestone",
+      "type": "integer",
+      "description": "The mark"
+     },
+     {
+      "name": "to_go",
+      "type": "integer",
+      "description": "Still missing; 0 if reached"
+     },
+     {
+      "name": "reached_on",
+      "type": "date",
+      "description": "Day it was reached"
+     },
+     {
+      "name": "since_season",
+      "type": "integer",
+      "description": "First season counted"
+     },
+     {
+      "name": "data_to",
+      "type": "date",
+      "description": "Last match day included in the data"
+     }
+    ]
+   }
+  }
+ ]
+}

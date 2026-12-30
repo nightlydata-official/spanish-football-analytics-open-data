@@ -1,0 +1,144 @@
+team,team_id,league,league_id,since_season,seasons,seasons_in_a_row,last_season,best_finish,data_to
+Athletic Club,athletic-club,LaLiga,laliga,1993,34,34,2026,2,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1993,34,34,2026,1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1993,34,34,2026,1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1993,34,34,2026,1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1993,32,25,2026,1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1993,31,3,2026,4,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1993,31,17,2026,2,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1993,31,26,2026,3,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1993,29,12,2026,3,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1993,28,15,2026,4,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,1993,27,14,2026,2,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1993,24,1,2026,1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,1993,24,8,2026,5,2026-12-21
+Getafe,getafe,LaLiga,laliga,1993,22,10,2026,6,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,1993,22,0,2025,3,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1993,21,0,2024,7,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1993,19,1,2026,6,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1993,19,6,2026,8,2026-12-21
+Málaga,malaga,LaLiga,laliga,1993,18,1,2026,4,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1993,18,0,2012,3,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,1993,16,4,2026,6,2026-12-21
+Levante,levante,LaLiga,laliga,1993,16,2,2026,6,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1993,11,0,2016,10,2026-12-21
+Granada,granada,LaLiga,laliga,1993,10,0,2023,7,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1993,9,0,2025,9,2026-12-21
+Almería,almeria,LaLiga,laliga,1993,8,0,2023,9,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1993,8,0,2009,5,2026-12-21
+Eibar,eibar,LaLiga,laliga,1993,7,0,2020,9,2026-12-21
+Elche,elche,LaLiga,laliga,1993,7,2,2026,13,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,1993,7,0,2024,11,2026-12-21
+Girona,girona,LaLiga,laliga,1993,6,0,2025,3,2026-12-21
+Albacete,albacete,LaLiga,laliga,1993,5,0,2004,14,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,1993,5,0,2023,12,2026-12-21
+Leganés,leganes,LaLiga,laliga,1993,5,0,2024,13,2026-12-21
+Compostela,compostela,LaLiga,laliga,1993,4,0,1997,10,2026-12-21
+Numancia,numancia,LaLiga,laliga,1993,4,0,2008,16,2026-12-21
+Recreativo de Huelva,recreativo,LaLiga,laliga,1993,4,0,2008,8,2026-12-21
+CD Logroñés,logrones-cd,LaLiga,laliga,1993,3,0,1996,16,2026-12-21
+Salamanca,salamanca,LaLiga,laliga,1993,3,0,1998,14,2026-12-21
+CF Extremadura,extremadura-cf,LaLiga,laliga,1993,2,0,1998,17,2026-12-21
+CP Mérida,merida,LaLiga,laliga,1993,2,0,1997,19,2026-12-21
+Huesca,huesca,LaLiga,laliga,1993,2,0,2020,18,2026-12-21
+Hércules,hercules,LaLiga,laliga,1993,2,0,2010,19,2026-12-21
+Real Murcia,murcia,LaLiga,laliga,1993,2,0,2007,19,2026-12-21
+Córdoba,cordoba,LaLiga,laliga,1993,1,0,2014,20,2026-12-21
+Gimnàstic de Tarragona,gimnastic,LaLiga,laliga,1993,1,0,2006,20,2026-12-21
+Lleida,lleida,LaLiga,laliga,1993,1,0,1993,19,2026-12-21
+Xerez,xerez,LaLiga,laliga,1993,1,0,2009,20,2026-12-21
+Albacete,albacete,Segunda,segunda,1996,24,5,2026,3,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,1996,23,10,2026,2,2026-12-21
+Tenerife,tenerife,Segunda,segunda,1996,23,1,2026,3,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1996,22,2,2026,1,2026-12-21
+Elche,elche,Segunda,segunda,1996,21,0,2024,1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,1996,20,3,2026,5,2026-12-21
+Eibar,eibar,Segunda,segunda,1996,19,6,2026,1,2026-12-21
+Numancia,numancia,Segunda,segunda,1996,19,0,2019,1,2026-12-21
+Almería,almeria,Segunda,segunda,1996,18,3,2026,1,2026-12-21
+Leganés,leganes,Segunda,segunda,1996,16,2,2026,1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,1996,15,0,2025,2,2026-12-21
+Huesca,huesca,Segunda,segunda,1996,14,0,2025,1,2026-12-21
+Levante,levante,Segunda,segunda,1996,14,0,2024,1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,1996,13,0,2023,4,2026-12-21
+Girona,girona,Segunda,segunda,1996,13,1,2026,2,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,1996,13,1,2026,4,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,1996,13,2,2026,1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,1996,13,0,2014,1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,1996,12,3,2026,1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,1996,12,0,2018,2,2026-12-21
+Mirandés,mirandes,Segunda,segunda,1996,12,0,2025,3,2026-12-21
+Salamanca,salamanca,Segunda,segunda,1996,12,0,2010,2,2026-12-21
+Xerez,xerez,Segunda,segunda,1996,12,0,2012,1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,1996,11,0,2022,1,2026-12-21
+Lugo,lugo,Segunda,segunda,1996,11,0,2022,10,2026-12-21
+Real Murcia,murcia,Segunda,segunda,1996,11,0,2013,1,2026-12-21
+Hércules,hercules,Segunda,segunda,1996,10,0,2013,2,2026-12-21
+Málaga,malaga,Segunda,segunda,1996,10,0,2025,1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,1996,10,0,2022,7,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,1996,10,0,2020,1,2026-12-21
+Castellón,castellon,Segunda,segunda,1996,9,3,2026,5,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,1996,8,0,2017,3,2026-12-21
+Cartagena,cartagena,Segunda,segunda,1996,8,0,2024,5,2026-12-21
+Mallorca,mallorca,Segunda,segunda,1996,8,1,2026,2,2026-12-21
+Osasuna,osasuna,Segunda,segunda,1996,8,0,2018,1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,1996,8,0,2024,10,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,1996,8,0,2025,1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,1996,7,0,2002,5,2026-12-21
+Burgos,burgos,Segunda,segunda,1996,7,6,2026,7,2026-12-21
+Granada,granada,Segunda,segunda,1996,7,3,2026,1,2026-12-21
+Lleida,lleida,Segunda,segunda,1996,7,0,2005,5,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,1996,7,0,2007,10,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,1996,6,0,2011,2,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,1996,6,0,2025,1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,1996,6,1,2026,10,2026-12-21
+Getafe,getafe,Segunda,segunda,1996,5,0,2016,3,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,1996,5,0,2013,8,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,1996,5,0,2023,7,2026-12-21
+Atlético Madrid B,atletico-madrid-b,Segunda,segunda,1996,4,0,1999,2,2026-12-21
+CF Extremadura,extremadura-cf,Segunda,segunda,1996,4,0,2001,2,2026-12-21
+Ciudad de Murcia,ciudad-de-murcia,Segunda,segunda,1996,4,0,2006,4,2026-12-21
+Compostela,compostela,Segunda,segunda,1996,4,0,2002,8,2026-12-21
+FC Andorra,andorra,Segunda,segunda,1996,4,2,2026,7,2026-12-21
+Real Betis,real-betis,Segunda,segunda,1996,4,0,2014,1,2026-12-21
+Real Jaén,jaen,Segunda,segunda,1996,4,0,2013,10,2026-12-21
+Sevilla Atlético,sevilla-atletico,Segunda,segunda,1996,4,0,2017,9,2026-12-21
+Toledo,toledo,Segunda,segunda,1996,4,0,1999,7,2026-12-21
+Villarreal,villarreal,Segunda,segunda,1996,4,0,2012,2,2026-12-21
+CD Logroñés,logrones-cd,Segunda,segunda,1996,3,0,1999,16,2026-12-21
+CD Ourense,ourense,Segunda,segunda,1996,3,0,1998,15,2026-12-21
+CP Mérida,merida,Segunda,segunda,1996,3,0,1999,1,2026-12-21
+Eldense,eldense,Segunda,segunda,1996,3,1,2026,16,2026-12-21
+Fuenlabrada,fuenlabrada,Segunda,segunda,1996,3,0,2021,8,2026-12-21
+Málaga B,malaga-b,Segunda,segunda,1996,3,0,2005,16,2026-12-21
+Real Sociedad,real-sociedad,Segunda,segunda,1996,3,0,2009,1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,1996,3,2,2026,15,2026-12-21
+Reus Deportiu,reus,Segunda,segunda,1996,3,0,2018,9,2026-12-21
+Sevilla,sevilla,Segunda,segunda,1996,3,0,2000,1,2026-12-21
+Terrassa,terrassa,Segunda,segunda,1996,3,0,2004,13,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,1996,2,2,2026,11,2026-12-21
+Amorebieta,amorebieta,Segunda,segunda,1996,2,0,2023,19,2026-12-21
+Atlético de Madrid,atletico-madrid,Segunda,segunda,1996,2,0,2001,1,2026-12-21
+Cultural Leonesa,cultural-leonesa,Segunda,segunda,1996,2,0,2025,19,2026-12-21
+Espanyol,espanyol,Segunda,segunda,1996,2,0,2023,1,2026-12-21
+Extremadura UD,extremadura-ud,Segunda,segunda,1996,2,0,2019,13,2026-12-21
+Guadalajara,guadalajara,Segunda,segunda,1996,2,0,2012,16,2026-12-21
+Llagostera,llagostera,Segunda,segunda,1996,2,0,2015,9,2026-12-21
+Lorca Deportiva,lorca-deportiva,Segunda,segunda,1996,2,0,2006,5,2026-12-21
+UD Ibiza,ibiza,Segunda,segunda,1996,2,0,2022,15,2026-12-21
+Alcoyano,alcoyano,Segunda,segunda,1996,1,0,2011,21,2026-12-21
+Algeciras,algeciras,Segunda,segunda,1996,1,0,2003,22,2026-12-21
+Alicante,alicante,Segunda,segunda,1996,1,0,2008,20,2026-12-21
+Bilbao Athletic,bilbao-athletic,Segunda,segunda,1996,1,0,2015,22,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,1996,1,1,2026,,2026-12-21
+Granada 74,granada-74,Segunda,segunda,1996,1,0,2007,21,2026-12-21
+Lorca FC,lorca-fc,Segunda,segunda,1996,1,0,2017,21,2026-12-21
+Mallorca B,mallorca-b,Segunda,segunda,1996,1,0,1998,19,2026-12-21
+Pontevedra,pontevedra,Segunda,segunda,1996,1,0,2004,20,2026-12-21
+Rayo Majadahonda,rayo-majadahonda,Segunda,segunda,1996,1,0,2018,19,2026-12-21
+Real Unión,real-union,Segunda,segunda,1996,1,0,2009,21,2026-12-21
+UCAM Murcia,ucam-murcia,Segunda,segunda,1996,1,0,2016,19,2026-12-21
+UD Logroñés,logrones-ud,Segunda,segunda,1996,1,0,2020,20,2026-12-21
+Universidad de Las Palmas,universidad-las-palmas,Segunda,segunda,1996,1,0,2000,20,2026-12-21
+Vecindario,vecindario,Segunda,segunda,1996,1,0,2006,22,2026-12-21
+Écija,ecija,Segunda,segunda,1996,1,0,1996,20,2026-12-21

@@ -1,0 +1,1365 @@
+team,team_id,league,league_id,season,rating_at_end,peak_rating,peak_day,model_version,data_to
+FC Barcelona,barcelona,LaLiga,laliga,2026,1781,1781,2026-12-19,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026,1719,1719,2026-12-20,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026,1621,1627,2026-11-28,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026,1582,1582,2026-12-19,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026,1544,1557,2026-11-08,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026,1534,1534,2026-12-21,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026,1495,1495,2026-12-19,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026,1486,1486,2026-12-20,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026,1465,1489,2026-10-25,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026,1464,1496,2026-08-22,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026,1460,1486,2026-08-15,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026,1458,1458,2026-12-19,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026,1453,1474,2026-08-22,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026,1447,1488,2026-08-16,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026,1438,1462,2026-09-13,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026,1431,1464,2026-09-06,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026,1427,1460,2026-10-24,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026,1420,1462,2026-08-31,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026,1402,1444,2026-08-23,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026,1375,1452,2026-08-19,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2025,1718,1742,2026-05-10,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2025,1684,1715,2026-02-14,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2025,1589,1644,2025-11-29,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2025,1586,1604,2026-01-10,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2025,1547,1552,2026-02-15,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2025,1501,1523,2026-01-18,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2025,1497,1497,2026-05-23,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2025,1496,1579,2025-08-31,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2025,1481,1506,2026-04-04,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2025,1480,1480,2026-05-23,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2025,1464,1484,2025-10-04,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2025,1456,1461,2026-05-17,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2025,1454,1460,2026-04-22,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2025,1453,1477,2026-02-21,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2025,1451,1492,2025-09-28,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2025,1444,1449,2026-05-10,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2025,1442,1475,2025-10-05,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2025,1440,1452,2026-04-10,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2025,1438,1484,2025-12-22,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,2025,1379,1445,2025-08-15,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2024,1721,1722,2025-03-30,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2024,1701,1721,2025-01-25,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2024,1640,1644,2025-01-12,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2024,1593,1605,2025-05-18,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2024,1573,1573,2025-05-25,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2024,1537,1553,2025-05-04,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2024,1504,1504,2025-05-24,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2024,1483,1553,2024-12-08,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2024,1472,1472,2025-05-24,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2024,1465,1479,2025-03-29,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2024,1463,1469,2025-05-10,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2024,1462,1463,2024-09-24,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2024,1461,1573,2024-09-01,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2024,1458,1482,2025-03-09,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2024,1454,1472,2025-04-22,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2024,1442,1479,2025-04-06,match-1,2026-12-21
+Leganés,leganes,LaLiga,laliga,2024,1434,1467,2024-08-28,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2024,1430,1462,2024-11-29,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2024,1396,1442,2024-12-22,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2024,1311,1471,2024-08-19,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2023,1725,1735,2024-05-14,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2023,1672,1672,2024-05-26,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2023,1621,1656,2023-10-29,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2023,1581,1581,2024-05-24,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2023,1567,1577,2024-03-16,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2023,1556,1579,2023-12-09,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2023,1531,1565,2023-08-18,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2023,1521,1529,2024-02-25,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2023,1477,1508,2023-11-04,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2023,1471,1476,2023-09-01,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2023,1460,1463,2024-05-10,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2023,1458,1486,2024-01-20,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2023,1448,1461,2023-08-13,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2023,1445,1445,2024-05-26,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2023,1441,1466,2023-11-05,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2023,1435,1491,2024-02-10,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2023,1434,1472,2023-12-19,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2023,1402,1433,2023-08-11,match-1,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,2023,1378,1408,2023-09-01,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2023,1377,1483,2023-08-14,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2022,1671,1702,2023-02-12,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2022,1664,1712,2022-10-22,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2022,1651,1664,2023-05-03,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2022,1584,1592,2022-09-04,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2022,1576,1576,2023-06-04,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2022,1531,1563,2022-09-18,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2022,1523,1546,2022-10-08,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2022,1515,1564,2022-08-12,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2022,1489,1506,2023-05-13,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2022,1486,1500,2023-04-07,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2022,1464,1482,2022-11-10,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2022,1456,1462,2023-03-06,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2022,1448,1490,2022-08-27,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2022,1445,1448,2023-04-01,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2022,1442,1470,2023-02-19,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2022,1440,1455,2022-11-09,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2022,1433,1451,2023-01-21,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2022,1420,1492,2022-10-22,match-1,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,2022,1401,1409,2022-08-14,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2022,1363,1382,2022-08-15,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2021,1711,1722,2022-05-12,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2021,1657,1691,2022-04-03,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2021,1632,1656,2021-11-28,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2021,1590,1610,2021-12-18,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2021,1582,1591,2022-02-27,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2021,1567,1567,2022-05-20,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2021,1546,1577,2021-11-07,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2021,1529,1532,2022-05-15,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2021,1497,1503,2022-05-15,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2021,1463,1492,2021-12-20,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2021,1461,1473,2022-02-04,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2021,1458,1514,2021-08-14,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2021,1439,1472,2022-02-12,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2021,1427,1483,2021-08-27,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2021,1425,1483,2021-12-18,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2021,1425,1436,2021-08-22,match-1,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,2021,1422,1422,2022-05-22,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2021,1413,1446,2022-01-08,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2021,1394,1404,2022-02-18,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2021,1363,1403,2021-11-20,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2020,1697,1727,2021-04-25,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2020,1684,1684,2021-05-22,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2020,1667,1667,2021-05-22,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2020,1592,1609,2021-04-25,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2020,1559,1561,2021-01-08,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2020,1558,1575,2021-03-07,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2020,1514,1514,2021-05-22,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2020,1510,1532,2021-05-03,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2020,1494,1501,2021-05-16,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2020,1470,1526,2020-09-29,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2020,1468,1485,2020-09-29,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2020,1465,1489,2020-09-12,match-1,2026-12-21
+Huesca,huesca,LaLiga,laliga,2020,1439,1467,2020-09-13,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2020,1437,1495,2020-10-25,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2020,1434,1479,2021-02-20,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2020,1428,1472,2021-01-03,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2020,1402,1443,2020-09-13,match-1,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,2020,1402,1448,2020-10-30,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2020,1400,1410,2020-11-28,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2020,1378,1387,2020-10-23,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2019,1702,1715,2019-12-07,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2019,1680,1685,2020-07-16,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2019,1622,1626,2020-07-16,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2019,1581,1581,2020-07-19,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2019,1530,1532,2019-10-25,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2019,1517,1559,2020-02-08,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2019,1511,1529,2019-12-22,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2019,1501,1529,2020-07-01,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2019,1484,1484,2020-07-19,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2019,1480,1509,2019-12-01,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2019,1479,1552,2019-08-17,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2019,1466,1491,2019-10-04,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2019,1465,1484,2020-03-08,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2019,1457,1477,2020-06-27,match-1,2026-12-21
+Leganés,leganes,LaLiga,laliga,2019,1447,1447,2020-07-19,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2019,1443,1456,2019-11-02,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2019,1438,1449,2019-11-03,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2019,1403,1474,2019-08-25,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2019,1398,1413,2019-08-17,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2019,1396,1443,2019-11-24,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2018,1722,1743,2019-04-06,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2018,1623,1648,2019-01-26,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2018,1614,1691,2018-09-01,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2018,1561,1561,2019-05-18,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2018,1530,1544,2018-12-16,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2018,1521,1528,2019-05-05,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2018,1504,1528,2018-09-26,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2018,1503,1513,2019-04-24,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2018,1498,1516,2018-11-26,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2018,1495,1498,2019-02-10,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2018,1485,1501,2018-11-05,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2018,1480,1490,2018-12-16,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2018,1458,1483,2018-12-08,match-1,2026-12-21
+Leganés,leganes,LaLiga,laliga,2018,1451,1468,2019-05-03,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2018,1444,1454,2018-08-17,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2018,1437,1471,2018-10-28,match-1,2026-12-21
+Huesca,huesca,LaLiga,laliga,2018,1428,1453,2018-08-27,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2018,1421,1449,2018-10-21,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2018,1418,1463,2018-12-02,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2018,1408,1444,2018-09-14,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2017,1753,1781,2018-01-21,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2017,1708,1712,2018-03-31,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2017,1650,1691,2018-02-28,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2017,1548,1558,2018-04-14,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2017,1539,1550,2018-01-27,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2017,1516,1521,2017-09-10,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2017,1514,1554,2017-09-20,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2017,1495,1495,2018-05-19,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2017,1492,1549,2017-09-10,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2017,1488,1498,2018-02-10,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2017,1481,1490,2018-04-30,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2017,1468,1482,2018-04-17,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2017,1466,1466,2018-05-20,match-1,2026-12-21
+Girona,girona,LaLiga,laliga,2017,1459,1504,2018-03-09,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2017,1455,1459,2018-05-12,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2017,1451,1479,2017-09-21,match-1,2026-12-21
+Leganés,leganes,LaLiga,laliga,2017,1421,1467,2017-10-22,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2017,1385,1474,2017-08-21,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2017,1378,1411,2017-08-26,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2017,1332,1425,2017-09-17,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2016,1771,1777,2017-03-04,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2016,1744,1754,2017-01-07,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2016,1693,1707,2016-10-15,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2016,1571,1581,2017-04-30,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2016,1563,1566,2017-03-12,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2016,1558,1572,2017-01-22,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2016,1516,1523,2016-11-27,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2016,1500,1503,2017-05-14,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2016,1483,1492,2017-05-13,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2016,1482,1498,2017-04-09,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2016,1470,1470,2017-05-20,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2016,1457,1467,2017-04-16,match-1,2026-12-21
+Leganés,leganes,LaLiga,laliga,2016,1443,1476,2016-08-27,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2016,1438,1499,2017-02-19,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2016,1431,1483,2017-03-17,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2016,1424,1444,2017-01-20,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2016,1421,1450,2016-09-11,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2016,1394,1439,2016-09-11,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2016,1330,1394,2016-08-19,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2016,1313,1404,2016-08-20,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2015,1794,1794,2016-03-12,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2015,1753,1758,2016-04-20,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2015,1692,1702,2016-04-20,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2015,1554,1558,2016-03-13,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2015,1526,1555,2016-02-28,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2015,1516,1572,2016-02-28,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2015,1500,1500,2016-05-15,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2015,1498,1577,2015-08-22,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2015,1489,1493,2016-02-21,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2015,1487,1532,2015-10-31,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2015,1463,1475,2016-04-22,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2015,1450,1500,2015-08-23,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2015,1444,1444,2016-05-15,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2015,1429,1473,2015-12-19,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2015,1428,1498,2015-09-20,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2015,1417,1453,2015-08-22,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2015,1412,1454,2016-01-18,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2015,1401,1407,2016-05-08,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2015,1379,1409,2016-01-17,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2015,1367,1379,2016-04-15,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2014,1807,1815,2015-05-17,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2014,1758,1773,2014-12-12,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2014,1676,1691,2015-04-29,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2014,1603,1603,2015-05-23,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2014,1590,1591,2015-04-29,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2014,1543,1552,2014-08-30,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2014,1541,1585,2015-03-15,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2014,1510,1510,2015-05-23,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2014,1489,1533,2014-09-13,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2014,1477,1507,2014-12-21,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2014,1467,1477,2015-05-08,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2014,1442,1453,2015-05-17,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2014,1428,1463,2014-09-15,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2014,1415,1438,2014-09-14,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2014,1391,1415,2014-09-20,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2014,1391,1431,2015-04-09,match-1,2026-12-21
+Eibar,eibar,LaLiga,laliga,2014,1386,1445,2015-01-10,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2014,1385,1421,2014-08-24,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2014,1379,1433,2014-09-28,match-1,2026-12-21
+Córdoba,cordoba,LaLiga,laliga,2014,1323,1401,2014-09-12,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2013,1748,1778,2013-11-23,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2013,1742,1766,2014-04-26,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2013,1665,1676,2014-04-27,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2013,1557,1560,2014-05-02,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2013,1548,1571,2014-01-13,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2013,1543,1557,2014-04-20,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2013,1532,1563,2014-01-05,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2013,1516,1552,2013-08-17,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2013,1483,1486,2014-05-11,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2013,1478,1512,2013-09-27,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2013,1437,1466,2014-03-25,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2013,1436,1459,2013-10-20,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2013,1431,1459,2014-04-26,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2013,1427,1435,2014-05-10,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2013,1423,1468,2013-08-23,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2013,1422,1452,2013-10-31,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2013,1411,1443,2013-10-30,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2013,1405,1435,2013-08-18,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2013,1402,1491,2013-09-15,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2013,1394,1437,2013-08-18,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2012,1776,1801,2013-01-13,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2012,1745,1771,2012-11-17,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2012,1596,1602,2013-05-08,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2012,1565,1570,2013-05-26,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2012,1547,1547,2013-06-01,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2012,1517,1525,2013-05-12,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2012,1500,1539,2012-12-22,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2012,1491,1492,2013-05-26,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2012,1464,1519,2012-10-20,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2012,1464,1530,2012-08-26,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2012,1449,1469,2013-04-07,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2012,1448,1471,2013-04-21,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2012,1446,1464,2013-02-25,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2012,1446,1507,2012-08-27,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2012,1435,1435,2013-06-01,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2012,1431,1448,2012-08-19,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2012,1427,1481,2012-09-23,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2012,1425,1464,2013-04-07,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2012,1421,1474,2012-12-16,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2012,1406,1451,2012-12-22,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2011,1803,1806,2012-05-05,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2011,1794,1795,2012-05-02,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2011,1557,1581,2011-12-03,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2011,1545,1545,2012-05-13,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2011,1517,1537,2011-10-22,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2011,1511,1511,2012-05-13,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2011,1493,1535,2011-09-18,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2011,1485,1487,2012-05-05,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2011,1479,1511,2011-09-24,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2011,1473,1518,2012-03-04,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2011,1469,1491,2011-10-26,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2011,1465,1479,2012-03-25,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2011,1446,1446,2012-05-12,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2011,1446,1481,2012-02-04,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2011,1442,1490,2012-03-03,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2011,1441,1457,2011-10-16,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2011,1441,1472,2012-04-16,match-1,2026-12-21
+Granada,granada,LaLiga,laliga,2011,1434,1435,2012-05-05,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2011,1411,1447,2011-08-27,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2011,1349,1433,2012-01-15,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2010,1773,1805,2011-01-29,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2010,1761,1761,2011-05-21,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2010,1572,1580,2011-04-16,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2010,1531,1568,2010-09-19,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2010,1531,1594,2011-01-30,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2010,1522,1539,2011-04-30,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2010,1511,1516,2011-04-23,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2010,1482,1534,2010-08-29,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2010,1480,1480,2011-05-21,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2010,1472,1528,2011-01-09,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2010,1472,1472,2011-05-21,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2010,1461,1461,2011-05-21,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2010,1457,1461,2011-05-15,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2010,1449,1493,2011-01-23,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2010,1444,1454,2011-04-17,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2010,1438,1453,2011-05-10,match-1,2026-12-21
+Hércules,hercules,LaLiga,laliga,2010,1426,1502,2010-09-26,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2010,1426,1433,2010-11-21,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2010,1423,1464,2011-02-21,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2010,1369,1422,2010-10-03,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2009,1761,1761,2010-05-16,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2009,1728,1730,2010-05-08,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2009,1565,1609,2009-11-21,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2009,1559,1576,2010-02-22,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2009,1542,1553,2010-05-02,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2009,1539,1556,2010-01-02,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2009,1532,1532,2010-05-15,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2009,1508,1552,2009-08-30,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2009,1474,1536,2009-08-29,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2009,1474,1489,2010-04-11,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2009,1455,1471,2009-10-24,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2009,1454,1470,2010-02-27,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2009,1452,1481,2010-02-07,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2009,1433,1468,2010-02-07,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,2009,1427,1461,2009-09-13,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2009,1425,1447,2009-12-20,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2009,1424,1507,2009-11-29,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2009,1420,1447,2010-03-14,match-1,2026-12-21
+Xerez,xerez,LaLiga,laliga,2009,1417,1452,2009-08-30,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2009,1411,1448,2010-03-28,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2008,1708,1739,2009-05-02,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2008,1616,1675,2009-04-26,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2008,1588,1616,2008-10-19,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2008,1578,1578,2009-05-30,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2008,1558,1597,2008-11-09,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2008,1539,1543,2009-05-24,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2008,1527,1536,2008-11-09,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2008,1497,1506,2009-03-08,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2008,1489,1502,2008-12-14,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2008,1482,1482,2009-05-31,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2008,1479,1493,2009-01-25,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2008,1471,1480,2008-09-14,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2008,1468,1481,2009-04-19,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2008,1457,1496,2009-01-18,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2008,1449,1488,2008-12-14,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2008,1443,1469,2009-02-22,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2008,1441,1482,2008-09-21,match-1,2026-12-21
+Recreativo de Huelva,recreativo,LaLiga,laliga,2008,1419,1477,2008-08-31,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,2008,1405,1444,2008-11-30,match-1,2026-12-21
+Numancia,numancia,LaLiga,laliga,2008,1385,1436,2008-08-31,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2007,1652,1657,2008-05-07,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2007,1628,1686,2008-01-12,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2007,1602,1602,2008-05-18,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2007,1584,1584,2008-05-18,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2007,1556,1569,2008-01-13,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2007,1537,1537,2008-05-18,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2007,1494,1566,2007-09-30,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2007,1491,1509,2008-03-30,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2007,1489,1513,2008-03-16,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2007,1488,1504,2008-04-26,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2007,1479,1515,2007-10-31,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2007,1476,1490,2008-04-20,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2007,1475,1493,2008-04-13,match-1,2026-12-21
+Almería,almeria,LaLiga,laliga,2007,1470,1483,2008-04-19,match-1,2026-12-21
+Recreativo de Huelva,recreativo,LaLiga,laliga,2007,1467,1521,2007-09-26,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2007,1463,1490,2008-01-20,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2007,1460,1469,2008-04-19,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2007,1434,1509,2008-01-05,match-1,2026-12-21
+Real Murcia,murcia,LaLiga,laliga,2007,1386,1438,2008-01-06,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2007,1369,1429,2007-08-26,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2006,1679,1695,2006-11-25,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2006,1618,1625,2006-11-26,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2006,1590,1603,2006-12-20,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2006,1571,1609,2006-10-01,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2006,1544,1549,2006-08-27,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2006,1534,1556,2007-01-20,match-1,2026-12-21
+Recreativo de Huelva,recreativo,LaLiga,laliga,2006,1524,1535,2007-01-07,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2006,1514,1531,2007-04-07,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2006,1498,1512,2006-10-29,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2006,1485,1502,2007-01-14,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2006,1479,1490,2007-05-13,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2006,1463,1501,2006-10-21,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2006,1456,1514,2006-09-10,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2006,1455,1482,2006-09-10,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2006,1454,1490,2007-04-14,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2006,1452,1475,2007-02-25,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2006,1451,1482,2007-01-28,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2006,1436,1448,2007-02-25,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2006,1434,1445,2006-08-27,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,LaLiga,laliga,2006,1361,1423,2006-08-27,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2005,1683,1724,2006-01-29,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2005,1627,1650,2005-10-15,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2005,1605,1620,2006-04-30,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2005,1566,1566,2006-05-16,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2005,1555,1583,2005-12-21,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2005,1521,1523,2006-04-29,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2005,1513,1541,2006-03-18,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2005,1500,1511,2006-04-23,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2005,1496,1537,2005-12-17,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2005,1488,1508,2005-09-11,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2005,1483,1494,2006-03-22,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2005,1476,1538,2005-09-10,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2005,1474,1498,2006-03-26,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2005,1452,1498,2005-09-18,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2005,1451,1451,2006-05-13,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2005,1443,1478,2005-10-27,match-1,2026-12-21
+Cádiz,cadiz,LaLiga,laliga,2005,1441,1487,2005-10-23,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2005,1433,1436,2006-03-26,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2005,1429,1444,2006-02-12,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2005,1366,1478,2005-10-23,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2004,1677,1688,2005-05-08,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2004,1658,1658,2005-05-29,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2004,1604,1684,2004-09-26,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2004,1595,1595,2005-05-29,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2004,1551,1552,2005-05-21,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2004,1525,1555,2004-10-24,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2004,1522,1598,2004-08-28,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2004,1511,1517,2005-01-16,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2004,1509,1548,2005-04-17,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2004,1499,1529,2005-04-03,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2004,1480,1487,2004-10-03,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2004,1473,1517,2004-12-22,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2004,1468,1486,2005-05-01,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2004,1451,1456,2005-04-24,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2004,1434,1473,2004-09-12,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2004,1422,1443,2004-11-07,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2004,1420,1484,2004-09-26,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2004,1418,1487,2004-10-17,match-1,2026-12-21
+Albacete,albacete,LaLiga,laliga,2004,1395,1455,2005-01-09,match-1,2026-12-21
+Numancia,numancia,LaLiga,laliga,2004,1388,1455,2004-09-19,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2003,1675,1696,2004-05-09,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2003,1614,1631,2004-05-02,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2003,1609,1635,2003-10-25,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2003,1579,1667,2003-11-01,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2003,1537,1537,2004-03-07,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2003,1521,1579,2003-09-21,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2003,1513,1527,2004-04-25,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2003,1510,1526,2004-02-22,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2003,1477,1499,2004-01-24,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2003,1473,1496,2003-12-21,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2003,1473,1478,2003-09-03,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2003,1470,1494,2004-01-24,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2003,1464,1508,2004-04-11,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2003,1460,1471,2003-09-03,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2003,1459,1465,2004-03-28,match-1,2026-12-21
+Albacete,albacete,LaLiga,laliga,2003,1455,1458,2004-05-09,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2003,1448,1540,2003-09-02,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2003,1440,1476,2003-12-20,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2003,1429,1485,2003-11-30,match-1,2026-12-21
+Real Murcia,murcia,LaLiga,laliga,2003,1394,1480,2003-08-31,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2002,1670,1679,2003-04-05,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2002,1612,1641,2003-05-10,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2002,1605,1656,2003-03-02,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2002,1590,1604,2002-09-21,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2002,1583,1583,2003-06-22,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2002,1552,1580,2002-10-06,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2002,1510,1555,2002-12-08,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2002,1503,1504,2003-06-15,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2002,1501,1529,2003-04-12,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2002,1483,1517,2002-12-01,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2002,1476,1523,2002-10-06,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2002,1474,1490,2003-05-25,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2002,1459,1505,2003-02-16,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2002,1459,1465,2003-05-25,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2002,1459,1497,2002-12-21,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2002,1452,1477,2003-02-08,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2002,1450,1451,2003-02-16,match-1,2026-12-21
+Recreativo de Huelva,recreativo,LaLiga,laliga,2002,1399,1419,2003-04-27,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2002,1383,1478,2002-10-20,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2002,1381,1468,2003-01-26,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2001,1634,1634,2002-05-11,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2001,1628,1628,2002-05-10,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2001,1611,1654,2002-04-06,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2001,1610,1612,2002-05-05,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2001,1557,1579,2002-03-30,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2001,1520,1525,2002-02-24,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2001,1513,1535,2002-04-28,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2001,1509,1514,2002-04-07,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2001,1497,1574,2001-09-08,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2001,1485,1488,2002-05-05,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2001,1479,1479,2002-05-11,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2001,1478,1510,2001-08-26,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2001,1467,1529,2001-12-09,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2001,1463,1519,2001-09-30,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2001,1441,1460,2001-10-14,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2001,1431,1505,2001-10-07,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2001,1430,1459,2002-02-10,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2001,1429,1479,2002-01-13,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2001,1427,1479,2001-12-23,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,2001,1391,1441,2001-11-25,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2000,1639,1651,2001-04-22,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2000,1617,1627,2001-02-17,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,2000,1600,1600,2001-06-17,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2000,1590,1630,2001-02-03,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2000,1586,1633,2000-11-01,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2000,1533,1548,2000-09-24,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2000,1510,1539,2001-05-13,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,2000,1507,1560,2001-01-21,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2000,1505,1505,2001-06-16,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2000,1500,1513,2001-05-13,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2000,1476,1492,2000-09-09,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2000,1472,1517,2000-11-05,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2000,1454,1483,2000-09-09,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,2000,1452,1484,2001-02-25,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2000,1436,1436,2001-06-17,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2000,1430,1503,2001-01-27,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2000,1430,1518,2001-01-14,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,2000,1429,1447,2000-12-03,match-1,2026-12-21
+Las Palmas,las-palmas,LaLiga,laliga,2000,1429,1452,2000-10-28,match-1,2026-12-21
+Numancia,numancia,LaLiga,laliga,2000,1405,1442,2000-11-04,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1999,1606,1606,2000-05-19,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1999,1605,1670,1999-10-23,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1999,1585,1596,1999-12-18,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1999,1574,1581,2000-04-02,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1999,1563,1584,1999-09-12,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,1999,1545,1563,2000-05-07,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1999,1528,1579,1999-11-28,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1999,1525,1566,2000-04-16,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,1999,1496,1510,2000-04-30,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1999,1495,1543,1999-08-28,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1999,1486,1542,1999-08-21,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,1999,1483,1490,2000-05-06,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1999,1480,1480,2000-05-20,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1999,1464,1472,2000-02-06,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1999,1463,1465,2000-05-06,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1999,1444,1509,2000-01-29,match-1,2026-12-21
+Numancia,numancia,LaLiga,laliga,1999,1433,1455,2000-02-13,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1999,1422,1429,2000-05-14,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1999,1420,1467,1999-08-21,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1999,1382,1451,1999-10-12,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1998,1669,1682,1999-06-13,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1998,1587,1587,1999-06-20,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1998,1578,1606,1998-10-31,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1998,1573,1603,1999-04-11,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1998,1567,1567,1999-06-20,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,1998,1564,1575,1999-06-13,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1998,1553,1566,1999-05-23,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1998,1549,1549,1999-06-20,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1998,1540,1560,1999-01-24,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1998,1532,1532,1999-06-20,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1998,1517,1586,1999-01-10,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1998,1471,1520,1998-08-29,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1998,1462,1494,1998-11-15,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1998,1425,1478,1999-03-07,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1998,1419,1481,1998-09-20,match-1,2026-12-21
+CF Extremadura,extremadura-cf,LaLiga,laliga,1998,1413,1451,1998-08-30,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1998,1408,1454,1999-02-14,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,1998,1403,1450,1998-09-27,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,1998,1395,1434,1998-12-13,match-1,2026-12-21
+Salamanca,salamanca,LaLiga,laliga,1998,1373,1508,1998-09-20,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1997,1601,1690,1997-11-01,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1997,1594,1672,1997-11-30,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1997,1574,1574,1998-02-01,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1997,1571,1590,1997-10-18,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1997,1550,1560,1998-01-11,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1997,1531,1554,1997-11-16,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1997,1530,1567,1998-04-05,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1997,1526,1585,1997-09-01,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1997,1525,1591,1997-10-05,match-1,2026-12-21
+Salamanca,salamanca,LaLiga,laliga,1997,1512,1512,1998-05-15,match-1,2026-12-21
+Mallorca,mallorca,LaLiga,laliga,1997,1507,1514,1998-05-10,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1997,1502,1518,1997-12-21,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1997,1484,1490,1997-09-01,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1997,1480,1529,1997-09-14,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1997,1471,1478,1997-12-17,match-1,2026-12-21
+Compostela,compostela,LaLiga,laliga,1997,1464,1465,1997-09-07,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1997,1450,1469,1998-01-18,match-1,2026-12-21
+CP Mérida,merida,LaLiga,laliga,1997,1411,1425,1998-03-01,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1997,1408,1447,1997-12-06,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1997,1310,1417,1997-08-31,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1996,1686,1687,1997-05-24,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1996,1677,1702,1997-03-23,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1996,1614,1645,1997-05-12,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1996,1601,1644,1997-03-22,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1996,1564,1630,1997-01-12,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1996,1543,1603,1996-10-20,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1996,1541,1549,1997-06-16,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1996,1535,1586,1997-03-09,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1996,1524,1530,1997-06-01,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1996,1523,1573,1997-01-19,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1996,1516,1592,1996-09-28,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1996,1485,1503,1997-05-25,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1996,1484,1504,1996-11-24,match-1,2026-12-21
+Compostela,compostela,LaLiga,laliga,1996,1476,1476,1997-06-22,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1996,1459,1501,1996-09-15,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1996,1458,1497,1997-02-23,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1996,1440,1452,1996-09-22,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1996,1430,1477,1997-02-02,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1996,1399,1450,1996-11-30,match-1,2026-12-21
+CF Extremadura,extremadura-cf,LaLiga,laliga,1996,1395,1438,1996-09-01,match-1,2026-12-21
+Hércules,hercules,LaLiga,laliga,1996,1369,1457,1996-09-01,match-1,2026-12-21
+CD Logroñés,logrones-cd,LaLiga,laliga,1996,1282,1339,1996-10-02,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1995,1625,1650,1995-11-18,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1995,1621,1629,1996-03-03,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1995,1619,1645,1995-09-03,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1995,1601,1602,1996-03-27,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1995,1599,1611,1996-05-08,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1995,1597,1670,1996-01-27,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1995,1560,1560,1996-05-25,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1995,1544,1544,1996-05-25,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1995,1534,1596,1996-03-23,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1995,1493,1551,1995-09-03,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1995,1486,1486,1996-05-12,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1995,1484,1531,1995-09-03,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1995,1463,1528,1995-09-09,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1995,1446,1513,1995-09-17,match-1,2026-12-21
+Compostela,compostela,LaLiga,laliga,1995,1443,1502,1996-01-14,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1995,1440,1440,1996-05-25,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1995,1437,1477,1995-09-03,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1995,1424,1457,1996-04-21,match-1,2026-12-21
+Albacete,albacete,LaLiga,laliga,1995,1412,1452,1995-09-24,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1995,1395,1437,1996-03-24,match-1,2026-12-21
+CP Mérida,merida,LaLiga,laliga,1995,1392,1462,1995-09-09,match-1,2026-12-21
+Salamanca,salamanca,LaLiga,laliga,1995,1385,1459,1995-11-26,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1994,1665,1665,1995-06-18,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1994,1643,1668,1995-04-30,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1994,1599,1648,1994-11-19,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1994,1573,1573,1995-06-18,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1994,1569,1581,1995-05-21,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1994,1550,1553,1995-06-11,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1994,1533,1594,1994-10-29,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1994,1528,1534,1995-06-04,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1994,1522,1542,1994-10-01,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1994,1505,1536,1994-10-31,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1994,1503,1505,1995-03-18,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1994,1500,1527,1995-05-21,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1994,1494,1503,1995-04-02,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1994,1473,1513,1995-02-05,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1994,1456,1475,1994-10-02,match-1,2026-12-21
+Albacete,albacete,LaLiga,laliga,1994,1440,1463,1995-03-12,match-1,2026-12-21
+Compostela,compostela,LaLiga,laliga,1994,1439,1465,1994-11-06,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1994,1391,1449,1994-10-16,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1994,1350,1426,1994-09-04,match-1,2026-12-21
+CD Logroñés,logrones-cd,LaLiga,laliga,1994,1267,1464,1994-09-04,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1993,1666,1666,1994-05-15,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1993,1631,1636,1994-05-08,match-1,2026-12-21
+Real Zaragoza,zaragoza,LaLiga,laliga,1993,1586,1586,1994-05-15,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1993,1548,1571,1993-11-07,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1993,1548,1567,1994-03-27,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,1993,1536,1556,1993-12-19,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1993,1530,1558,1993-10-31,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1993,1505,1529,1993-11-28,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1993,1493,1523,1994-01-02,match-1,2026-12-21
+Real Oviedo,oviedo,LaLiga,laliga,1993,1483,1495,1994-02-06,match-1,2026-12-21
+Tenerife,tenerife,LaLiga,laliga,1993,1477,1514,1993-10-06,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1993,1468,1512,1993-10-24,match-1,2026-12-21
+CD Logroñés,logrones-cd,LaLiga,laliga,1993,1467,1493,1993-09-05,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1993,1465,1533,1993-10-24,match-1,2026-12-21
+Albacete,albacete,LaLiga,laliga,1993,1454,1525,1994-03-13,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1993,1441,1513,1993-09-19,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,LaLiga,laliga,1993,1437,1548,1994-01-23,match-1,2026-12-21
+Lleida,lleida,LaLiga,laliga,1993,1437,1493,1993-09-05,match-1,2026-12-21
+Real Valladolid,valladolid,LaLiga,laliga,1993,1419,1510,1993-09-12,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,1993,1407,1475,1993-09-12,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026,1620,1623,2026-12-13,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026,1600,1615,2026-08-15,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026,1591,1618,2026-10-24,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026,1563,1581,2026-11-29,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026,1556,1568,2026-10-03,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026,1534,1570,2026-08-22,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026,1527,1535,2026-12-07,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026,1522,1526,2026-11-07,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026,1522,1557,2026-09-13,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026,1504,1514,2026-08-28,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026,1499,1522,2026-08-15,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026,1498,1509,2026-11-29,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026,1485,1485,2026-12-19,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026,1485,1499,2026-08-16,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026,1468,1477,2026-10-10,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026,1460,1460,2026-12-21,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026,1458,1467,2026-09-13,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026,1451,1505,2026-09-04,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026,1427,1459,2026-09-12,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026,1423,1463,2026-09-05,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026,1422,1437,2026-11-21,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026,1383,1437,2026-08-15,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2025,1595,1595,2026-05-31,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2025,1575,1591,2025-11-21,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2025,1562,1562,2026-05-31,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2025,1559,1586,2025-11-22,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2025,1556,1565,2026-02-21,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2025,1553,1572,2026-04-24,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2025,1551,1556,2026-05-24,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2025,1527,1527,2026-05-31,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2025,1518,1537,2026-05-10,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2025,1516,1516,2026-05-30,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2025,1507,1511,2026-05-24,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2025,1501,1528,2026-02-14,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2025,1498,1607,2025-08-17,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2025,1488,1529,2026-03-28,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2025,1462,1544,2025-09-05,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2025,1454,1519,2025-09-13,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2025,1452,1473,2026-01-04,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2025,1449,1488,2026-03-15,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2025,1424,1529,2025-09-21,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2025,1423,1508,2025-09-01,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2025,1421,1477,2025-08-17,match-1,2026-12-21
+Cultural Leonesa,cultural-leonesa,Segunda,segunda,2025,1409,1464,2025-12-07,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2024,1597,1597,2025-06-01,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2024,1587,1587,2025-06-01,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2024,1571,1593,2025-01-12,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2024,1562,1562,2025-06-01,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2024,1553,1586,2024-09-14,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2024,1546,1546,2025-06-01,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2024,1543,1553,2024-11-23,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2024,1536,1560,2024-10-22,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2024,1523,1544,2025-03-16,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2024,1504,1544,2024-11-10,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2024,1501,1512,2025-04-04,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2024,1500,1541,2025-03-01,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2024,1491,1507,2025-05-02,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2024,1485,1516,2025-05-04,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2024,1483,1538,2024-09-08,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2024,1481,1481,2025-05-30,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2024,1480,1501,2024-09-21,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2024,1457,1472,2024-09-20,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2024,1450,1494,2024-08-19,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2024,1433,1459,2024-09-28,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2024,1374,1477,2024-08-17,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2024,1343,1457,2024-08-18,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2023,1589,1589,2024-06-02,match-1,2026-12-21
+Espanyol,espanyol,Segunda,segunda,2023,1582,1625,2023-10-05,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2023,1579,1594,2023-08-11,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2023,1574,1574,2024-06-02,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2023,1542,1585,2023-10-16,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2023,1540,1549,2024-03-09,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2023,1513,1524,2023-11-27,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2023,1508,1524,2024-05-18,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2023,1504,1551,2024-03-17,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2023,1502,1516,2024-03-24,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2023,1501,1526,2023-09-10,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2023,1497,1520,2023-10-03,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2023,1496,1546,2023-09-25,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2023,1481,1497,2024-03-16,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2023,1475,1506,2024-01-13,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2023,1470,1497,2024-02-03,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2023,1459,1479,2024-05-12,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2023,1458,1523,2023-08-18,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2023,1445,1475,2024-03-02,match-1,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,2023,1443,1487,2023-10-09,match-1,2026-12-21
+Amorebieta,amorebieta,Segunda,segunda,2023,1424,1449,2023-09-17,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2023,1418,1421,2024-05-26,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2022,1602,1602,2023-05-27,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2022,1587,1601,2023-02-26,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2022,1581,1596,2023-03-03,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2022,1561,1599,2022-09-12,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2022,1556,1564,2023-02-19,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2022,1536,1538,2023-05-06,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2022,1522,1522,2023-05-27,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2022,1515,1515,2023-05-27,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2022,1512,1547,2022-09-05,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2022,1509,1540,2023-01-06,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2022,1501,1505,2023-05-13,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2022,1496,1542,2022-08-12,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2022,1486,1503,2023-04-30,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2022,1482,1524,2022-12-04,match-1,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,2022,1480,1492,2023-04-01,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2022,1476,1476,2023-05-28,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2022,1473,1498,2022-09-03,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2022,1462,1466,2023-04-23,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2022,1456,1517,2022-12-05,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2022,1440,1482,2022-08-22,match-1,2026-12-21
+UD Ibiza,ibiza,Segunda,segunda,2022,1392,1456,2022-10-08,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2022,1375,1444,2022-09-04,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2021,1615,1615,2022-05-29,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2021,1609,1619,2021-12-11,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2021,1596,1615,2022-02-27,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2021,1568,1579,2022-04-18,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2021,1557,1557,2022-05-29,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2021,1548,1551,2022-04-30,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2021,1544,1583,2021-08-14,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2021,1542,1619,2021-08-22,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2021,1521,1552,2022-02-19,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2021,1497,1497,2022-05-29,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2021,1484,1508,2022-02-13,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2021,1482,1493,2022-03-11,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2021,1482,1486,2022-04-10,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2021,1476,1531,2021-10-16,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2021,1469,1510,2021-12-12,match-1,2026-12-21
+UD Ibiza,ibiza,Segunda,segunda,2021,1455,1484,2022-01-22,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2021,1442,1490,2021-09-12,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2021,1438,1464,2022-03-19,match-1,2026-12-21
+Amorebieta,amorebieta,Segunda,segunda,2021,1431,1450,2021-11-03,match-1,2026-12-21
+Fuenlabrada,fuenlabrada,Segunda,segunda,2021,1419,1514,2021-10-10,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2021,1413,1455,2021-10-24,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2021,1411,1475,2021-08-14,match-1,2026-12-21
+Espanyol,espanyol,Segunda,segunda,2020,1640,1655,2021-05-02,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2020,1605,1616,2020-09-12,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2020,1599,1620,2021-02-27,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2020,1574,1580,2021-03-30,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2020,1560,1573,2021-01-19,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2020,1556,1556,2021-05-30,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2020,1520,1542,2021-03-30,match-1,2026-12-21
+Fuenlabrada,fuenlabrada,Segunda,segunda,2020,1513,1528,2021-03-29,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2020,1503,1510,2021-03-21,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2020,1494,1501,2021-05-17,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2020,1492,1521,2020-10-21,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2020,1485,1535,2020-09-26,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2020,1484,1494,2020-09-19,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2020,1476,1502,2020-10-11,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2020,1472,1495,2021-03-27,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2020,1470,1494,2021-02-07,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2020,1466,1478,2020-10-31,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2020,1442,1442,2021-05-30,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2020,1427,1470,2021-02-08,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2020,1423,1468,2020-09-12,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2020,1408,1470,2020-10-11,match-1,2026-12-21
+UD Logroñés,logrones-ud,Segunda,segunda,2020,1394,1469,2020-11-26,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2019,1581,1609,2019-08-25,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2019,1573,1585,2019-10-19,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2019,1551,1589,2019-09-08,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2019,1547,1574,2020-01-19,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2019,1547,1578,2019-08-17,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2019,1534,1582,2019-11-24,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2019,1519,1519,2020-07-20,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2019,1514,1526,2020-06-18,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2019,1510,1556,2020-03-08,match-1,2026-12-21
+Fuenlabrada,fuenlabrada,Segunda,segunda,2019,1500,1507,2019-12-06,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2019,1498,1514,2020-07-04,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2019,1495,1502,2020-07-17,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2019,1494,1494,2020-07-20,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2019,1490,1554,2019-08-18,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2019,1488,1492,2020-03-08,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2019,1482,1492,2019-08-23,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2019,1464,1497,2020-06-21,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2019,1460,1477,2020-06-18,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2019,1449,1456,2019-08-24,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2019,1448,1498,2019-12-21,match-1,2026-12-21
+Extremadura UD,extremadura-ud,Segunda,segunda,2019,1443,1477,2019-10-05,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2019,1413,1463,2019-10-01,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,2018,1609,1609,2019-06-08,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2018,1591,1591,2019-06-08,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2018,1569,1596,2018-11-24,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2018,1566,1568,2019-05-20,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2018,1563,1575,2019-05-26,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2018,1536,1541,2019-05-05,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2018,1527,1569,2018-09-02,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2018,1526,1529,2019-04-21,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2018,1517,1557,2018-09-08,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2018,1516,1530,2019-02-23,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2018,1510,1526,2019-05-25,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2018,1496,1539,2018-09-23,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2018,1490,1542,2018-08-26,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2018,1484,1517,2018-08-25,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2018,1473,1486,2019-05-18,match-1,2026-12-21
+Extremadura UD,extremadura-ud,Segunda,segunda,2018,1472,1472,2019-06-04,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2018,1462,1465,2018-09-01,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2018,1459,1543,2018-11-25,match-1,2026-12-21
+Rayo Majadahonda,rayo-majadahonda,Segunda,segunda,2018,1449,1467,2019-04-06,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2018,1422,1497,2018-08-18,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2018,1420,1476,2018-08-20,match-1,2026-12-21
+Reus Deportiu,reus,Segunda,segunda,2018,1342,1466,2018-09-01,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2017,1583,1612,2018-05-07,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2017,1575,1600,2018-02-11,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2017,1564,1591,2017-09-02,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2017,1557,1557,2018-06-02,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2017,1545,1575,2018-01-14,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2017,1544,1575,2017-08-28,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2017,1544,1544,2018-06-02,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,2017,1529,1547,2017-10-15,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2017,1518,1550,2018-02-04,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2017,1516,1527,2018-04-29,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2017,1507,1533,2017-12-20,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2017,1502,1504,2017-08-25,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2017,1494,1499,2017-09-10,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2017,1477,1525,2017-10-15,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2017,1466,1500,2017-08-20,match-1,2026-12-21
+Reus Deportiu,reus,Segunda,segunda,2017,1460,1500,2017-08-21,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2017,1460,1516,2018-01-27,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2017,1459,1477,2018-03-02,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2017,1455,1467,2018-03-16,match-1,2026-12-21
+Cultural Leonesa,cultural-leonesa,Segunda,segunda,2017,1447,1464,2017-09-17,match-1,2026-12-21
+Sevilla Atlético,sevilla-atletico,Segunda,segunda,2017,1404,1462,2017-08-19,match-1,2026-12-21
+Lorca FC,lorca-fc,Segunda,segunda,2017,1396,1467,2017-09-30,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2016,1596,1656,2017-03-12,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2016,1594,1620,2017-03-19,match-1,2026-12-21
+Getafe,getafe,Segunda,segunda,2016,1569,1570,2017-06-04,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2016,1551,1553,2017-05-28,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2016,1544,1609,2016-08-20,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2016,1543,1551,2017-04-30,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2016,1534,1543,2017-05-01,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2016,1519,1538,2017-02-18,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2016,1517,1539,2016-08-28,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2016,1495,1530,2016-09-20,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2016,1494,1509,2016-10-30,match-1,2026-12-21
+Reus Deportiu,reus,Segunda,segunda,2016,1488,1498,2016-10-22,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2016,1485,1531,2016-10-08,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2016,1481,1507,2016-09-11,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2016,1474,1513,2016-08-20,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2016,1468,1528,2017-02-12,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2016,1465,1500,2016-10-09,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2016,1456,1487,2016-11-11,match-1,2026-12-21
+UCAM Murcia,ucam-murcia,Segunda,segunda,2016,1447,1474,2016-09-25,match-1,2026-12-21
+Sevilla Atlético,sevilla-atletico,Segunda,segunda,2016,1445,1458,2017-05-12,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2016,1430,1513,2016-09-11,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2016,1404,1488,2016-10-02,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2015,1615,1615,2016-06-04,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2015,1593,1595,2016-03-06,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2015,1551,1553,2016-05-29,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2015,1550,1550,2016-06-04,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2015,1528,1531,2016-05-29,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2015,1525,1548,2016-05-14,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2015,1523,1535,2015-10-24,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2015,1520,1526,2016-05-08,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2015,1513,1592,2015-09-20,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,2015,1512,1512,2016-06-04,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2015,1507,1590,2015-08-30,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2015,1505,1560,2015-08-23,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2015,1494,1494,2016-06-04,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2015,1492,1511,2016-05-21,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2015,1476,1533,2016-02-28,match-1,2026-12-21
+Llagostera,llagostera,Segunda,segunda,2015,1474,1497,2015-10-18,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2015,1472,1472,2016-06-04,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2015,1467,1536,2016-02-07,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2015,1460,1493,2016-03-27,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2015,1444,1537,2015-12-06,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2015,1399,1474,2015-11-08,match-1,2026-12-21
+Bilbao Athletic,bilbao-athletic,Segunda,segunda,2015,1382,1449,2015-09-19,match-1,2026-12-21
+Real Betis,real-betis,Segunda,segunda,2014,1638,1671,2015-05-24,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2014,1633,1633,2015-06-07,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2014,1607,1612,2015-05-31,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2014,1591,1627,2015-02-15,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2014,1580,1584,2015-01-11,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2014,1519,1539,2015-02-10,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2014,1508,1513,2015-04-12,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2014,1506,1538,2014-08-24,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2014,1504,1520,2015-03-22,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2014,1491,1524,2015-02-15,match-1,2026-12-21
+Llagostera,llagostera,Segunda,segunda,2014,1490,1494,2015-05-17,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2014,1480,1480,2015-06-07,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2014,1475,1516,2015-04-11,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2014,1472,1472,2015-06-07,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,2014,1461,1585,2014-08-30,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2014,1459,1487,2015-04-04,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2014,1453,1503,2014-11-09,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2014,1453,1495,2014-11-22,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2014,1448,1456,2015-05-31,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2014,1420,1577,2014-09-13,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2014,1410,1502,2014-10-11,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2014,1401,1462,2014-10-12,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2013,1584,1631,2013-08-31,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2013,1564,1564,2014-06-07,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2013,1553,1579,2014-02-22,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2013,1539,1539,2014-06-08,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2013,1533,1550,2013-09-01,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2013,1526,1559,2013-08-24,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2013,1518,1524,2014-05-11,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2013,1514,1521,2013-09-29,match-1,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,2013,1508,1550,2013-08-18,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2013,1508,1544,2013-11-23,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2013,1503,1577,2013-10-20,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2013,1498,1529,2014-03-09,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2013,1497,1568,2013-08-18,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2013,1486,1532,2013-09-22,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2013,1481,1534,2013-10-27,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2013,1481,1481,2014-06-07,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2013,1476,1525,2014-04-20,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2013,1456,1510,2013-11-16,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2013,1456,1460,2014-05-25,match-1,2026-12-21
+Real Jaén,jaen,Segunda,segunda,2013,1455,1484,2014-02-23,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2013,1450,1517,2013-08-31,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2013,1413,1472,2013-09-08,match-1,2026-12-21
+Villarreal,villarreal,Segunda,segunda,2012,1663,1663,2013-06-08,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2012,1598,1612,2013-03-03,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2012,1575,1604,2013-03-02,match-1,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,2012,1554,1554,2013-06-08,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2012,1549,1574,2012-08-19,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2012,1545,1576,2013-05-04,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2012,1526,1588,2012-12-02,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2012,1522,1546,2013-03-24,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2012,1510,1586,2013-01-27,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2012,1509,1584,2012-08-18,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2012,1503,1526,2013-03-31,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2012,1503,1504,2013-05-26,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2012,1496,1544,2013-02-09,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2012,1475,1527,2012-09-22,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2012,1466,1509,2012-10-26,match-1,2026-12-21
+Lugo,lugo,Segunda,segunda,2012,1460,1475,2013-04-06,match-1,2026-12-21
+Guadalajara,guadalajara,Segunda,segunda,2012,1459,1474,2013-04-07,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2012,1449,1481,2012-10-13,match-1,2026-12-21
+Mirandés,mirandes,Segunda,segunda,2012,1437,1460,2012-09-15,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2012,1431,1469,2012-11-17,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2012,1405,1492,2013-03-03,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2012,1365,1467,2012-08-18,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2011,1654,1659,2012-05-27,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,Segunda,segunda,2011,1654,1655,2012-05-16,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2011,1625,1644,2012-05-27,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2011,1594,1623,2011-10-29,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2011,1575,1596,2012-02-18,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2011,1566,1570,2012-05-05,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2011,1548,1558,2011-11-26,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2011,1525,1525,2012-06-03,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2011,1506,1536,2012-02-17,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2011,1497,1497,2012-06-02,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2011,1492,1546,2012-03-10,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2011,1480,1486,2012-03-17,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2011,1477,1613,2012-01-07,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2011,1458,1473,2012-05-05,match-1,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,2011,1449,1474,2012-05-19,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2011,1448,1514,2011-08-27,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2011,1422,1435,2011-08-27,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2011,1421,1518,2011-11-12,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2011,1418,1507,2011-10-15,match-1,2026-12-21
+Guadalajara,guadalajara,Segunda,segunda,2011,1413,1490,2011-09-24,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2011,1412,1453,2011-09-04,match-1,2026-12-21
+Alcoyano,alcoyano,Segunda,segunda,2011,1366,1451,2011-10-08,match-1,2026-12-21
+Real Betis,real-betis,Segunda,segunda,2010,1653,1682,2011-01-15,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2010,1585,1598,2011-02-05,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2010,1577,1622,2010-09-12,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2010,1569,1569,2011-06-04,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,2010,1568,1571,2011-04-15,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2010,1562,1564,2011-05-12,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2010,1542,1562,2011-04-30,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2010,1527,1593,2011-02-26,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2010,1513,1590,2010-10-02,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2010,1511,1536,2011-01-08,match-1,2026-12-21
+Alcorcón,alcorcon,Segunda,segunda,2010,1507,1513,2011-05-29,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2010,1479,1496,2011-05-07,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2010,1477,1509,2011-03-01,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2010,1469,1501,2011-02-26,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2010,1469,1472,2011-04-30,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2010,1461,1516,2010-09-17,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2010,1460,1584,2010-08-28,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2010,1441,1531,2010-09-11,match-1,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,2010,1431,1509,2010-09-11,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2010,1419,1504,2010-10-15,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2010,1397,1422,2010-08-28,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2010,1383,1499,2010-10-04,match-1,2026-12-21
+Real Betis,real-betis,Segunda,segunda,2009,1627,1661,2009-09-20,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2009,1616,1634,2010-01-17,match-1,2026-12-21
+Real Sociedad,real-sociedad,Segunda,segunda,2009,1571,1602,2010-01-16,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2009,1566,1583,2010-05-29,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2009,1530,1606,2009-09-05,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2009,1530,1550,2010-05-22,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2009,1529,1554,2009-12-19,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2009,1520,1578,2009-09-06,match-1,2026-12-21
+Cartagena,cartagena,Segunda,segunda,2009,1505,1548,2009-11-08,match-1,2026-12-21
+Villarreal B,villarreal-b,Segunda,segunda,2009,1494,1528,2010-04-30,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2009,1489,1489,2010-06-19,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2009,1489,1511,2010-03-27,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2009,1479,1492,2010-01-10,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2009,1474,1518,2009-12-13,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2009,1472,1492,2010-04-09,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2009,1468,1486,2010-04-25,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2009,1464,1492,2010-03-27,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2009,1459,1484,2009-10-04,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2009,1453,1516,2009-08-30,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2009,1428,1535,2009-08-30,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2009,1427,1474,2010-04-04,match-1,2026-12-21
+Real Unión,real-union,Segunda,segunda,2009,1409,1455,2009-10-11,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2008,1683,1684,2009-06-13,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2008,1628,1628,2009-06-20,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2008,1605,1615,2009-06-13,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2008,1599,1606,2009-05-30,match-1,2026-12-21
+Real Sociedad,real-sociedad,Segunda,segunda,2008,1570,1598,2008-09-21,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2008,1555,1555,2009-06-21,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2008,1544,1547,2009-04-18,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2008,1526,1542,2009-01-03,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2008,1524,1566,2009-05-03,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2008,1519,1564,2008-09-07,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2008,1496,1559,2008-08-30,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2008,1489,1518,2009-05-24,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2008,1482,1482,2009-06-20,match-1,2026-12-21
+Huesca,huesca,Segunda,segunda,2008,1478,1499,2009-01-04,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2008,1474,1543,2009-01-17,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2008,1470,1521,2009-01-03,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2008,1461,1503,2008-08-31,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2008,1440,1491,2008-09-14,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2008,1424,1503,2008-10-18,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2008,1370,1462,2008-09-07,match-1,2026-12-21
+Alicante,alicante,Segunda,segunda,2008,1365,1422,2008-09-28,match-1,2026-12-21
+Sevilla Atlético,sevilla-atletico,Segunda,segunda,2008,1300,1456,2008-09-13,match-1,2026-12-21
+Real Sociedad,real-sociedad,Segunda,segunda,2007,1596,1612,2008-05-24,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2007,1568,1569,2008-05-10,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2007,1564,1588,2008-05-11,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2007,1540,1574,2008-03-16,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2007,1533,1624,2007-08-26,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2007,1533,1533,2008-06-14,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2007,1522,1541,2008-02-09,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2007,1521,1523,2008-06-07,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2007,1507,1551,2007-09-08,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2007,1503,1503,2008-06-15,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2007,1498,1509,2008-05-31,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2007,1496,1569,2007-08-26,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2007,1489,1508,2007-08-25,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2007,1487,1494,2007-08-26,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2007,1477,1502,2007-11-04,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2007,1473,1507,2008-03-16,match-1,2026-12-21
+Sevilla Atlético,sevilla-atletico,Segunda,segunda,2007,1459,1500,2008-03-02,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2007,1456,1534,2007-11-11,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2007,1455,1459,2008-05-11,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2007,1453,1478,2007-08-26,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2007,1449,1483,2007-10-14,match-1,2026-12-21
+Granada 74,granada-74,Segunda,segunda,2007,1420,1480,2008-02-03,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2006,1616,1627,2007-04-22,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2006,1583,1607,2007-04-22,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2006,1572,1626,2006-09-03,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2006,1549,1587,2007-05-05,match-1,2026-12-21
+Ciudad de Murcia,ciudad-de-murcia,Segunda,segunda,2006,1543,1550,2006-10-08,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2006,1521,1534,2007-06-03,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2006,1516,1544,2007-03-04,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,2006,1515,1557,2006-09-30,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2006,1511,1587,2006-11-12,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2006,1505,1505,2007-06-16,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2006,1503,1606,2006-09-16,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2006,1502,1558,2006-11-25,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2006,1501,1512,2007-05-12,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2006,1495,1508,2007-03-18,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2006,1492,1499,2006-10-07,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2006,1489,1522,2006-11-18,match-1,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,2006,1463,1485,2006-08-27,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2006,1456,1497,2007-03-17,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2006,1455,1502,2007-01-14,match-1,2026-12-21
+Lorca Deportiva,lorca-deportiva,Segunda,segunda,2006,1432,1541,2006-08-27,match-1,2026-12-21
+Ponferradina,ponferradina,Segunda,segunda,2006,1424,1483,2006-10-01,match-1,2026-12-21
+Vecindario,vecindario,Segunda,segunda,2006,1356,1438,2006-09-02,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2005,1658,1660,2006-06-04,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2005,1587,1604,2005-09-18,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2005,1561,1574,2006-06-03,match-1,2026-12-21
+Lorca Deportiva,lorca-deportiva,Segunda,segunda,2005,1546,1557,2006-05-27,match-1,2026-12-21
+Ciudad de Murcia,ciudad-de-murcia,Segunda,segunda,2005,1544,1544,2006-06-17,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2005,1542,1589,2006-01-07,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2005,1531,1563,2005-09-04,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2005,1520,1546,2006-04-02,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2005,1515,1578,2005-09-03,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2005,1497,1554,2005-10-23,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2005,1496,1567,2005-12-03,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2005,1489,1566,2005-10-08,match-1,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,2005,1485,1507,2006-05-21,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2005,1481,1525,2005-09-25,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2005,1471,1471,2006-06-17,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2005,1468,1477,2005-09-11,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2005,1468,1494,2005-12-11,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2005,1459,1550,2005-08-28,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,2005,1445,1482,2005-09-18,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,2005,1443,1481,2005-11-06,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2005,1413,1482,2006-01-22,match-1,2026-12-21
+Málaga B,malaga-b,Segunda,segunda,2005,1382,1448,2005-11-20,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2004,1620,1623,2005-05-15,match-1,2026-12-21
+Celta de Vigo,celta,Segunda,segunda,2004,1596,1650,2005-04-10,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2004,1588,1598,2005-04-17,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2004,1576,1609,2005-01-23,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2004,1556,1562,2005-03-13,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2004,1534,1623,2004-09-04,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2004,1527,1570,2004-09-12,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2004,1510,1529,2004-10-31,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2004,1508,1513,2005-03-06,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2004,1504,1543,2005-05-21,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2004,1503,1554,2004-08-29,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2004,1479,1479,2005-06-18,match-1,2026-12-21
+Ciudad de Murcia,ciudad-de-murcia,Segunda,segunda,2004,1463,1477,2005-06-12,match-1,2026-12-21
+Pontevedra,pontevedra,Segunda,segunda,2004,1463,1463,2005-06-18,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2004,1461,1495,2004-12-05,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2004,1459,1498,2004-10-24,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2004,1459,1515,2005-02-19,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2004,1457,1503,2005-02-06,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2004,1457,1506,2004-08-29,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,2004,1444,1477,2005-01-30,match-1,2026-12-21
+Terrassa,terrassa,Segunda,segunda,2004,1420,1493,2004-09-26,match-1,2026-12-21
+Málaga B,malaga-b,Segunda,segunda,2004,1419,1462,2004-10-09,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2003,1609,1610,2004-06-13,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2003,1596,1596,2004-06-19,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,2003,1586,1592,2004-05-22,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2003,1568,1594,2004-04-24,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2003,1566,1602,2004-02-15,match-1,2026-12-21
+Getafe,getafe,Segunda,segunda,2003,1560,1560,2004-06-19,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2003,1533,1566,2003-09-13,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2003,1524,1563,2004-02-08,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2003,1506,1550,2004-04-03,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2003,1505,1528,2003-12-20,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2003,1497,1517,2004-05-22,match-1,2026-12-21
+Terrassa,terrassa,Segunda,segunda,2003,1469,1494,2004-04-18,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2003,1469,1510,2003-11-08,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2003,1468,1502,2003-11-23,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,2003,1456,1566,2003-09-20,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2003,1452,1488,2003-10-26,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2003,1449,1505,2003-11-16,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2003,1448,1454,2003-09-07,match-1,2026-12-21
+Málaga B,malaga-b,Segunda,segunda,2003,1446,1447,2004-06-13,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2003,1446,1561,2003-09-06,match-1,2026-12-21
+Ciudad de Murcia,ciudad-de-murcia,Segunda,segunda,2003,1445,1476,2003-11-02,match-1,2026-12-21
+Algeciras,algeciras,Segunda,segunda,2003,1401,1461,2003-10-12,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2002,1626,1634,2003-06-21,match-1,2026-12-21
+Real Zaragoza,zaragoza,Segunda,segunda,2002,1583,1617,2002-12-08,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2002,1571,1605,2002-08-31,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2002,1568,1594,2003-05-10,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2002,1563,1586,2003-03-01,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2002,1561,1561,2003-06-28,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2002,1534,1551,2003-04-27,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2002,1531,1555,2003-03-09,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2002,1503,1540,2002-09-21,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2002,1498,1526,2003-05-10,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2002,1489,1577,2002-12-21,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2002,1487,1511,2002-09-01,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2002,1485,1508,2003-04-13,match-1,2026-12-21
+Compostela,compostela,Segunda,segunda,2002,1477,1477,2003-06-29,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2002,1475,1500,2003-01-26,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2002,1465,1469,2003-06-07,match-1,2026-12-21
+Terrassa,terrassa,Segunda,segunda,2002,1460,1498,2002-11-10,match-1,2026-12-21
+Getafe,getafe,Segunda,segunda,2002,1456,1479,2003-05-25,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2002,1453,1493,2003-03-22,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2002,1432,1490,2002-11-24,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2002,1430,1518,2002-09-14,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,2002,1355,1466,2002-10-06,match-1,2026-12-21
+Racing de Santander,racing-santander,Segunda,segunda,2001,1625,1635,2002-04-28,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,Segunda,segunda,2001,1608,1657,2002-01-06,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2001,1561,1570,2002-05-19,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2001,1552,1552,2002-05-25,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2001,1546,1548,2002-05-19,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2001,1538,1538,2002-05-25,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2001,1522,1629,2001-10-21,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,2001,1502,1579,2001-09-09,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2001,1495,1532,2001-10-03,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2001,1494,1548,2002-02-17,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2001,1491,1491,2002-05-25,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2001,1485,1502,2002-04-28,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2001,1482,1511,2001-09-08,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2001,1473,1508,2001-10-14,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2001,1472,1508,2002-03-23,match-1,2026-12-21
+Gimnàstic de Tarragona,gimnastic,Segunda,segunda,2001,1467,1467,2002-05-25,match-1,2026-12-21
+Polideportivo Ejido,poli-ejido,Segunda,segunda,2001,1462,1462,2002-05-25,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,2001,1460,1495,2001-12-09,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,2001,1457,1483,2002-03-10,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2001,1456,1506,2001-09-30,match-1,2026-12-21
+CF Extremadura,extremadura-cf,Segunda,segunda,2001,1443,1523,2001-09-29,match-1,2026-12-21
+Real Jaén,jaen,Segunda,segunda,2001,1409,1493,2001-09-08,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,Segunda,segunda,2000,1623,1623,2001-06-17,match-1,2026-12-21
+Sevilla,sevilla,Segunda,segunda,2000,1614,1614,2001-06-16,match-1,2026-12-21
+Real Betis,real-betis,Segunda,segunda,2000,1605,1609,2001-02-11,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2000,1585,1587,2001-04-01,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,2000,1533,1558,2001-05-05,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2000,1529,1547,2000-12-10,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2000,1525,1537,2001-03-25,match-1,2026-12-21
+Levante,levante,Segunda,segunda,2000,1520,1524,2000-11-01,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,2000,1517,1561,2001-02-18,match-1,2026-12-21
+CF Extremadura,extremadura-cf,Segunda,segunda,2000,1507,1534,2000-12-20,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2000,1501,1515,2000-11-26,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2000,1483,1525,2001-03-11,match-1,2026-12-21
+Real Jaén,jaen,Segunda,segunda,2000,1482,1491,2001-06-10,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,2000,1481,1519,2001-01-07,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2000,1475,1513,2000-10-29,match-1,2026-12-21
+Real Murcia,murcia,Segunda,segunda,2000,1471,1511,2001-02-25,match-1,2026-12-21
+Racing de Ferrol,racing-ferrol,Segunda,segunda,2000,1468,1468,2001-06-16,match-1,2026-12-21
+Elche,elche,Segunda,segunda,2000,1450,1478,2000-09-10,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,2000,1425,1545,2000-09-10,match-1,2026-12-21
+Compostela,compostela,Segunda,segunda,2000,1423,1523,2000-09-10,match-1,2026-12-21
+Getafe,getafe,Segunda,segunda,2000,1411,1447,2000-09-09,match-1,2026-12-21
+Universidad de Las Palmas,universidad-las-palmas,Segunda,segunda,2000,1371,1446,2000-09-03,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1999,1587,1603,1999-10-17,match-1,2026-12-21
+Villarreal,villarreal,Segunda,segunda,1999,1575,1589,2000-04-30,match-1,2026-12-21
+CP Mérida,merida,Segunda,segunda,1999,1550,1553,1999-09-04,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,1999,1545,1552,2000-04-02,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,1999,1537,1537,2000-06-04,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,1999,1537,1611,1999-11-27,match-1,2026-12-21
+CF Extremadura,extremadura-cf,Segunda,segunda,1999,1528,1612,1999-10-03,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,1999,1517,1592,1999-12-12,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,1999,1514,1528,1999-12-19,match-1,2026-12-21
+Compostela,compostela,Segunda,segunda,1999,1506,1571,1999-09-11,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1999,1494,1508,1999-11-21,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,1999,1494,1503,2000-05-27,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,1999,1488,1540,2000-01-16,match-1,2026-12-21
+Atlético Madrid B,atletico-madrid-b,Segunda,segunda,1999,1483,1574,1999-08-29,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,1999,1481,1495,2000-05-21,match-1,2026-12-21
+Levante,levante,Segunda,segunda,1999,1476,1501,1999-12-05,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,1999,1466,1515,2000-03-25,match-1,2026-12-21
+CD Logroñés,logrones-cd,Segunda,segunda,1999,1464,1488,2000-01-30,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,1999,1449,1493,1999-09-18,match-1,2026-12-21
+Elche,elche,Segunda,segunda,1999,1447,1466,2000-04-22,match-1,2026-12-21
+Toledo,toledo,Segunda,segunda,1999,1436,1480,1999-09-05,match-1,2026-12-21
+Getafe,getafe,Segunda,segunda,1999,1428,1471,2000-01-04,match-1,2026-12-21
+Atlético Madrid B,atletico-madrid-b,Segunda,segunda,1998,1593,1593,1999-06-20,match-1,2026-12-21
+Málaga,malaga,Segunda,segunda,1998,1588,1597,1999-06-13,match-1,2026-12-21
+Sevilla,sevilla,Segunda,segunda,1998,1585,1585,1999-06-20,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1998,1576,1628,1998-12-12,match-1,2026-12-21
+Compostela,compostela,Segunda,segunda,1998,1562,1646,1998-09-12,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,1998,1556,1574,1999-04-04,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,1998,1551,1551,1999-06-20,match-1,2026-12-21
+CP Mérida,merida,Segunda,segunda,1998,1551,1584,1999-02-21,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,1998,1513,1525,1999-06-06,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,1998,1512,1563,1999-01-03,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,1998,1507,1544,1998-08-30,match-1,2026-12-21
+Toledo,toledo,Segunda,segunda,1998,1496,1534,1998-12-06,match-1,2026-12-21
+Recreativo de Huelva,recreativo,Segunda,segunda,1998,1494,1523,1999-05-16,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1998,1489,1528,1998-09-06,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,1998,1481,1497,1999-06-06,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,1998,1465,1485,1998-08-29,match-1,2026-12-21
+CD Logroñés,logrones-cd,Segunda,segunda,1998,1453,1496,1998-09-19,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,1998,1440,1535,1999-02-13,match-1,2026-12-21
+Mallorca B,mallorca-b,Segunda,segunda,1998,1430,1512,1998-09-28,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,1998,1421,1446,1999-05-09,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,1998,1413,1524,1998-08-29,match-1,2026-12-21
+CD Ourense,ourense,Segunda,segunda,1998,1324,1429,1998-09-27,match-1,2026-12-21
+CF Extremadura,extremadura-cf,Segunda,segunda,1997,1610,1615,1998-05-09,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,1997,1597,1597,1998-05-16,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1997,1590,1618,1998-04-26,match-1,2026-12-21
+Sevilla,sevilla,Segunda,segunda,1997,1557,1663,1997-09-13,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,1997,1555,1567,1998-03-29,match-1,2026-12-21
+Villarreal,villarreal,Segunda,segunda,1997,1541,1541,1998-05-15,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,1997,1539,1568,1998-01-10,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1997,1536,1581,1998-01-04,match-1,2026-12-21
+Atlético Madrid B,atletico-madrid-b,Segunda,segunda,1997,1532,1542,1998-01-24,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,Segunda,segunda,1997,1523,1606,1997-12-13,match-1,2026-12-21
+Hércules,hercules,Segunda,segunda,1997,1518,1561,1998-02-14,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,1997,1486,1587,1997-09-27,match-1,2026-12-21
+CD Logroñés,logrones-cd,Segunda,segunda,1997,1480,1488,1998-05-10,match-1,2026-12-21
+Toledo,toledo,Segunda,segunda,1997,1472,1482,1998-05-09,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,1997,1464,1524,1998-03-07,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,1997,1459,1518,1998-01-03,match-1,2026-12-21
+Real Jaén,jaen,Segunda,segunda,1997,1439,1447,1997-08-31,match-1,2026-12-21
+Elche,elche,Segunda,segunda,1997,1439,1466,1997-11-12,match-1,2026-12-21
+CD Ourense,ourense,Segunda,segunda,1997,1431,1500,1997-11-02,match-1,2026-12-21
+Levante,levante,Segunda,segunda,1997,1430,1481,1997-08-30,match-1,2026-12-21
+Numancia,numancia,Segunda,segunda,1997,1426,1448,1997-08-31,match-1,2026-12-21
+Xerez,xerez,Segunda,segunda,1997,1376,1479,1997-10-15,match-1,2026-12-21
+Salamanca,salamanca,Segunda,segunda,1996,1660,1660,1997-06-15,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,1996,1608,1615,1997-06-01,match-1,2026-12-21
+CP Mérida,merida,Segunda,segunda,1996,1593,1616,1997-06-01,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,1996,1564,1574,1997-03-30,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1996,1561,1564,1997-06-01,match-1,2026-12-21
+Lleida,lleida,Segunda,segunda,1996,1553,1592,1996-09-29,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1996,1541,1541,1997-06-15,match-1,2026-12-21
+Badajoz,badajoz,Segunda,segunda,1996,1538,1549,1997-02-16,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,1996,1507,1528,1996-10-27,match-1,2026-12-21
+Levante,levante,Segunda,segunda,1996,1500,1531,1997-01-12,match-1,2026-12-21
+Osasuna,osasuna,Segunda,segunda,1996,1490,1566,1996-09-14,match-1,2026-12-21
+Atlético Madrid B,atletico-madrid-b,Segunda,segunda,1996,1482,1507,1997-03-23,match-1,2026-12-21
+Deportivo Alavés,alaves,Segunda,segunda,1996,1472,1502,1996-09-15,match-1,2026-12-21
+CD Ourense,ourense,Segunda,segunda,1996,1450,1481,1997-04-05,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,1996,1450,1485,1996-09-08,match-1,2026-12-21
+Toledo,toledo,Segunda,segunda,1996,1431,1517,1996-09-08,match-1,2026-12-21
+Villarreal,villarreal,Segunda,segunda,1996,1427,1509,1996-11-24,match-1,2026-12-21
+Barcelona Atlètic,barcelona-b,Segunda,segunda,1996,1403,1490,1996-10-20,match-1,2026-12-21
+Real Madrid Castilla,real-madrid-castilla,Segunda,segunda,1996,1399,1483,1996-11-24,match-1,2026-12-21
+Écija,ecija,Segunda,segunda,1996,1369,1449,1996-09-01,match-1,2026-12-21

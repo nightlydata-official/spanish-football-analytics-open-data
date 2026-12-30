@@ -1,0 +1,43 @@
+team,team_id,league,league_id,position_at_half_time,points_at_half_time,points,difference,data_to
+FC Barcelona,barcelona,LaLiga,laliga,1,44,51,7,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2,34,43,9,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,3,31,38,7,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,4,28,29,1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,5,26,31,5,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,6,26,25,-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,7,25,21,-4,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,8,22,27,5,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,9,22,27,5,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,10,21,19,-2,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,11,20,24,4,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,12,20,21,1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,13,19,14,-5,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,14,18,19,1,2026-12-21
+Levante,levante,LaLiga,laliga,15,17,13,-4,2026-12-21
+Valencia,valencia,LaLiga,laliga,16,16,17,1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,17,16,21,5,2026-12-21
+Elche,elche,LaLiga,laliga,18,14,12,-2,2026-12-21
+Getafe,getafe,LaLiga,laliga,19,11,16,5,2026-12-21
+Málaga,malaga,LaLiga,laliga,20,11,5,-6,2026-12-21
+Almería,almeria,Segunda,segunda,1,36,39,3,2026-12-21
+Castellón,castellon,Segunda,segunda,2,35,46,11,2026-12-21
+Girona,girona,Segunda,segunda,3,33,31,-2,2026-12-21
+Córdoba,cordoba,Segunda,segunda,4,33,30,-3,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,5,32,28,-4,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,6,31,26,-5,2026-12-21
+Tenerife,tenerife,Segunda,segunda,7,28,24,-4,2026-12-21
+Mallorca,mallorca,Segunda,segunda,8,27,32,5,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,9,27,28,1,2026-12-21
+Eibar,eibar,Segunda,segunda,10,26,32,6,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,11,25,27,2,2026-12-21
+Albacete,albacete,Segunda,segunda,12,25,19,-6,2026-12-21
+Granada,granada,Segunda,segunda,13,23,32,9,2026-12-21
+FC Andorra,andorra,Segunda,segunda,14,23,23,0,2026-12-21
+Cádiz,cadiz,Segunda,segunda,15,22,15,-7,2026-12-21
+Eldense,eldense,Segunda,segunda,16,20,24,4,2026-12-21
+Leganés,leganes,Segunda,segunda,17,19,20,1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,18,19,16,-3,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,19,18,17,-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,20,18,25,7,2026-12-21
+Burgos,burgos,Segunda,segunda,21,16,33,17,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,22,10,7,-3,2026-12-21

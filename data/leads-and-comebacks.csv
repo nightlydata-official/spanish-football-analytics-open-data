@@ -1,0 +1,43 @@
+team,team_id,league,league_id,matches_led,points_per_match_led,points_dropped_from_ahead,matches_trailed,points_per_match_trailed,points_won_from_behind,data_to
+Athletic Club,athletic-club,LaLiga,laliga,9,2.56,4,7,0.71,5,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,16,2.38,10,5,0.2,1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,5,1.4,8,9,0.22,2,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,8,2.38,5,9,0.44,4,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,8,2.0,8,11,1.0,11,2026-12-21
+Elche,elche,LaLiga,laliga,4,2.0,4,10,0.1,1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,9,2.0,9,8,0.25,2,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,17,3.0,0,5,2.4,12,2026-12-21
+Getafe,getafe,LaLiga,laliga,6,2.33,4,11,0.36,4,2026-12-21
+Levante,levante,LaLiga,laliga,4,1.75,5,11,0.27,3,2026-12-21
+Málaga,malaga,LaLiga,laliga,4,0.25,11,15,0.2,3,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,9,1.89,10,10,0.4,4,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,11,1.91,12,13,1.0,13,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,10,2.0,10,11,0.64,7,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,12,2.42,7,7,1.0,7,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,14,3.0,0,5,0.8,4,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,8,3.0,0,9,0.0,0,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,12,2.17,10,6,0.67,4,2026-12-21
+Valencia,valencia,LaLiga,laliga,6,2.17,5,11,0.27,3,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,12,2.08,11,11,1.0,11,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,4,1.0,8,18,0.33,6,2026-12-21
+Albacete,albacete,Segunda,segunda,8,2.0,8,13,0.23,3,2026-12-21
+Almería,almeria,Segunda,segunda,15,2.6,6,6,0.67,4,2026-12-21
+Burgos,burgos,Segunda,segunda,12,2.58,5,13,1.46,19,2026-12-21
+Castellón,castellon,Segunda,segunda,16,2.75,4,3,2.0,6,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,11,1.27,19,11,0.36,4,2026-12-21
+Cádiz,cadiz,Segunda,segunda,8,1.38,13,14,0.43,6,2026-12-21
+Córdoba,cordoba,Segunda,segunda,16,1.81,19,11,0.73,8,2026-12-21
+Eibar,eibar,Segunda,segunda,10,2.8,2,8,0.62,5,2026-12-21
+Eldense,eldense,Segunda,segunda,9,2.44,5,15,1.07,16,2026-12-21
+FC Andorra,andorra,Segunda,segunda,10,2.1,9,12,0.33,4,2026-12-21
+Girona,girona,Segunda,segunda,13,2.15,11,8,0.5,4,2026-12-21
+Granada,granada,Segunda,segunda,11,2.64,4,7,0.86,6,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,11,2.27,8,11,0.45,5,2026-12-21
+Leganés,leganes,Segunda,segunda,7,2.43,4,12,0.42,5,2026-12-21
+Mallorca,mallorca,Segunda,segunda,11,2.45,6,5,0.8,4,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,10,2.2,8,8,0.12,1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,9,1.56,13,14,0.29,4,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,11,2.36,7,12,0.75,9,2026-12-21
+Sabadell,sabadell,Segunda,segunda,6,2.67,2,8,0.75,6,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,9,2.78,2,9,0.44,4,2026-12-21
+Tenerife,tenerife,Segunda,segunda,9,2.11,8,8,0.38,3,2026-12-21

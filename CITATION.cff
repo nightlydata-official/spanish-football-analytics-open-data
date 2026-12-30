@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Spanish Football Analytics Open Data (Chutazo)"
+abstract: "Weekly analytics for Spanish football: club ratings since 1993, match and season models with their track record, our own expected goals, goal timing, comebacks, scorers whose goals moved points, streaks, head-to-head balance and more than thirty seasons of league history. LaLiga since 1993/94, Segunda since 1996/97."
+authors:
+  - name: "Chutazo"
+    website: "https://chutazo.com"
+version: "2026.12.30"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+url: "https://chutazo.com"
+repository: "https://github.com/nightlydata-official/spanish-football-analytics-open-data"
+keywords:
+  - "football"
+  - "soccer"
+  - "laliga"
+  - "segunda division"
+  - "spain"
+  - "sports analytics"
+  - "tabular"
+  - "open data"

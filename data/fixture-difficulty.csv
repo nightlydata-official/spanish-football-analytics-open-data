@@ -1,0 +1,421 @@
+team,team_id,league,league_id,order,match_id,kickoff_utc,opponent,opponent_id,venue,difficulty,basis,model_version,data_to
+Athletic Club,athletic-club,LaLiga,laliga,1,racing-santander-athletic-club-2026-27,2027-01-03T17:30:00Z,Racing de Santander,racing-santander,A,3.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2,athletic-club-villarreal-2026-27,2027-01-10T17:30:00Z,Villarreal,villarreal,H,3.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,3,getafe-athletic-club-2026-27,2027-01-17T13:00:00Z,Getafe,getafe,A,3.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,4,athletic-club-levante-2026-27,,Levante,levante,H,1.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,5,sevilla-athletic-club-2026-27,,Sevilla,sevilla,A,3.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,6,athletic-club-osasuna-2026-27,2027-02-07T17:00:00Z,Osasuna,osasuna,H,1.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,7,real-madrid-athletic-club-2026-27,,Real Madrid,real-madrid,A,5.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,8,athletic-club-celta-2026-27,,Celta de Vigo,celta,H,1.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,9,athletic-club-barcelona-2026-27,,FC Barcelona,barcelona,H,5.0,model,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,10,alaves-athletic-club-2026-27,,Deportivo Alavés,alaves,A,3.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1,rayo-vallecano-atletico-madrid-2026-27,2027-01-02T13:00:00Z,Rayo Vallecano,rayo-vallecano,A,2.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2,atletico-madrid-racing-santander-2026-27,2027-01-09T13:00:00Z,Racing de Santander,racing-santander,H,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,3,atletico-madrid-real-sociedad-2026-27,2027-01-16T15:15:00Z,Real Sociedad,real-sociedad,H,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,4,deportivo-atletico-madrid-2026-27,,Deportivo de A Coruña,deportivo,A,2.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,5,atletico-madrid-espanyol-2026-27,,Espanyol,espanyol,H,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,6,osasuna-atletico-madrid-2026-27,,Osasuna,osasuna,A,2.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,7,atletico-madrid-elche-2026-27,,Elche,elche,H,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,8,malaga-atletico-madrid-2026-27,,Málaga,malaga,A,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,9,atletico-madrid-celta-2026-27,,Celta de Vigo,celta,H,1.0,model,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,10,racing-santander-atletico-madrid-2026-27,,Racing de Santander,racing-santander,A,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1,celta-deportivo-2026-27,2027-01-03T20:00:00Z,Deportivo de A Coruña,deportivo,H,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2,sevilla-celta-2026-27,2027-01-11T20:00:00Z,Sevilla,sevilla,A,4.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,3,celta-valencia-2026-27,2027-01-17T20:00:00Z,Valencia,valencia,H,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,4,racing-santander-celta-2026-27,,Racing de Santander,racing-santander,A,4.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,5,celta-getafe-2026-27,,Getafe,getafe,H,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,6,alaves-celta-2026-27,2027-02-07T17:00:00Z,Deportivo Alavés,alaves,A,4.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,7,celta-rayo-vallecano-2026-27,,Rayo Vallecano,rayo-vallecano,H,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,8,athletic-club-celta-2026-27,,Athletic Club,athletic-club,A,5.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,9,celta-espanyol-2026-27,,Espanyol,espanyol,H,2.0,model,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,10,atletico-madrid-celta-2026-27,,Atlético de Madrid,atletico-madrid,A,5.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,1,real-betis-alaves-2026-27,2027-01-04T20:00:00Z,Real Betis,real-betis,A,5.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2,alaves-real-sociedad-2026-27,2027-01-10T13:00:00Z,Real Sociedad,real-sociedad,H,2.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,3,villarreal-alaves-2026-27,2027-01-16T13:00:00Z,Villarreal,villarreal,A,5.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,4,alaves-barcelona-2026-27,,FC Barcelona,barcelona,H,5.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,5,malaga-alaves-2026-27,,Málaga,malaga,A,3.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,6,alaves-celta-2026-27,2027-02-07T17:00:00Z,Celta de Vigo,celta,H,2.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,7,valencia-alaves-2026-27,,Valencia,valencia,A,4.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,8,alaves-racing-santander-2026-27,,Racing de Santander,racing-santander,H,2.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,9,getafe-alaves-2026-27,,Getafe,getafe,A,3.0,model,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,10,alaves-athletic-club-2026-27,,Athletic Club,athletic-club,H,3.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1,celta-deportivo-2026-27,2027-01-03T20:00:00Z,Celta de Vigo,celta,A,4.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2,deportivo-rayo-vallecano-2026-27,2027-01-09T15:15:00Z,Rayo Vallecano,rayo-vallecano,H,2.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,3,real-betis-deportivo-2026-27,2027-01-16T17:30:00Z,Real Betis,real-betis,A,5.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,4,deportivo-atletico-madrid-2026-27,,Atlético de Madrid,atletico-madrid,H,4.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,5,osasuna-deportivo-2026-27,,Osasuna,osasuna,A,4.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,6,deportivo-malaga-2026-27,2027-02-07T17:00:00Z,Málaga,malaga,H,1.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,7,elche-deportivo-2026-27,,Elche,elche,A,4.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,8,deportivo-real-sociedad-2026-27,,Real Sociedad,real-sociedad,H,2.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,9,levante-deportivo-2026-27,,Levante,levante,A,4.0,model,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,10,deportivo-getafe-2026-27,,Getafe,getafe,H,2.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,1,malaga-elche-2026-27,2027-01-03T17:30:00Z,Málaga,malaga,A,3.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2,elche-getafe-2026-27,2027-01-08T20:00:00Z,Getafe,getafe,H,2.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,3,barcelona-elche-2026-27,2027-01-17T15:15:00Z,FC Barcelona,barcelona,A,5.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,4,elche-rayo-vallecano-2026-27,,Rayo Vallecano,rayo-vallecano,H,3.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,5,real-betis-elche-2026-27,,Real Betis,real-betis,A,5.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,6,elche-levante-2026-27,2027-02-07T17:00:00Z,Levante,levante,H,2.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,7,elche-deportivo-2026-27,,Deportivo de A Coruña,deportivo,H,2.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,8,atletico-madrid-elche-2026-27,,Atlético de Madrid,atletico-madrid,A,5.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,9,real-sociedad-elche-2026-27,,Real Sociedad,real-sociedad,A,4.0,model,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,10,elche-malaga-2026-27,,Málaga,malaga,H,1.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1,espanyol-barcelona-2026-27,2027-01-02T20:00:00Z,FC Barcelona,barcelona,H,5.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2,espanyol-real-betis-2026-27,2027-01-10T15:15:00Z,Real Betis,real-betis,H,3.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,3,levante-espanyol-2026-27,2027-01-15T20:00:00Z,Levante,levante,A,4.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,4,espanyol-villarreal-2026-27,,Villarreal,villarreal,H,3.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,5,atletico-madrid-espanyol-2026-27,,Atlético de Madrid,atletico-madrid,A,5.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,6,espanyol-rayo-vallecano-2026-27,2027-02-07T17:00:00Z,Rayo Vallecano,rayo-vallecano,H,2.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,7,sevilla-espanyol-2026-27,,Sevilla,sevilla,A,4.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,8,espanyol-osasuna-2026-27,,Osasuna,osasuna,H,2.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,9,celta-espanyol-2026-27,,Celta de Vigo,celta,A,4.0,model,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,10,espanyol-racing-santander-2026-27,,Racing de Santander,racing-santander,H,2.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1,espanyol-barcelona-2026-27,2027-01-02T20:00:00Z,Espanyol,espanyol,A,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2,osasuna-barcelona-2026-27,2027-01-10T20:00:00Z,Osasuna,osasuna,A,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,3,barcelona-elche-2026-27,2027-01-17T15:15:00Z,Elche,elche,H,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,4,alaves-barcelona-2026-27,,Deportivo Alavés,alaves,A,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,5,barcelona-valencia-2026-27,,Valencia,valencia,H,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,6,villarreal-barcelona-2026-27,,Villarreal,villarreal,A,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,7,barcelona-levante-2026-27,,Levante,levante,H,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,8,athletic-club-barcelona-2026-27,,Athletic Club,athletic-club,A,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,9,barcelona-real-betis-2026-27,,Real Betis,real-betis,H,1.0,model,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,10,barcelona-deportivo-2026-27,,Deportivo de A Coruña,deportivo,H,1.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,1,real-madrid-getafe-2026-27,2027-01-03T15:15:00Z,Real Madrid,real-madrid,A,5.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2,elche-getafe-2026-27,2027-01-08T20:00:00Z,Elche,elche,A,4.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,3,getafe-athletic-club-2026-27,2027-01-17T13:00:00Z,Athletic Club,athletic-club,H,4.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,4,getafe-osasuna-2026-27,,Osasuna,osasuna,H,2.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,5,celta-getafe-2026-27,,Celta de Vigo,celta,A,5.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,6,getafe-villarreal-2026-27,2027-02-07T17:00:00Z,Villarreal,villarreal,H,4.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,7,racing-santander-getafe-2026-27,,Racing de Santander,racing-santander,A,4.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,8,rayo-vallecano-getafe-2026-27,,Rayo Vallecano,rayo-vallecano,A,5.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,9,getafe-alaves-2026-27,,Deportivo Alavés,alaves,H,3.0,model,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,10,deportivo-getafe-2026-27,,Deportivo de A Coruña,deportivo,A,4.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,1,levante-valencia-2026-27,2027-01-02T15:15:00Z,Valencia,valencia,H,2.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2,real-madrid-levante-2026-27,2027-01-09T20:00:00Z,Real Madrid,real-madrid,A,5.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,3,levante-espanyol-2026-27,2027-01-15T20:00:00Z,Espanyol,espanyol,H,2.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,4,athletic-club-levante-2026-27,,Athletic Club,athletic-club,A,5.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,5,levante-real-sociedad-2026-27,,Real Sociedad,real-sociedad,H,2.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,6,elche-levante-2026-27,2027-02-07T17:00:00Z,Elche,elche,A,4.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,7,levante-malaga-2026-27,,Málaga,malaga,H,1.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,8,barcelona-levante-2026-27,,FC Barcelona,barcelona,A,5.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,9,levante-deportivo-2026-27,,Deportivo de A Coruña,deportivo,H,2.0,model,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,10,valencia-levante-2026-27,,Valencia,valencia,A,4.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,1,malaga-elche-2026-27,2027-01-03T17:30:00Z,Elche,elche,H,3.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2,valencia-malaga-2026-27,2027-01-10T15:15:00Z,Valencia,valencia,A,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,3,malaga-real-madrid-2026-27,2027-01-16T20:00:00Z,Real Madrid,real-madrid,H,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,4,real-sociedad-malaga-2026-27,,Real Sociedad,real-sociedad,A,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,5,malaga-alaves-2026-27,,Deportivo Alavés,alaves,H,3.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,6,deportivo-malaga-2026-27,2027-02-07T17:00:00Z,Deportivo de A Coruña,deportivo,A,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,7,levante-malaga-2026-27,,Levante,levante,A,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,8,malaga-real-betis-2026-27,,Real Betis,real-betis,H,4.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,9,malaga-atletico-madrid-2026-27,,Atlético de Madrid,atletico-madrid,H,5.0,model,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,10,elche-malaga-2026-27,,Elche,elche,A,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,1,real-sociedad-osasuna-2026-27,2027-01-02T17:30:00Z,Real Sociedad,real-sociedad,A,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2,osasuna-barcelona-2026-27,2027-01-10T20:00:00Z,FC Barcelona,barcelona,H,5.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,3,racing-santander-osasuna-2026-27,2027-01-18T20:00:00Z,Racing de Santander,racing-santander,A,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,4,getafe-osasuna-2026-27,,Getafe,getafe,A,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,5,osasuna-deportivo-2026-27,,Deportivo de A Coruña,deportivo,H,2.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,6,athletic-club-osasuna-2026-27,2027-02-07T17:00:00Z,Athletic Club,athletic-club,A,5.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,7,osasuna-atletico-madrid-2026-27,,Atlético de Madrid,atletico-madrid,H,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,8,espanyol-osasuna-2026-27,,Espanyol,espanyol,A,4.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,9,osasuna-sevilla-2026-27,,Sevilla,sevilla,H,3.0,model,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,10,rayo-vallecano-osasuna-2026-27,,Rayo Vallecano,rayo-vallecano,A,4.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1,racing-santander-athletic-club-2026-27,2027-01-03T17:30:00Z,Athletic Club,athletic-club,H,3.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2,atletico-madrid-racing-santander-2026-27,2027-01-09T13:00:00Z,Atlético de Madrid,atletico-madrid,A,5.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,3,racing-santander-osasuna-2026-27,2027-01-18T20:00:00Z,Osasuna,osasuna,H,2.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,4,racing-santander-celta-2026-27,,Celta de Vigo,celta,H,2.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,5,villarreal-racing-santander-2026-27,,Villarreal,villarreal,A,5.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,6,valencia-racing-santander-2026-27,2027-02-07T17:00:00Z,Valencia,valencia,A,4.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,7,racing-santander-getafe-2026-27,,Getafe,getafe,H,2.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,8,alaves-racing-santander-2026-27,,Deportivo Alavés,alaves,A,4.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,9,racing-santander-rayo-vallecano-2026-27,,Rayo Vallecano,rayo-vallecano,H,2.0,model,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,10,espanyol-racing-santander-2026-27,,Espanyol,espanyol,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1,rayo-vallecano-atletico-madrid-2026-27,2027-01-02T13:00:00Z,Atlético de Madrid,atletico-madrid,H,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2,deportivo-rayo-vallecano-2026-27,2027-01-09T15:15:00Z,Deportivo de A Coruña,deportivo,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,3,rayo-vallecano-sevilla-2026-27,2027-01-17T17:30:00Z,Sevilla,sevilla,H,3.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,4,elche-rayo-vallecano-2026-27,,Elche,elche,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,5,rayo-vallecano-real-madrid-2026-27,,Real Madrid,real-madrid,H,5.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,6,espanyol-rayo-vallecano-2026-27,2027-02-07T17:00:00Z,Espanyol,espanyol,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,7,celta-rayo-vallecano-2026-27,,Celta de Vigo,celta,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,8,rayo-vallecano-getafe-2026-27,,Getafe,getafe,H,2.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,9,racing-santander-rayo-vallecano-2026-27,,Racing de Santander,racing-santander,A,4.0,model,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,10,rayo-vallecano-osasuna-2026-27,,Osasuna,osasuna,H,2.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1,real-betis-alaves-2026-27,2027-01-04T20:00:00Z,Deportivo Alavés,alaves,H,1.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2,espanyol-real-betis-2026-27,2027-01-10T15:15:00Z,Espanyol,espanyol,A,3.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,3,real-betis-deportivo-2026-27,2027-01-16T17:30:00Z,Deportivo de A Coruña,deportivo,H,1.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,4,real-madrid-real-betis-2026-27,,Real Madrid,real-madrid,A,5.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,5,real-betis-elche-2026-27,,Elche,elche,H,1.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,6,real-betis-sevilla-2026-27,2027-02-07T17:00:00Z,Sevilla,sevilla,H,1.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,7,real-sociedad-real-betis-2026-27,,Real Sociedad,real-sociedad,A,3.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,8,malaga-real-betis-2026-27,,Málaga,malaga,A,2.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,9,real-betis-villarreal-2026-27,,Villarreal,villarreal,H,2.0,model,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,10,barcelona-real-betis-2026-27,,FC Barcelona,barcelona,A,5.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1,real-madrid-getafe-2026-27,2027-01-03T15:15:00Z,Getafe,getafe,H,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2,real-madrid-levante-2026-27,2027-01-09T20:00:00Z,Levante,levante,H,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,3,malaga-real-madrid-2026-27,2027-01-16T20:00:00Z,Málaga,malaga,A,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,4,real-madrid-real-betis-2026-27,,Real Betis,real-betis,H,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,5,rayo-vallecano-real-madrid-2026-27,,Rayo Vallecano,rayo-vallecano,A,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,6,real-madrid-athletic-club-2026-27,,Athletic Club,athletic-club,H,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,7,sevilla-real-madrid-2026-27,,Sevilla,sevilla,A,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,8,real-madrid-valencia-2026-27,,Valencia,valencia,H,1.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,9,villarreal-real-madrid-2026-27,,Villarreal,villarreal,A,2.0,model,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,10,real-madrid-espanyol-2026-27,,Espanyol,espanyol,H,1.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1,real-sociedad-osasuna-2026-27,2027-01-02T17:30:00Z,Osasuna,osasuna,H,2.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2,alaves-real-sociedad-2026-27,2027-01-10T13:00:00Z,Deportivo Alavés,alaves,A,4.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,3,atletico-madrid-real-sociedad-2026-27,2027-01-16T15:15:00Z,Atlético de Madrid,atletico-madrid,A,5.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,4,real-sociedad-malaga-2026-27,,Málaga,malaga,H,1.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,5,levante-real-sociedad-2026-27,,Levante,levante,A,3.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,6,real-sociedad-real-betis-2026-27,,Real Betis,real-betis,H,3.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,7,deportivo-real-sociedad-2026-27,,Deportivo de A Coruña,deportivo,A,4.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,8,real-sociedad-elche-2026-27,,Elche,elche,H,2.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,9,sevilla-real-sociedad-2026-27,,Sevilla,sevilla,A,4.0,model,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,10,getafe-real-sociedad-2026-27,,Getafe,getafe,A,3.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1,villarreal-sevilla-2026-27,2027-01-03T13:00:00Z,Villarreal,villarreal,A,5.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2,sevilla-celta-2026-27,2027-01-11T20:00:00Z,Celta de Vigo,celta,H,2.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,3,rayo-vallecano-sevilla-2026-27,2027-01-17T17:30:00Z,Rayo Vallecano,rayo-vallecano,A,3.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,4,valencia-sevilla-2026-27,,Valencia,valencia,A,3.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,5,sevilla-athletic-club-2026-27,,Athletic Club,athletic-club,H,3.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,6,real-betis-sevilla-2026-27,2027-02-07T17:00:00Z,Real Betis,real-betis,A,4.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,7,sevilla-espanyol-2026-27,,Espanyol,espanyol,H,2.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,8,sevilla-real-madrid-2026-27,,Real Madrid,real-madrid,H,5.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,9,osasuna-sevilla-2026-27,,Osasuna,osasuna,A,3.0,model,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,10,sevilla-real-sociedad-2026-27,,Real Sociedad,real-sociedad,H,2.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1,levante-valencia-2026-27,2027-01-02T15:15:00Z,Levante,levante,A,4.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2,valencia-malaga-2026-27,2027-01-10T15:15:00Z,Málaga,malaga,H,1.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,3,celta-valencia-2026-27,2027-01-17T20:00:00Z,Celta de Vigo,celta,A,4.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,4,valencia-sevilla-2026-27,,Sevilla,sevilla,H,3.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,5,barcelona-valencia-2026-27,,FC Barcelona,barcelona,A,5.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,6,valencia-racing-santander-2026-27,2027-02-07T17:00:00Z,Racing de Santander,racing-santander,H,2.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,7,valencia-alaves-2026-27,,Deportivo Alavés,alaves,H,3.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,8,villarreal-valencia-2026-27,,Villarreal,villarreal,A,5.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,9,real-madrid-valencia-2026-27,,Real Madrid,real-madrid,A,5.0,model,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,10,valencia-levante-2026-27,,Levante,levante,H,2.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,1,villarreal-sevilla-2026-27,2027-01-03T13:00:00Z,Sevilla,sevilla,H,1.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2,athletic-club-villarreal-2026-27,2027-01-10T17:30:00Z,Athletic Club,athletic-club,A,3.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,3,villarreal-alaves-2026-27,2027-01-16T13:00:00Z,Deportivo Alavés,alaves,H,1.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,4,espanyol-villarreal-2026-27,,Espanyol,espanyol,A,3.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,5,villarreal-racing-santander-2026-27,,Racing de Santander,racing-santander,H,1.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,6,getafe-villarreal-2026-27,2027-02-07T17:00:00Z,Getafe,getafe,A,2.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,7,villarreal-barcelona-2026-27,,FC Barcelona,barcelona,H,4.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,8,villarreal-valencia-2026-27,,Valencia,valencia,H,1.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,9,real-betis-villarreal-2026-27,,Real Betis,real-betis,A,3.0,model,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,10,villarreal-real-madrid-2026-27,,Real Madrid,real-madrid,H,4.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,1,eldense-ceuta-2026-27,2027-01-04T20:00:00Z,Eldense,eldense,A,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2,ceuta-girona-2026-27,2027-01-09T20:00:00Z,Girona,girona,H,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,3,valladolid-ceuta-2026-27,,Real Valladolid,valladolid,A,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,4,sabadell-ceuta-2026-27,,Sabadell,sabadell,A,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,5,ceuta-tenerife-2026-27,,Tenerife,tenerife,H,3.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,6,sporting-gijon-ceuta-2026-27,,Sporting de Gijón,sporting-gijon,A,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,7,ceuta-mallorca-2026-27,,Mallorca,mallorca,H,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,8,almeria-ceuta-2026-27,,Almería,almeria,A,5.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,9,ceuta-leganes-2026-27,,Leganés,leganes,H,3.0,model,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,10,real-sociedad-b-ceuta-2026-27,,Real Sociedad B,real-sociedad-b,A,5.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,1,cadiz-albacete-2026-27,2027-01-03T15:15:00Z,Cádiz,cadiz,A,3.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2,albacete-andorra-2026-27,2027-01-09T15:15:00Z,FC Andorra,andorra,H,2.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,3,eldense-albacete-2026-27,,Eldense,eldense,A,4.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,4,albacete-granada-2026-27,,Granada,granada,H,2.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,5,eibar-albacete-2026-27,,Eibar,eibar,A,5.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,6,albacete-valladolid-2026-27,,Real Valladolid,valladolid,H,2.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,7,albacete-castellon-2026-27,,Castellón,castellon,H,4.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,8,tenerife-albacete-2026-27,,Tenerife,tenerife,A,4.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,9,albacete-burgos-2026-27,,Burgos,burgos,H,2.0,model,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,10,sabadell-albacete-2026-27,,Sabadell,sabadell,A,4.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,1,granada-almeria-2026-27,2027-01-02T20:00:00Z,Granada,granada,A,3.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2,almeria-las-palmas-2026-27,2027-01-09T17:30:00Z,Las Palmas,las-palmas,H,1.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,3,oviedo-almeria-2026-27,,Real Oviedo,oviedo,A,4.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,4,almeria-cordoba-2026-27,,Córdoba,cordoba,H,1.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,5,andorra-almeria-2026-27,,FC Andorra,andorra,A,3.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,6,almeria-eibar-2026-27,,Eibar,eibar,H,2.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,7,burgos-almeria-2026-27,,Burgos,burgos,A,4.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,8,almeria-ceuta-2026-27,,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,9,cadiz-almeria-2026-27,,Cádiz,cadiz,A,2.0,model,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,10,almeria-castellon-2026-27,,Castellón,castellon,H,2.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,1,valladolid-burgos-2026-27,2027-01-02T17:30:00Z,Real Valladolid,valladolid,A,4.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2,tenerife-burgos-2026-27,2027-01-10T13:00:00Z,Tenerife,tenerife,A,3.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,3,burgos-sporting-gijon-2026-27,,Sporting de Gijón,sporting-gijon,H,2.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,4,celta-fortuna-burgos-2026-27,,Celta Fortuna,celta-fortuna,A,3.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,5,burgos-leganes-2026-27,,Leganés,leganes,H,1.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,6,sabadell-burgos-2026-27,,Sabadell,sabadell,A,4.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,7,burgos-almeria-2026-27,,Almería,almeria,H,2.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,8,cordoba-burgos-2026-27,,Córdoba,cordoba,A,4.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,9,albacete-burgos-2026-27,,Albacete,albacete,A,4.0,model,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,10,burgos-mallorca-2026-27,,Mallorca,mallorca,H,3.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,1,oviedo-castellon-2026-27,2027-01-03T17:30:00Z,Real Oviedo,oviedo,A,3.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2,castellon-cadiz-2026-27,2027-01-10T20:00:00Z,Cádiz,cadiz,H,1.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,3,castellon-leganes-2026-27,,Leganés,leganes,H,1.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,4,sporting-gijon-castellon-2026-27,,Sporting de Gijón,sporting-gijon,A,2.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,5,eldense-castellon-2026-27,,Eldense,eldense,A,2.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,6,castellon-las-palmas-2026-27,,Las Palmas,las-palmas,H,1.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,7,albacete-castellon-2026-27,,Albacete,albacete,A,2.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,8,castellon-girona-2026-27,,Girona,girona,H,2.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,9,castellon-andorra-2026-27,,FC Andorra,andorra,H,1.0,model,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,10,almeria-castellon-2026-27,,Almería,almeria,A,3.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,1,leganes-celta-fortuna-2026-27,2027-01-04T18:00:00Z,Leganés,leganes,A,4.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2,celta-fortuna-granada-2026-27,2027-01-09T13:00:00Z,Granada,granada,H,3.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,3,eibar-celta-fortuna-2026-27,,Eibar,eibar,A,5.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,4,celta-fortuna-burgos-2026-27,,Burgos,burgos,H,3.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,5,valladolid-celta-fortuna-2026-27,,Real Valladolid,valladolid,A,5.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,6,celta-fortuna-girona-2026-27,,Girona,girona,H,4.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,7,andorra-celta-fortuna-2026-27,,FC Andorra,andorra,A,5.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,8,celta-fortuna-las-palmas-2026-27,,Las Palmas,las-palmas,H,3.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,9,eldense-celta-fortuna-2026-27,,Eldense,eldense,A,5.0,model,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,10,celta-fortuna-oviedo-2026-27,,Real Oviedo,oviedo,H,3.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,1,cadiz-albacete-2026-27,2027-01-03T15:15:00Z,Albacete,albacete,H,3.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2,castellon-cadiz-2026-27,2027-01-10T20:00:00Z,Castellón,castellon,A,5.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,3,cadiz-mallorca-2026-27,,Mallorca,mallorca,H,4.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,4,cadiz-eldense-2026-27,,Eldense,eldense,H,2.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,5,oviedo-cadiz-2026-27,,Real Oviedo,oviedo,A,5.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,6,cordoba-cadiz-2026-27,,Córdoba,cordoba,A,5.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,7,cadiz-real-sociedad-b-2026-27,,Real Sociedad B,real-sociedad-b,H,2.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,8,leganes-cadiz-2026-27,,Leganés,leganes,A,4.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,9,cadiz-almeria-2026-27,,Almería,almeria,H,4.0,model,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,10,sporting-gijon-cadiz-2026-27,,Sporting de Gijón,sporting-gijon,A,5.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,1,cordoba-andorra-2026-27,2027-01-03T13:00:00Z,FC Andorra,andorra,H,1.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2,sporting-gijon-cordoba-2026-27,2027-01-10T17:30:00Z,Sporting de Gijón,sporting-gijon,A,4.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,3,cordoba-sabadell-2026-27,,Sabadell,sabadell,H,1.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,4,almeria-cordoba-2026-27,,Almería,almeria,A,4.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,5,cordoba-mallorca-2026-27,,Mallorca,mallorca,H,3.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,6,cordoba-cadiz-2026-27,,Cádiz,cadiz,H,1.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,7,girona-cordoba-2026-27,,Girona,girona,A,5.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,8,cordoba-burgos-2026-27,,Burgos,burgos,H,2.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,9,granada-cordoba-2026-27,,Granada,granada,A,4.0,model,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,10,cordoba-valladolid-2026-27,,Real Valladolid,valladolid,H,1.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,1,eibar-real-sociedad-b-2026-27,2027-01-02T13:00:00Z,Real Sociedad B,real-sociedad-b,H,1.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2,leganes-eibar-2026-27,2027-01-10T15:15:00Z,Leganés,leganes,A,3.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,3,eibar-celta-fortuna-2026-27,,Celta Fortuna,celta-fortuna,H,1.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,4,tenerife-eibar-2026-27,,Tenerife,tenerife,A,3.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,5,eibar-albacete-2026-27,,Albacete,albacete,H,1.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,6,almeria-eibar-2026-27,,Almería,almeria,A,4.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,7,las-palmas-eibar-2026-27,,Las Palmas,las-palmas,A,4.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,8,eibar-oviedo-2026-27,,Real Oviedo,oviedo,H,2.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,9,valladolid-eibar-2026-27,,Real Valladolid,valladolid,A,3.0,model,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,10,eibar-eldense-2026-27,,Eldense,eldense,H,1.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,1,eldense-ceuta-2026-27,2027-01-04T20:00:00Z,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2,real-sociedad-b-eldense-2026-27,2027-01-11T19:30:00Z,Real Sociedad B,real-sociedad-b,A,4.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,3,eldense-albacete-2026-27,,Albacete,albacete,H,2.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,4,cadiz-eldense-2026-27,,Cádiz,cadiz,A,4.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,5,eldense-castellon-2026-27,,Castellón,castellon,H,4.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,6,mallorca-eldense-2026-27,,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,7,eldense-tenerife-2026-27,,Tenerife,tenerife,H,2.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,8,sabadell-eldense-2026-27,,Sabadell,sabadell,A,4.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,9,eldense-celta-fortuna-2026-27,,Celta Fortuna,celta-fortuna,H,1.0,model,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,10,eibar-eldense-2026-27,,Eibar,eibar,A,5.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,1,cordoba-andorra-2026-27,2027-01-03T13:00:00Z,Córdoba,cordoba,A,4.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2,albacete-andorra-2026-27,2027-01-09T15:15:00Z,Albacete,albacete,A,4.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,3,andorra-tenerife-2026-27,,Tenerife,tenerife,H,2.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,4,mallorca-andorra-2026-27,,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,5,andorra-almeria-2026-27,,Almería,almeria,H,3.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,6,real-sociedad-b-andorra-2026-27,,Real Sociedad B,real-sociedad-b,A,3.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,7,andorra-celta-fortuna-2026-27,,Celta Fortuna,celta-fortuna,H,1.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,8,sporting-gijon-andorra-2026-27,,Sporting de Gijón,sporting-gijon,A,4.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,9,castellon-andorra-2026-27,,Castellón,castellon,A,5.0,model,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,10,andorra-girona-2026-27,,Girona,girona,H,3.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,1,girona-sabadell-2026-27,2027-01-02T15:15:00Z,Sabadell,sabadell,H,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2,ceuta-girona-2026-27,2027-01-09T20:00:00Z,AD Ceuta,ceuta,A,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,3,las-palmas-girona-2026-27,,Las Palmas,las-palmas,A,3.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,4,girona-oviedo-2026-27,,Real Oviedo,oviedo,H,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,5,girona-real-sociedad-b-2026-27,,Real Sociedad B,real-sociedad-b,H,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,6,celta-fortuna-girona-2026-27,,Celta Fortuna,celta-fortuna,A,2.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,7,girona-cordoba-2026-27,,Córdoba,cordoba,H,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,8,castellon-girona-2026-27,,Castellón,castellon,A,4.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,9,girona-sporting-gijon-2026-27,,Sporting de Gijón,sporting-gijon,H,1.0,model,match-1,2026-12-21
+Girona,girona,Segunda,segunda,10,andorra-girona-2026-27,,FC Andorra,andorra,A,3.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,1,granada-almeria-2026-27,2027-01-02T20:00:00Z,Almería,almeria,H,3.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2,celta-fortuna-granada-2026-27,2027-01-09T13:00:00Z,Celta Fortuna,celta-fortuna,A,3.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,3,granada-real-sociedad-b-2026-27,,Real Sociedad B,real-sociedad-b,H,1.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,4,albacete-granada-2026-27,,Albacete,albacete,A,4.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,5,granada-sabadell-2026-27,,Sabadell,sabadell,H,2.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,6,tenerife-granada-2026-27,,Tenerife,tenerife,A,4.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,7,granada-leganes-2026-27,,Leganés,leganes,H,1.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,8,mallorca-granada-2026-27,,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,9,granada-cordoba-2026-27,,Córdoba,cordoba,H,2.0,model,match-1,2026-12-21
+Granada,granada,Segunda,segunda,10,las-palmas-granada-2026-27,,Las Palmas,las-palmas,A,5.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1,las-palmas-tenerife-2026-27,2027-01-03T17:30:00Z,Tenerife,tenerife,H,1.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2,almeria-las-palmas-2026-27,2027-01-09T17:30:00Z,Almería,almeria,A,4.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,3,las-palmas-girona-2026-27,,Girona,girona,H,3.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,4,real-sociedad-b-las-palmas-2026-27,,Real Sociedad B,real-sociedad-b,A,3.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,5,las-palmas-sporting-gijon-2026-27,,Sporting de Gijón,sporting-gijon,H,2.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,6,castellon-las-palmas-2026-27,,Castellón,castellon,A,5.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,7,las-palmas-eibar-2026-27,,Eibar,eibar,H,2.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,8,celta-fortuna-las-palmas-2026-27,,Celta Fortuna,celta-fortuna,A,2.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,9,las-palmas-sabadell-2026-27,,Sabadell,sabadell,H,1.0,model,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,10,las-palmas-granada-2026-27,,Granada,granada,H,1.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,1,leganes-celta-fortuna-2026-27,2027-01-04T18:00:00Z,Celta Fortuna,celta-fortuna,H,1.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2,leganes-eibar-2026-27,2027-01-10T15:15:00Z,Eibar,eibar,H,3.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,3,castellon-leganes-2026-27,,Castellón,castellon,A,5.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,4,leganes-valladolid-2026-27,,Real Valladolid,valladolid,H,2.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,5,burgos-leganes-2026-27,,Burgos,burgos,A,5.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,6,leganes-oviedo-2026-27,,Real Oviedo,oviedo,H,3.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,7,granada-leganes-2026-27,,Granada,granada,A,5.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,8,leganes-cadiz-2026-27,,Cádiz,cadiz,H,2.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,9,ceuta-leganes-2026-27,,AD Ceuta,ceuta,A,3.0,model,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,10,leganes-tenerife-2026-27,,Tenerife,tenerife,H,2.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,1,mallorca-sporting-gijon-2026-27,2027-01-03T20:00:00Z,Sporting de Gijón,sporting-gijon,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2,mallorca-oviedo-2026-27,2027-01-09T17:30:00Z,Real Oviedo,oviedo,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,3,cadiz-mallorca-2026-27,,Cádiz,cadiz,A,2.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,4,mallorca-andorra-2026-27,,FC Andorra,andorra,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,5,cordoba-mallorca-2026-27,,Córdoba,cordoba,A,3.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,6,mallorca-eldense-2026-27,,Eldense,eldense,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,7,ceuta-mallorca-2026-27,,AD Ceuta,ceuta,A,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,8,mallorca-granada-2026-27,,Granada,granada,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,9,mallorca-real-sociedad-b-2026-27,,Real Sociedad B,real-sociedad-b,H,1.0,model,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,10,burgos-mallorca-2026-27,,Burgos,burgos,A,3.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,1,oviedo-castellon-2026-27,2027-01-03T17:30:00Z,Castellón,castellon,H,3.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2,mallorca-oviedo-2026-27,2027-01-09T17:30:00Z,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,3,oviedo-almeria-2026-27,,Almería,almeria,H,2.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,4,girona-oviedo-2026-27,,Girona,girona,A,5.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,5,oviedo-cadiz-2026-27,,Cádiz,cadiz,H,1.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,6,leganes-oviedo-2026-27,,Leganés,leganes,A,3.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,7,oviedo-sabadell-2026-27,,Sabadell,sabadell,H,1.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,8,eibar-oviedo-2026-27,,Eibar,eibar,A,4.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,9,oviedo-tenerife-2026-27,,Tenerife,tenerife,H,1.0,model,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,10,celta-fortuna-oviedo-2026-27,,Celta Fortuna,celta-fortuna,A,3.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,1,eibar-real-sociedad-b-2026-27,2027-01-02T13:00:00Z,Eibar,eibar,A,5.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2,real-sociedad-b-eldense-2026-27,2027-01-11T19:30:00Z,Eldense,eldense,H,2.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,3,granada-real-sociedad-b-2026-27,,Granada,granada,A,5.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,4,real-sociedad-b-las-palmas-2026-27,,Las Palmas,las-palmas,H,3.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,5,girona-real-sociedad-b-2026-27,,Girona,girona,A,5.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,6,real-sociedad-b-andorra-2026-27,,FC Andorra,andorra,H,3.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,7,cadiz-real-sociedad-b-2026-27,,Cádiz,cadiz,A,4.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,8,real-sociedad-b-valladolid-2026-27,,Real Valladolid,valladolid,H,3.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,9,mallorca-real-sociedad-b-2026-27,,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,10,real-sociedad-b-ceuta-2026-27,,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,1,valladolid-burgos-2026-27,2027-01-02T17:30:00Z,Burgos,burgos,H,2.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2,sabadell-valladolid-2026-27,2027-01-08T19:30:00Z,Sabadell,sabadell,A,4.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,3,valladolid-ceuta-2026-27,,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,4,leganes-valladolid-2026-27,,Leganés,leganes,A,4.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,5,valladolid-celta-fortuna-2026-27,,Celta Fortuna,celta-fortuna,H,1.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,6,albacete-valladolid-2026-27,,Albacete,albacete,A,4.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,7,valladolid-sporting-gijon-2026-27,,Sporting de Gijón,sporting-gijon,H,2.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,8,real-sociedad-b-valladolid-2026-27,,Real Sociedad B,real-sociedad-b,A,3.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,9,valladolid-eibar-2026-27,,Eibar,eibar,H,3.0,model,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,10,cordoba-valladolid-2026-27,,Córdoba,cordoba,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,1,girona-sabadell-2026-27,2027-01-02T15:15:00Z,Girona,girona,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2,sabadell-valladolid-2026-27,2027-01-08T19:30:00Z,Real Valladolid,valladolid,H,2.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,3,cordoba-sabadell-2026-27,,Córdoba,cordoba,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,4,sabadell-ceuta-2026-27,,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,5,granada-sabadell-2026-27,,Granada,granada,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,6,sabadell-burgos-2026-27,,Burgos,burgos,H,3.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,7,oviedo-sabadell-2026-27,,Real Oviedo,oviedo,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,8,sabadell-eldense-2026-27,,Eldense,eldense,H,2.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,9,las-palmas-sabadell-2026-27,,Las Palmas,las-palmas,A,5.0,model,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,10,sabadell-albacete-2026-27,,Albacete,albacete,H,2.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,1,mallorca-sporting-gijon-2026-27,2027-01-03T20:00:00Z,Mallorca,mallorca,A,5.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2,sporting-gijon-cordoba-2026-27,2027-01-10T17:30:00Z,Córdoba,cordoba,H,2.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,3,burgos-sporting-gijon-2026-27,,Burgos,burgos,A,4.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,4,sporting-gijon-castellon-2026-27,,Castellón,castellon,H,4.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,5,las-palmas-sporting-gijon-2026-27,,Las Palmas,las-palmas,A,5.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,6,sporting-gijon-ceuta-2026-27,,AD Ceuta,ceuta,H,1.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,7,valladolid-sporting-gijon-2026-27,,Real Valladolid,valladolid,A,4.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,8,sporting-gijon-andorra-2026-27,,FC Andorra,andorra,H,2.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,9,girona-sporting-gijon-2026-27,,Girona,girona,A,5.0,model,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,10,sporting-gijon-cadiz-2026-27,,Cádiz,cadiz,H,1.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,1,las-palmas-tenerife-2026-27,2027-01-03T17:30:00Z,Las Palmas,las-palmas,A,5.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2,tenerife-burgos-2026-27,2027-01-10T13:00:00Z,Burgos,burgos,H,3.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,3,andorra-tenerife-2026-27,,FC Andorra,andorra,A,5.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,4,tenerife-eibar-2026-27,,Eibar,eibar,H,3.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,5,ceuta-tenerife-2026-27,,AD Ceuta,ceuta,A,3.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,6,tenerife-granada-2026-27,,Granada,granada,H,3.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,7,eldense-tenerife-2026-27,,Eldense,eldense,A,4.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,8,tenerife-albacete-2026-27,,Albacete,albacete,H,2.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,9,oviedo-tenerife-2026-27,,Real Oviedo,oviedo,A,5.0,model,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,10,leganes-tenerife-2026-27,,Leganés,leganes,A,4.0,model,match-1,2026-12-21

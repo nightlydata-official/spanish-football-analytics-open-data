@@ -1,0 +1,78 @@
+player,player_id,team,team_id,league,league_id,goals,without_penalties,minutes_per_goal,share_pct,rank,data_to
+Carlos Espí,carlos-espi,Real Madrid,real-madrid,LaLiga,laliga,4,4,26.0,8.5,1,2026-12-21
+Raphinha,raphinha,FC Barcelona,barcelona,LaLiga,laliga,24,19,52.0,33.8,2,2026-12-21
+Gabriel Jesus,gabriel-jesus,FC Barcelona,barcelona,LaLiga,laliga,5,5,66.0,7.0,3,2026-12-21
+Kylian Mbappé,kylian-mbappe,Real Madrid,real-madrid,LaLiga,laliga,17,12,89.0,36.2,4,2026-12-21
+Yassir Zabiri,yassir-zabiri,Racing de Santander,racing-santander,LaLiga,laliga,13,13,95.0,52.0,5,2026-12-21
+Adrián Niño,adrian-nino,Málaga,malaga,LaLiga,laliga,9,9,99.0,60.0,6,2026-12-21
+Lamine Yamal,lamine-yamal,FC Barcelona,barcelona,LaLiga,laliga,12,11,103,16.9,7,2026-12-21
+Fermín López,fermin-lopez,FC Barcelona,barcelona,LaLiga,laliga,10,10,107,14.1,8,2026-12-21
+Isaac Romero,isaac-romero,Sevilla,sevilla,LaLiga,laliga,5,5,107,15.6,8,2026-12-21
+Jonathan David,jonathan-david,Atlético de Madrid,atletico-madrid,LaLiga,laliga,5,5,121,12.8,10,2026-12-21
+Ante Budimir,ante-budimir,Osasuna,osasuna,LaLiga,laliga,10,6,132,58.8,11,2026-12-21
+Georges Mikautadze,georges-mikautadze,Villarreal,villarreal,LaLiga,laliga,8,6,134,27.6,12,2026-12-21
+Lucas Boyé,lucas-boye,Deportivo Alavés,alaves,LaLiga,laliga,8,6,134,29.6,12,2026-12-21
+Rubén Vargas,ruben-vargas,Sevilla,sevilla,LaLiga,laliga,4,4,134,12.5,12,2026-12-21
+Álex Baena,alex-baena,Atlético de Madrid,atletico-madrid,LaLiga,laliga,7,7,149,17.9,15,2026-12-21
+Pierre Aubameyang,pierre-aubameyang,Deportivo de A Coruña,deportivo,LaLiga,laliga,7,7,152,35.0,16,2026-12-21
+Sergio Camello,sergio-camello,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,7,7,162,33.3,17,2026-12-21
+Roberto Fernández,roberto-fernandez,Espanyol,espanyol,LaLiga,laliga,9,9,164,47.4,18,2026-12-21
+Toni Martínez,toni-martinez,Deportivo Alavés,alaves,LaLiga,laliga,6,3,171,22.2,19,2026-12-21
+Álex Grimaldo,alex-grimaldo,Atlético de Madrid,atletico-madrid,LaLiga,laliga,8,3,174,20.5,20,2026-12-21
+Mariano Díaz,mariano-diaz,Deportivo Alavés,alaves,LaLiga,laliga,4,4,174,14.8,20,2026-12-21
+Álex Berenguer,alex-berenguer,Athletic Club,athletic-club,LaLiga,laliga,6,4,193,21.4,22,2026-12-21
+Fer Niño,fer-nino,Elche,elche,LaLiga,laliga,6,5,197,35.3,23,2026-12-21
+Orri Óskarsson,orri-oskarsson,Real Sociedad,real-sociedad,LaLiga,laliga,4,4,214,14.3,24,2026-12-21
+Abde Ezzalzouli,abde-ezzalzouli,Real Betis,real-betis,LaLiga,laliga,5,5,218,17.2,25,2026-12-21
+Jorge De Frutos,jorge-de-frutos,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,5,5,218,23.8,25,2026-12-21
+Luka Sučić,luka-sucic,Real Sociedad,real-sociedad,LaLiga,laliga,6,6,219,21.4,27,2026-12-21
+Jude Bellingham,jude-bellingham,Real Madrid,real-madrid,LaLiga,laliga,6,6,231,12.8,28,2026-12-21
+Arda Güler,arda-guler,Real Madrid,real-madrid,LaLiga,laliga,5,5,239,10.6,29,2026-12-21
+Isco,isco,Real Betis,real-betis,LaLiga,laliga,4,3,249,13.8,30,2026-12-21
+Roger Brugué,roger-brugue,Levante,levante,LaLiga,laliga,5,5,258,22.7,31,2026-12-21
+Giuliano Simeone,giuliano-simeone,Atlético de Madrid,atletico-madrid,LaLiga,laliga,5,5,271,12.8,32,2026-12-21
+Nico Williams,nico-williams,Athletic Club,athletic-club,LaLiga,laliga,4,4,274,14.3,33,2026-12-21
+Álvaro García,alvaro-garcia,Rayo Vallecano,rayo-vallecano,LaLiga,laliga,4,4,283,19.0,34,2026-12-21
+Pape Gueye,pape-gueye,Villarreal,villarreal,LaLiga,laliga,4,3,296,13.8,35,2026-12-21
+Iván Romero,ivan-romero,Levante,levante,LaLiga,laliga,4,4,300,18.2,36,2026-12-21
+Mikel Oyarzabal,mikel-oyarzabal,Real Sociedad,real-sociedad,LaLiga,laliga,4,3,315,14.3,37,2026-12-21
+Antonio Casas,antonio-casas,Sporting de Gijón,sporting-gijon,Segunda,segunda,4,4,54.0,21.1,1,2026-12-21
+Víctor Barberà,victor-barbera,Real Valladolid,valladolid,Segunda,segunda,4,3,88.0,12.9,2,2026-12-21
+Roberto López,roberto-lopez,Eldense,eldense,Segunda,segunda,6,4,102,26.1,3,2026-12-21
+Adrián Arnu,adrian-arnu,Real Valladolid,valladolid,Segunda,segunda,10,10,111,32.3,4,2026-12-21
+Israel Suero,israel-suero,Castellón,castellon,Segunda,segunda,9,8,112,25.7,5,2026-12-21
+Jordi Cano,jordi-cano,FC Andorra,andorra,Segunda,segunda,5,5,130,20.0,6,2026-12-21
+Diego Percan,diego-percan,Córdoba,cordoba,Segunda,segunda,10,10,134,26.3,7,2026-12-21
+Arkaitz Mariezkurrena,arkaitz-mariezkurrena,Real Sociedad B,real-sociedad-b,Segunda,segunda,4,4,137,17.4,8,2026-12-21
+Enric Gallego,enric-gallego,Tenerife,tenerife,Segunda,segunda,9,7,140,42.9,9,2026-12-21
+Álvaro Marín,alvaro-marin,Celta Fortuna,celta-fortuna,Segunda,segunda,10,8,146,41.7,10,2026-12-21
+Vladyslav Vanat,vladyslav-vanat,Girona,girona,Segunda,segunda,7,6,147,22.6,11,2026-12-21
+Yáser Asprilla,yaser-asprilla,Girona,girona,Segunda,segunda,6,6,150,19.4,12,2026-12-21
+Jon Karrikaburu,jon-karrikaburu,Burgos,burgos,Segunda,segunda,4,4,155,14.3,13,2026-12-21
+Hugo López,hugo-lopez,FC Andorra,andorra,Segunda,segunda,6,5,163,24.0,14,2026-12-21
+Jorge Pascual,jorge-pascual,Granada,granada,Segunda,segunda,6,6,164,24.0,15,2026-12-21
+Miguel De La Fuente,miguel-de-la-fuente,Almería,almeria,Segunda,segunda,9,9,165,26.5,16,2026-12-21
+Jefté Betancor,jefte-betancor,Las Palmas,las-palmas,Segunda,segunda,4,4,190,14.3,17,2026-12-21
+Álex Millán,alex-millan,Leganés,leganes,Segunda,segunda,4,4,193,20.0,18,2026-12-21
+Ousmane Camara,ousmane-camara,Castellón,castellon,Segunda,segunda,6,6,201,17.1,19,2026-12-21
+Jordi Escobar,jordi-escobar,AD Ceuta,ceuta,Segunda,segunda,4,4,204,25.0,20,2026-12-21
+Antonio Cordero,antonio-cordero,Cádiz,cadiz,Segunda,segunda,7,5,210,26.9,21,2026-12-21
+Sergio Arribas,sergio-arribas,Almería,almeria,Segunda,segunda,6,4,211,17.6,22,2026-12-21
+Adrián Fuentes,adrian-fuentes,Mallorca,mallorca,Segunda,segunda,7,7,213,33.3,23,2026-12-21
+Álvaro Morata,alvaro-morata,Leganés,leganes,Segunda,segunda,4,4,215,20.0,24,2026-12-21
+Adam Jakobsen,adam-jakobsen,Castellón,castellon,Segunda,segunda,5,5,217,14.3,25,2026-12-21
+Álex Forés,alex-fores,Burgos,burgos,Segunda,segunda,5,5,225,17.9,26,2026-12-21
+Lautaro De León,lautaro-de-leon,FC Andorra,andorra,Segunda,segunda,4,3,231,16.0,27,2026-12-21
+Jon Guruzeta,jon-guruzeta,Eibar,eibar,Segunda,segunda,5,5,240,17.9,28,2026-12-21
+Iván Gil,ivan-gil,Eibar,eibar,Segunda,segunda,4,3,241,14.3,29,2026-12-21
+Carlos Domínguez,carlos-dominguez,Real Oviedo,oviedo,Segunda,segunda,5,5,255,20.8,30,2026-12-21
+Taisei Miyashiro,taisei-miyashiro,Las Palmas,las-palmas,Segunda,segunda,5,5,259,17.9,31,2026-12-21
+Borja Vázquez,borja-vazquez,Cádiz,cadiz,Segunda,segunda,4,4,261,15.4,32,2026-12-21
+Jon Magunazelaia,jon-magunazelaia,Eibar,eibar,Segunda,segunda,4,4,261,14.3,32,2026-12-21
+Eder García,eder-garcia,Córdoba,cordoba,Segunda,segunda,5,5,267,13.2,34,2026-12-21
+Curro Sánchez,curro-sanchez,Burgos,burgos,Segunda,segunda,5,2,270,17.9,35,2026-12-21
+Urko Izeta,urko-izeta,Cádiz,cadiz,Segunda,segunda,4,3,271,15.4,36,2026-12-21
+Jesé Rodríguez,jese-rodriguez,Las Palmas,las-palmas,Segunda,segunda,4,3,279,14.3,37,2026-12-21
+Diego Bri,diego-bri,Córdoba,cordoba,Segunda,segunda,4,4,310,10.5,38,2026-12-21
+Manu Fuster,manu-fuster,Las Palmas,las-palmas,Segunda,segunda,4,4,323,14.3,39,2026-12-21
+Carlos Hernández,carlos-hernandez,AD Ceuta,ceuta,Segunda,segunda,4,4,386,25.0,40,2026-12-21

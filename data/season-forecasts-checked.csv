@@ -1,0 +1,382 @@
+match_id,date,league,league_id,home_team,home_team_id,away_team,away_team_id,p_home,p_draw,p_away,outcome,p_of_outcome,forecast,model_version,data_to
+alaves-getafe-2026-27,2026-08-15,LaLiga,laliga,Deportivo Alavés,alaves,Getafe,getafe,0.432,0.318,0.25,H,0.432,rebuilt,match-1,2026-12-21
+sevilla-rayo-vallecano-2026-27,2026-08-15,LaLiga,laliga,Sevilla,sevilla,Rayo Vallecano,rayo-vallecano,0.386,0.304,0.31,H,0.386,rebuilt,match-1,2026-12-21
+espanyol-levante-2026-27,2026-08-16,LaLiga,laliga,Espanyol,espanyol,Levante,levante,0.431,0.286,0.282,H,0.431,rebuilt,match-1,2026-12-21
+racing-santander-villarreal-2026-27,2026-08-16,LaLiga,laliga,Racing de Santander,racing-santander,Villarreal,villarreal,0.37,0.255,0.375,D,0.255,rebuilt,match-1,2026-12-21
+deportivo-elche-2026-27,2026-08-17,LaLiga,laliga,Deportivo de A Coruña,deportivo,Elche,elche,0.454,0.287,0.259,D,0.287,rebuilt,match-1,2026-12-21
+atletico-madrid-malaga-2026-27,2026-08-19,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Málaga,malaga,0.629,0.225,0.146,H,0.629,rebuilt,match-1,2026-12-21
+rayo-vallecano-alaves-2026-27,2026-08-20,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Deportivo Alavés,alaves,0.48,0.291,0.229,D,0.291,rebuilt,match-1,2026-12-21
+real-betis-real-sociedad-2026-27,2026-08-21,LaLiga,laliga,Real Betis,real-betis,Real Sociedad,real-sociedad,0.552,0.253,0.195,H,0.552,rebuilt,match-1,2026-12-21
+athletic-club-sevilla-2026-27,2026-08-22,LaLiga,laliga,Athletic Club,athletic-club,Sevilla,sevilla,0.514,0.277,0.209,A,0.209,rebuilt,match-1,2026-12-21
+espanyol-real-madrid-2026-27,2026-08-22,LaLiga,laliga,Espanyol,espanyol,Real Madrid,real-madrid,0.21,0.261,0.529,A,0.529,rebuilt,match-1,2026-12-21
+valencia-celta-2026-27,2026-08-22,LaLiga,laliga,Valencia,valencia,Celta de Vigo,celta,0.438,0.287,0.275,D,0.287,rebuilt,match-1,2026-12-21
+atletico-madrid-villarreal-2026-27,2026-08-23,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Villarreal,villarreal,0.486,0.264,0.25,D,0.264,rebuilt,match-1,2026-12-21
+elche-barcelona-2026-27,2026-08-23,LaLiga,laliga,Elche,elche,FC Barcelona,barcelona,0.185,0.245,0.57,A,0.57,rebuilt,match-1,2026-12-21
+getafe-racing-santander-2026-27,2026-08-23,LaLiga,laliga,Getafe,getafe,Racing de Santander,racing-santander,0.404,0.291,0.305,H,0.404,rebuilt,match-1,2026-12-21
+malaga-deportivo-2026-27,2026-08-24,LaLiga,laliga,Málaga,malaga,Deportivo de A Coruña,deportivo,0.478,0.275,0.247,D,0.275,rebuilt,match-1,2026-12-21
+osasuna-levante-2026-27,2026-08-24,LaLiga,laliga,Osasuna,osasuna,Levante,levante,0.462,0.282,0.255,D,0.282,rebuilt,match-1,2026-12-21
+valencia-real-betis-2026-27,2026-08-25,LaLiga,laliga,Valencia,valencia,Real Betis,real-betis,0.377,0.294,0.329,A,0.329,rebuilt,match-1,2026-12-21
+real-madrid-real-sociedad-2026-27,2026-08-26,LaLiga,laliga,Real Madrid,real-madrid,Real Sociedad,real-sociedad,0.712,0.189,0.1,H,0.712,rebuilt,match-1,2026-12-21
+barcelona-athletic-club-2026-27,2026-08-27,LaLiga,laliga,FC Barcelona,barcelona,Athletic Club,athletic-club,0.747,0.171,0.082,H,0.747,rebuilt,match-1,2026-12-21
+celta-osasuna-2026-27,2026-08-27,LaLiga,laliga,Celta de Vigo,celta,Osasuna,osasuna,0.518,0.275,0.207,A,0.207,rebuilt,match-1,2026-12-21
+alaves-villarreal-2026-27,2026-08-28,LaLiga,laliga,Deportivo Alavés,alaves,Villarreal,villarreal,0.326,0.282,0.392,H,0.326,rebuilt,match-1,2026-12-21
+racing-santander-elche-2026-27,2026-08-28,LaLiga,laliga,Racing de Santander,racing-santander,Elche,elche,0.538,0.25,0.213,H,0.538,rebuilt,match-1,2026-12-21
+levante-real-betis-2026-27,2026-08-29,LaLiga,laliga,Levante,levante,Real Betis,real-betis,0.343,0.288,0.369,H,0.343,rebuilt,match-1,2026-12-21
+real-sociedad-espanyol-2026-27,2026-08-29,LaLiga,laliga,Real Sociedad,real-sociedad,Espanyol,espanyol,0.495,0.274,0.231,H,0.495,rebuilt,match-1,2026-12-21
+sevilla-atletico-madrid-2026-27,2026-08-29,LaLiga,laliga,Sevilla,sevilla,Atlético de Madrid,atletico-madrid,0.31,0.289,0.401,A,0.401,rebuilt,match-1,2026-12-21
+celta-athletic-club-2026-27,2026-08-30,LaLiga,laliga,Celta de Vigo,celta,Athletic Club,athletic-club,0.474,0.283,0.244,A,0.244,rebuilt,match-1,2026-12-21
+deportivo-valencia-2026-27,2026-08-30,LaLiga,laliga,Deportivo de A Coruña,deportivo,Valencia,valencia,0.419,0.298,0.283,H,0.419,rebuilt,match-1,2026-12-21
+real-madrid-malaga-2026-27,2026-08-30,LaLiga,laliga,Real Madrid,real-madrid,Málaga,malaga,0.748,0.168,0.084,H,0.748,rebuilt,match-1,2026-12-21
+barcelona-rayo-vallecano-2026-27,2026-08-31,LaLiga,laliga,FC Barcelona,barcelona,Rayo Vallecano,rayo-vallecano,0.741,0.178,0.081,H,0.741,rebuilt,match-1,2026-12-21
+osasuna-getafe-2026-27,2026-08-31,LaLiga,laliga,Osasuna,osasuna,Getafe,getafe,0.45,0.314,0.236,H,0.45,rebuilt,match-1,2026-12-21
+real-sociedad-celta-2026-27,2026-09-03,LaLiga,laliga,Real Sociedad,real-sociedad,Celta de Vigo,celta,0.466,0.276,0.258,D,0.276,rebuilt,match-1,2026-12-21
+real-betis-real-madrid-2026-27,2026-09-04,LaLiga,laliga,Real Betis,real-betis,Real Madrid,real-madrid,0.286,0.268,0.446,H,0.286,rebuilt,match-1,2026-12-21
+athletic-club-atletico-madrid-2026-27,2026-09-05,LaLiga,laliga,Athletic Club,athletic-club,Atlético de Madrid,atletico-madrid,0.339,0.292,0.369,H,0.339,rebuilt,match-1,2026-12-21
+rayo-vallecano-racing-santander-2026-27,2026-09-05,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Racing de Santander,racing-santander,0.466,0.266,0.267,H,0.466,rebuilt,match-1,2026-12-21
+villarreal-deportivo-2026-27,2026-09-05,LaLiga,laliga,Villarreal,villarreal,Deportivo de A Coruña,deportivo,0.624,0.229,0.147,A,0.147,rebuilt,match-1,2026-12-21
+alaves-osasuna-2026-27,2026-09-06,LaLiga,laliga,Deportivo Alavés,alaves,Osasuna,osasuna,0.462,0.294,0.244,H,0.462,rebuilt,match-1,2026-12-21
+espanyol-sevilla-2026-27,2026-09-06,LaLiga,laliga,Espanyol,espanyol,Sevilla,sevilla,0.451,0.287,0.262,D,0.287,rebuilt,match-1,2026-12-21
+malaga-levante-2026-27,2026-09-06,LaLiga,laliga,Málaga,malaga,Levante,levante,0.445,0.273,0.282,D,0.273,rebuilt,match-1,2026-12-21
+valencia-barcelona-2026-27,2026-09-06,LaLiga,laliga,Valencia,valencia,FC Barcelona,barcelona,0.174,0.242,0.584,A,0.584,rebuilt,match-1,2026-12-21
+elche-real-sociedad-2026-27,2026-09-07,LaLiga,laliga,Elche,elche,Real Sociedad,real-sociedad,0.419,0.285,0.296,A,0.296,rebuilt,match-1,2026-12-21
+getafe-celta-2026-27,2026-09-07,LaLiga,laliga,Getafe,getafe,Celta de Vigo,celta,0.401,0.318,0.281,D,0.318,rebuilt,match-1,2026-12-21
+sevilla-valencia-2026-27,2026-09-11,LaLiga,laliga,Sevilla,sevilla,Valencia,valencia,0.456,0.289,0.255,H,0.456,rebuilt,match-1,2026-12-21
+athletic-club-elche-2026-27,2026-09-12,LaLiga,laliga,Athletic Club,athletic-club,Elche,elche,0.548,0.265,0.188,D,0.265,rebuilt,match-1,2026-12-21
+osasuna-espanyol-2026-27,2026-09-12,LaLiga,laliga,Osasuna,osasuna,Espanyol,espanyol,0.473,0.285,0.241,A,0.241,rebuilt,match-1,2026-12-21
+racing-santander-alaves-2026-27,2026-09-12,LaLiga,laliga,Racing de Santander,racing-santander,Deportivo Alavés,alaves,0.479,0.262,0.259,H,0.479,rebuilt,match-1,2026-12-21
+real-madrid-rayo-vallecano-2026-27,2026-09-12,LaLiga,laliga,Real Madrid,real-madrid,Rayo Vallecano,rayo-vallecano,0.701,0.199,0.1,H,0.701,rebuilt,match-1,2026-12-21
+celta-malaga-2026-27,2026-09-13,LaLiga,laliga,Celta de Vigo,celta,Málaga,malaga,0.508,0.269,0.223,D,0.269,rebuilt,match-1,2026-12-21
+getafe-deportivo-2026-27,2026-09-13,LaLiga,laliga,Getafe,getafe,Deportivo de A Coruña,deportivo,0.416,0.316,0.268,D,0.316,rebuilt,match-1,2026-12-21
+levante-barcelona-2026-27,2026-09-13,LaLiga,laliga,Levante,levante,FC Barcelona,barcelona,0.164,0.227,0.609,A,0.609,rebuilt,match-1,2026-12-21
+real-sociedad-atletico-madrid-2026-27,2026-09-13,LaLiga,laliga,Real Sociedad,real-sociedad,Atlético de Madrid,atletico-madrid,0.345,0.282,0.373,A,0.373,rebuilt,match-1,2026-12-21
+villarreal-real-betis-2026-27,2026-09-14,LaLiga,laliga,Villarreal,villarreal,Real Betis,real-betis,0.509,0.257,0.234,A,0.234,rebuilt,match-1,2026-12-21
+alaves-valencia-2026-27,2026-09-15,LaLiga,laliga,Deportivo Alavés,alaves,Valencia,valencia,0.493,0.285,0.221,A,0.221,rebuilt,match-1,2026-12-21
+elche-real-madrid-2026-27,2026-09-15,LaLiga,laliga,Elche,elche,Real Madrid,real-madrid,0.18,0.243,0.577,A,0.577,rebuilt,match-1,2026-12-21
+rayo-vallecano-espanyol-2026-27,2026-09-15,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Espanyol,espanyol,0.485,0.285,0.23,H,0.485,rebuilt,match-1,2026-12-21
+atletico-madrid-osasuna-2026-27,2026-09-16,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Osasuna,osasuna,0.636,0.231,0.133,H,0.636,rebuilt,match-1,2026-12-21
+barcelona-racing-santander-2026-27,2026-09-16,LaLiga,laliga,FC Barcelona,barcelona,Racing de Santander,racing-santander,0.805,0.128,0.067,H,0.805,rebuilt,match-1,2026-12-21
+deportivo-sevilla-2026-27,2026-09-16,LaLiga,laliga,Deportivo de A Coruña,deportivo,Sevilla,sevilla,0.467,0.285,0.247,A,0.247,rebuilt,match-1,2026-12-21
+malaga-villarreal-2026-27,2026-09-17,LaLiga,laliga,Málaga,malaga,Villarreal,villarreal,0.333,0.27,0.397,A,0.397,rebuilt,match-1,2026-12-21
+real-betis-getafe-2026-27,2026-09-17,LaLiga,laliga,Real Betis,real-betis,Getafe,getafe,0.571,0.271,0.157,H,0.571,rebuilt,match-1,2026-12-21
+espanyol-elche-2026-27,2026-09-18,LaLiga,laliga,Espanyol,espanyol,Elche,elche,0.486,0.277,0.237,A,0.237,rebuilt,match-1,2026-12-21
+athletic-club-alaves-2026-27,2026-09-19,LaLiga,laliga,Athletic Club,athletic-club,Deportivo Alavés,alaves,0.488,0.285,0.226,D,0.285,rebuilt,match-1,2026-12-21
+celta-racing-santander-2026-27,2026-09-19,LaLiga,laliga,Celta de Vigo,celta,Racing de Santander,racing-santander,0.475,0.258,0.267,H,0.475,rebuilt,match-1,2026-12-21
+osasuna-rayo-vallecano-2026-27,2026-09-19,LaLiga,laliga,Osasuna,osasuna,Rayo Vallecano,rayo-vallecano,0.394,0.295,0.311,D,0.295,rebuilt,match-1,2026-12-21
+sevilla-barcelona-2026-27,2026-09-19,LaLiga,laliga,Sevilla,sevilla,FC Barcelona,barcelona,0.152,0.222,0.626,A,0.626,rebuilt,match-1,2026-12-21
+atletico-madrid-real-madrid-2026-27,2026-09-20,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Real Madrid,real-madrid,0.358,0.272,0.371,H,0.358,rebuilt,match-1,2026-12-21
+deportivo-real-betis-2026-27,2026-09-20,LaLiga,laliga,Deportivo de A Coruña,deportivo,Real Betis,real-betis,0.339,0.289,0.371,D,0.289,rebuilt,match-1,2026-12-21
+getafe-malaga-2026-27,2026-09-20,LaLiga,laliga,Getafe,getafe,Málaga,malaga,0.447,0.305,0.248,H,0.447,rebuilt,match-1,2026-12-21
+valencia-real-sociedad-2026-27,2026-09-20,LaLiga,laliga,Valencia,valencia,Real Sociedad,real-sociedad,0.444,0.287,0.269,A,0.269,rebuilt,match-1,2026-12-21
+villarreal-levante-2026-27,2026-09-20,LaLiga,laliga,Villarreal,villarreal,Levante,levante,0.612,0.228,0.16,H,0.612,rebuilt,match-1,2026-12-21
+malaga-espanyol-2026-27,2026-10-09,LaLiga,laliga,Málaga,malaga,Espanyol,espanyol,0.455,0.28,0.265,D,0.28,rebuilt,match-1,2026-12-21
+alaves-atletico-madrid-2026-27,2026-10-10,LaLiga,laliga,Deportivo Alavés,alaves,Atlético de Madrid,atletico-madrid,0.298,0.291,0.411,A,0.411,rebuilt,match-1,2026-12-21
+barcelona-getafe-2026-27,2026-10-10,LaLiga,laliga,FC Barcelona,barcelona,Getafe,getafe,0.799,0.149,0.052,H,0.799,rebuilt,match-1,2026-12-21
+real-madrid-villarreal-2026-27,2026-10-10,LaLiga,laliga,Real Madrid,real-madrid,Villarreal,villarreal,0.632,0.214,0.154,H,0.632,rebuilt,match-1,2026-12-21
+elche-celta-2026-27,2026-10-11,LaLiga,laliga,Elche,elche,Celta de Vigo,celta,0.402,0.287,0.311,D,0.287,rebuilt,match-1,2026-12-21
+racing-santander-valencia-2026-27,2026-10-11,LaLiga,laliga,Racing de Santander,racing-santander,Valencia,valencia,0.503,0.255,0.242,D,0.255,rebuilt,match-1,2026-12-21
+real-betis-osasuna-2026-27,2026-10-11,LaLiga,laliga,Real Betis,real-betis,Osasuna,osasuna,0.61,0.241,0.149,H,0.61,rebuilt,match-1,2026-12-21
+real-sociedad-deportivo-2026-27,2026-10-11,LaLiga,laliga,Real Sociedad,real-sociedad,Deportivo de A Coruña,deportivo,0.485,0.274,0.241,H,0.485,rebuilt,match-1,2026-12-21
+levante-sevilla-2026-27,2026-10-12,LaLiga,laliga,Levante,levante,Sevilla,sevilla,0.464,0.281,0.256,D,0.281,rebuilt,match-1,2026-12-21
+deportivo-levante-2026-27,2026-10-16,LaLiga,laliga,Deportivo de A Coruña,deportivo,Levante,levante,0.463,0.276,0.261,D,0.276,rebuilt,match-1,2026-12-21
+espanyol-atletico-madrid-2026-27,2026-10-17,LaLiga,laliga,Espanyol,espanyol,Atlético de Madrid,atletico-madrid,0.259,0.28,0.461,A,0.461,rebuilt,match-1,2026-12-21
+real-betis-barcelona-2026-27,2026-10-17,LaLiga,laliga,Real Betis,real-betis,FC Barcelona,barcelona,0.233,0.243,0.524,A,0.524,rebuilt,match-1,2026-12-21
+valencia-athletic-club-2026-27,2026-10-17,LaLiga,laliga,Valencia,valencia,Athletic Club,athletic-club,0.389,0.301,0.31,D,0.301,rebuilt,match-1,2026-12-21
+villarreal-elche-2026-27,2026-10-17,LaLiga,laliga,Villarreal,villarreal,Elche,elche,0.638,0.221,0.141,D,0.221,rebuilt,match-1,2026-12-21
+celta-alaves-2026-27,2026-10-18,LaLiga,laliga,Celta de Vigo,celta,Deportivo Alavés,alaves,0.48,0.288,0.232,H,0.48,rebuilt,match-1,2026-12-21
+malaga-real-sociedad-2026-27,2026-10-18,LaLiga,laliga,Málaga,malaga,Real Sociedad,real-sociedad,0.413,0.276,0.312,A,0.312,rebuilt,match-1,2026-12-21
+osasuna-racing-santander-2026-27,2026-10-18,LaLiga,laliga,Osasuna,osasuna,Racing de Santander,racing-santander,0.434,0.26,0.307,H,0.434,rebuilt,match-1,2026-12-21
+real-madrid-sevilla-2026-27,2026-10-18,LaLiga,laliga,Real Madrid,real-madrid,Sevilla,sevilla,0.733,0.18,0.086,H,0.733,rebuilt,match-1,2026-12-21
+getafe-rayo-vallecano-2026-27,2026-10-19,LaLiga,laliga,Getafe,getafe,Rayo Vallecano,rayo-vallecano,0.383,0.324,0.293,D,0.324,rebuilt,match-1,2026-12-21
+levante-athletic-club-2026-27,2026-10-21,LaLiga,laliga,Levante,levante,Athletic Club,athletic-club,0.407,0.289,0.303,H,0.407,rebuilt,match-1,2026-12-21
+alaves-malaga-2026-27,2026-10-23,LaLiga,laliga,Deportivo Alavés,alaves,Málaga,malaga,0.523,0.268,0.209,D,0.268,rebuilt,match-1,2026-12-21
+atletico-madrid-deportivo-2026-27,2026-10-24,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Deportivo de A Coruña,deportivo,0.655,0.221,0.124,H,0.655,rebuilt,match-1,2026-12-21
+racing-santander-espanyol-2026-27,2026-10-24,LaLiga,laliga,Racing de Santander,racing-santander,Espanyol,espanyol,0.493,0.256,0.251,H,0.493,rebuilt,match-1,2026-12-21
+rayo-vallecano-elche-2026-27,2026-10-24,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Elche,elche,0.507,0.276,0.217,A,0.217,rebuilt,match-1,2026-12-21
+valencia-villarreal-2026-27,2026-10-24,LaLiga,laliga,Valencia,valencia,Villarreal,villarreal,0.317,0.285,0.398,A,0.398,rebuilt,match-1,2026-12-21
+athletic-club-getafe-2026-27,2026-10-25,LaLiga,laliga,Athletic Club,athletic-club,Getafe,getafe,0.494,0.307,0.199,H,0.494,rebuilt,match-1,2026-12-21
+barcelona-real-madrid-2026-27,2026-10-25,LaLiga,laliga,FC Barcelona,barcelona,Real Madrid,real-madrid,0.605,0.216,0.179,A,0.179,rebuilt,match-1,2026-12-21
+celta-real-betis-2026-27,2026-10-25,LaLiga,laliga,Celta de Vigo,celta,Real Betis,real-betis,0.393,0.284,0.323,D,0.284,rebuilt,match-1,2026-12-21
+real-sociedad-levante-2026-27,2026-10-25,LaLiga,laliga,Real Sociedad,real-sociedad,Levante,levante,0.507,0.256,0.237,H,0.507,rebuilt,match-1,2026-12-21
+sevilla-osasuna-2026-27,2026-10-26,LaLiga,laliga,Sevilla,sevilla,Osasuna,osasuna,0.486,0.278,0.237,H,0.486,rebuilt,match-1,2026-12-21
+villarreal-espanyol-2026-27,2026-10-30,LaLiga,laliga,Villarreal,villarreal,Espanyol,espanyol,0.64,0.226,0.135,A,0.135,rebuilt,match-1,2026-12-21
+barcelona-alaves-2026-27,2026-10-31,LaLiga,laliga,FC Barcelona,barcelona,Deportivo Alavés,alaves,0.807,0.136,0.057,H,0.807,rebuilt,match-1,2026-12-21
+levante-atletico-madrid-2026-27,2026-10-31,LaLiga,laliga,Levante,levante,Atlético de Madrid,atletico-madrid,0.279,0.275,0.446,A,0.446,rebuilt,match-1,2026-12-21
+rayo-vallecano-celta-2026-27,2026-10-31,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Celta de Vigo,celta,0.425,0.295,0.28,H,0.425,rebuilt,match-1,2026-12-21
+real-betis-malaga-2026-27,2026-10-31,LaLiga,laliga,Real Betis,real-betis,Málaga,malaga,0.636,0.222,0.142,H,0.636,rebuilt,match-1,2026-12-21
+athletic-club-real-sociedad-2026-27,2026-11-01,LaLiga,laliga,Athletic Club,athletic-club,Real Sociedad,real-sociedad,0.48,0.273,0.246,H,0.48,rebuilt,match-1,2026-12-21
+elche-valencia-2026-27,2026-11-01,LaLiga,laliga,Elche,elche,Valencia,valencia,0.478,0.285,0.236,A,0.236,rebuilt,match-1,2026-12-21
+getafe-sevilla-2026-27,2026-11-01,LaLiga,laliga,Getafe,getafe,Sevilla,sevilla,0.396,0.319,0.285,H,0.396,rebuilt,match-1,2026-12-21
+racing-santander-real-madrid-2026-27,2026-11-01,LaLiga,laliga,Racing de Santander,racing-santander,Real Madrid,real-madrid,0.189,0.22,0.59,A,0.59,rebuilt,match-1,2026-12-21
+deportivo-osasuna-2026-27,2026-11-02,LaLiga,laliga,Deportivo de A Coruña,deportivo,Osasuna,osasuna,0.487,0.281,0.232,H,0.487,rebuilt,match-1,2026-12-21
+sevilla-alaves-2026-27,2026-11-06,LaLiga,laliga,Sevilla,sevilla,Deportivo Alavés,alaves,0.453,0.287,0.26,D,0.287,rebuilt,match-1,2026-12-21
+espanyol-deportivo-2026-27,2026-11-07,LaLiga,laliga,Espanyol,espanyol,Deportivo de A Coruña,deportivo,0.435,0.295,0.271,D,0.295,rebuilt,match-1,2026-12-21
+malaga-racing-santander-2026-27,2026-11-07,LaLiga,laliga,Málaga,malaga,Racing de Santander,racing-santander,0.448,0.254,0.298,A,0.298,rebuilt,match-1,2026-12-21
+osasuna-athletic-club-2026-27,2026-11-07,LaLiga,laliga,Osasuna,osasuna,Athletic Club,athletic-club,0.353,0.296,0.351,D,0.296,rebuilt,match-1,2026-12-21
+valencia-real-madrid-2026-27,2026-11-07,LaLiga,laliga,Valencia,valencia,Real Madrid,real-madrid,0.179,0.254,0.567,A,0.567,rebuilt,match-1,2026-12-21
+atletico-madrid-barcelona-2026-27,2026-11-08,LaLiga,laliga,Atlético de Madrid,atletico-madrid,FC Barcelona,barcelona,0.296,0.257,0.447,A,0.447,rebuilt,match-1,2026-12-21
+celta-levante-2026-27,2026-11-08,LaLiga,laliga,Celta de Vigo,celta,Levante,levante,0.493,0.275,0.232,D,0.275,rebuilt,match-1,2026-12-21
+elche-real-betis-2026-27,2026-11-08,LaLiga,laliga,Elche,elche,Real Betis,real-betis,0.342,0.286,0.372,A,0.372,rebuilt,match-1,2026-12-21
+real-sociedad-rayo-vallecano-2026-27,2026-11-08,LaLiga,laliga,Real Sociedad,real-sociedad,Rayo Vallecano,rayo-vallecano,0.478,0.271,0.251,H,0.478,rebuilt,match-1,2026-12-21
+villarreal-getafe-2026-27,2026-11-08,LaLiga,laliga,Villarreal,villarreal,Getafe,getafe,0.595,0.26,0.145,H,0.595,rebuilt,match-1,2026-12-21
+athletic-club-espanyol-2026-27,2026-11-20,LaLiga,laliga,Athletic Club,athletic-club,Espanyol,espanyol,0.531,0.279,0.19,A,0.19,rebuilt,match-1,2026-12-21
+alaves-deportivo-2026-27,2026-11-21,LaLiga,laliga,Deportivo Alavés,alaves,Deportivo de A Coruña,deportivo,0.449,0.296,0.255,H,0.449,rebuilt,match-1,2026-12-21
+rayo-vallecano-valencia-2026-27,2026-11-21,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Valencia,valencia,0.491,0.287,0.222,A,0.222,rebuilt,match-1,2026-12-21
+real-madrid-celta-2026-27,2026-11-21,LaLiga,laliga,Real Madrid,real-madrid,Celta de Vigo,celta,0.731,0.185,0.084,H,0.731,rebuilt,match-1,2026-12-21
+sevilla-real-betis-2026-27,2026-11-21,LaLiga,laliga,Sevilla,sevilla,Real Betis,real-betis,0.328,0.286,0.386,D,0.286,rebuilt,match-1,2026-12-21
+barcelona-villarreal-2026-27,2026-11-22,LaLiga,laliga,FC Barcelona,barcelona,Villarreal,villarreal,0.741,0.166,0.093,H,0.741,rebuilt,match-1,2026-12-21
+getafe-atletico-madrid-2026-27,2026-11-22,LaLiga,laliga,Getafe,getafe,Atlético de Madrid,atletico-madrid,0.235,0.307,0.458,A,0.458,rebuilt,match-1,2026-12-21
+osasuna-malaga-2026-27,2026-11-22,LaLiga,laliga,Osasuna,osasuna,Málaga,malaga,0.481,0.273,0.245,H,0.481,rebuilt,match-1,2026-12-21
+racing-santander-real-sociedad-2026-27,2026-11-22,LaLiga,laliga,Racing de Santander,racing-santander,Real Sociedad,real-sociedad,0.437,0.253,0.31,H,0.437,rebuilt,match-1,2026-12-21
+levante-elche-2026-27,2026-11-23,LaLiga,laliga,Levante,levante,Elche,elche,0.475,0.277,0.247,D,0.277,rebuilt,match-1,2026-12-21
+levante-racing-santander-2026-27,2026-11-27,LaLiga,laliga,Levante,levante,Racing de Santander,racing-santander,0.483,0.252,0.266,A,0.266,rebuilt,match-1,2026-12-21
+elche-atletico-madrid-2026-27,2026-11-28,LaLiga,laliga,Elche,elche,Atlético de Madrid,atletico-madrid,0.245,0.281,0.474,A,0.474,rebuilt,match-1,2026-12-21
+malaga-athletic-club-2026-27,2026-11-28,LaLiga,laliga,Málaga,malaga,Athletic Club,athletic-club,0.337,0.294,0.369,A,0.369,rebuilt,match-1,2026-12-21
+real-betis-rayo-vallecano-2026-27,2026-11-28,LaLiga,laliga,Real Betis,real-betis,Rayo Vallecano,rayo-vallecano,0.569,0.254,0.176,A,0.176,rebuilt,match-1,2026-12-21
+real-madrid-alaves-2026-27,2026-11-28,LaLiga,laliga,Real Madrid,real-madrid,Deportivo Alavés,alaves,0.744,0.176,0.08,A,0.08,rebuilt,match-1,2026-12-21
+celta-villarreal-2026-27,2026-11-29,LaLiga,laliga,Celta de Vigo,celta,Villarreal,villarreal,0.353,0.289,0.358,A,0.358,rebuilt,match-1,2026-12-21
+deportivo-barcelona-2026-27,2026-11-29,LaLiga,laliga,Deportivo de A Coruña,deportivo,FC Barcelona,barcelona,0.127,0.203,0.67,A,0.67,rebuilt,match-1,2026-12-21
+real-sociedad-sevilla-2026-27,2026-11-29,LaLiga,laliga,Real Sociedad,real-sociedad,Sevilla,sevilla,0.504,0.265,0.23,A,0.23,rebuilt,match-1,2026-12-21
+valencia-osasuna-2026-27,2026-11-29,LaLiga,laliga,Valencia,valencia,Osasuna,osasuna,0.477,0.29,0.233,D,0.29,rebuilt,match-1,2026-12-21
+espanyol-getafe-2026-27,2026-11-30,LaLiga,laliga,Espanyol,espanyol,Getafe,getafe,0.462,0.315,0.223,D,0.315,rebuilt,match-1,2026-12-21
+barcelona-atletico-madrid-2026-27,2026-12-02,LaLiga,laliga,FC Barcelona,barcelona,Atlético de Madrid,atletico-madrid,0.672,0.198,0.13,H,0.672,rebuilt,match-1,2026-12-21
+real-sociedad-real-madrid-2026-27,2026-12-02,LaLiga,laliga,Real Sociedad,real-sociedad,Real Madrid,real-madrid,0.203,0.242,0.555,A,0.555,rebuilt,match-1,2026-12-21
+alaves-espanyol-2026-27,2026-12-04,LaLiga,laliga,Deportivo Alavés,alaves,Espanyol,espanyol,0.481,0.294,0.225,D,0.294,rebuilt,match-1,2026-12-21
+barcelona-celta-2026-27,2026-12-05,LaLiga,laliga,FC Barcelona,barcelona,Celta de Vigo,celta,0.815,0.131,0.054,H,0.815,rebuilt,match-1,2026-12-21
+racing-santander-deportivo-2026-27,2026-12-05,LaLiga,laliga,Racing de Santander,racing-santander,Deportivo de A Coruña,deportivo,0.511,0.251,0.238,A,0.238,rebuilt,match-1,2026-12-21
+rayo-vallecano-levante-2026-27,2026-12-05,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Levante,levante,0.496,0.278,0.226,H,0.496,rebuilt,match-1,2026-12-21
+villarreal-real-sociedad-2026-27,2026-12-05,LaLiga,laliga,Villarreal,villarreal,Real Sociedad,real-sociedad,0.613,0.226,0.161,H,0.613,rebuilt,match-1,2026-12-21
+athletic-club-real-madrid-2026-27,2026-12-06,LaLiga,laliga,Athletic Club,athletic-club,Real Madrid,real-madrid,0.223,0.265,0.513,D,0.265,rebuilt,match-1,2026-12-21
+atletico-madrid-real-betis-2026-27,2026-12-06,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Real Betis,real-betis,0.568,0.251,0.181,A,0.181,rebuilt,match-1,2026-12-21
+getafe-valencia-2026-27,2026-12-06,LaLiga,laliga,Getafe,getafe,Valencia,valencia,0.395,0.328,0.277,A,0.277,rebuilt,match-1,2026-12-21
+osasuna-elche-2026-27,2026-12-06,LaLiga,laliga,Osasuna,osasuna,Elche,elche,0.436,0.29,0.274,H,0.436,rebuilt,match-1,2026-12-21
+sevilla-malaga-2026-27,2026-12-07,LaLiga,laliga,Sevilla,sevilla,Málaga,malaga,0.55,0.255,0.196,H,0.55,rebuilt,match-1,2026-12-21
+rayo-vallecano-athletic-club-2026-27,2026-12-09,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Athletic Club,athletic-club,0.416,0.297,0.288,A,0.288,rebuilt,match-1,2026-12-21
+elche-sevilla-2026-27,2026-12-11,LaLiga,laliga,Elche,elche,Sevilla,sevilla,0.398,0.288,0.315,D,0.288,rebuilt,match-1,2026-12-21
+levante-alaves-2026-27,2026-12-12,LaLiga,laliga,Levante,levante,Deportivo Alavés,alaves,0.407,0.288,0.305,D,0.288,rebuilt,match-1,2026-12-21
+malaga-barcelona-2026-27,2026-12-12,LaLiga,laliga,Málaga,malaga,FC Barcelona,barcelona,0.077,0.147,0.776,A,0.776,rebuilt,match-1,2026-12-21
+real-betis-racing-santander-2026-27,2026-12-12,LaLiga,laliga,Real Betis,real-betis,Racing de Santander,racing-santander,0.613,0.214,0.173,D,0.214,rebuilt,match-1,2026-12-21
+villarreal-rayo-vallecano-2026-27,2026-12-12,LaLiga,laliga,Villarreal,villarreal,Rayo Vallecano,rayo-vallecano,0.601,0.24,0.159,H,0.601,rebuilt,match-1,2026-12-21
+atletico-madrid-valencia-2026-27,2026-12-13,LaLiga,laliga,Atlético de Madrid,atletico-madrid,Valencia,valencia,0.655,0.224,0.122,D,0.224,rebuilt,match-1,2026-12-21
+deportivo-athletic-club-2026-27,2026-12-13,LaLiga,laliga,Deportivo de A Coruña,deportivo,Athletic Club,athletic-club,0.35,0.296,0.354,D,0.296,rebuilt,match-1,2026-12-21
+real-madrid-osasuna-2026-27,2026-12-13,LaLiga,laliga,Real Madrid,real-madrid,Osasuna,osasuna,0.773,0.16,0.066,H,0.773,rebuilt,match-1,2026-12-21
+real-sociedad-getafe-2026-27,2026-12-13,LaLiga,laliga,Real Sociedad,real-sociedad,Getafe,getafe,0.513,0.282,0.206,H,0.513,rebuilt,match-1,2026-12-21
+espanyol-celta-2026-27,2026-12-14,LaLiga,laliga,Espanyol,espanyol,Celta de Vigo,celta,0.414,0.303,0.283,D,0.303,rebuilt,match-1,2026-12-21
+barcelona-real-sociedad-2026-27,2026-12-19,LaLiga,laliga,FC Barcelona,barcelona,Real Sociedad,real-sociedad,0.861,0.097,0.042,H,0.861,rebuilt,match-1,2026-12-21
+osasuna-villarreal-2026-27,2026-12-19,LaLiga,laliga,Osasuna,osasuna,Villarreal,villarreal,0.276,0.276,0.448,A,0.448,rebuilt,match-1,2026-12-21
+sevilla-racing-santander-2026-27,2026-12-19,LaLiga,laliga,Sevilla,sevilla,Racing de Santander,racing-santander,0.506,0.25,0.244,H,0.506,rebuilt,match-1,2026-12-21
+valencia-espanyol-2026-27,2026-12-19,LaLiga,laliga,Valencia,valencia,Espanyol,espanyol,0.467,0.295,0.238,A,0.238,rebuilt,match-1,2026-12-21
+alaves-elche-2026-27,2026-12-20,LaLiga,laliga,Deportivo Alavés,alaves,Elche,elche,0.507,0.276,0.216,H,0.507,rebuilt,match-1,2026-12-21
+celta-atletico-madrid-2026-27,2026-12-20,LaLiga,laliga,Celta de Vigo,celta,Atlético de Madrid,atletico-madrid,0.282,0.282,0.436,A,0.436,rebuilt,match-1,2026-12-21
+deportivo-real-madrid-2026-27,2026-12-20,LaLiga,laliga,Deportivo de A Coruña,deportivo,Real Madrid,real-madrid,0.161,0.239,0.6,A,0.6,rebuilt,match-1,2026-12-21
+getafe-levante-2026-27,2026-12-20,LaLiga,laliga,Getafe,getafe,Levante,levante,0.396,0.308,0.297,H,0.396,rebuilt,match-1,2026-12-21
+rayo-vallecano-malaga-2026-27,2026-12-20,LaLiga,laliga,Rayo Vallecano,rayo-vallecano,Málaga,malaga,0.568,0.25,0.182,H,0.568,rebuilt,match-1,2026-12-21
+athletic-club-real-betis-2026-27,2026-12-21,LaLiga,laliga,Athletic Club,athletic-club,Real Betis,real-betis,0.435,0.279,0.286,H,0.435,rebuilt,match-1,2026-12-21
+real-sociedad-b-castellon-2026-27,2026-08-14,Segunda,segunda,Real Sociedad B,real-sociedad-b,Castellón,castellon,0.334,0.283,0.383,A,0.383,rebuilt,match-1,2026-12-21
+andorra-ceuta-2026-27,2026-08-15,Segunda,segunda,FC Andorra,andorra,AD Ceuta,ceuta,0.527,0.27,0.204,H,0.527,rebuilt,match-1,2026-12-21
+cadiz-celta-fortuna-2026-27,2026-08-15,Segunda,segunda,Cádiz,cadiz,Celta Fortuna,celta-fortuna,0.436,0.3,0.264,D,0.3,rebuilt,match-1,2026-12-21
+mallorca-valladolid-2026-27,2026-08-15,Segunda,segunda,Mallorca,mallorca,Real Valladolid,valladolid,0.622,0.237,0.141,H,0.622,rebuilt,match-1,2026-12-21
+oviedo-granada-2026-27,2026-08-15,Segunda,segunda,Real Oviedo,oviedo,Granada,granada,0.527,0.267,0.205,D,0.267,rebuilt,match-1,2026-12-21
+burgos-cordoba-2026-27,2026-08-16,Segunda,segunda,Burgos,burgos,Córdoba,cordoba,0.478,0.29,0.232,H,0.478,rebuilt,match-1,2026-12-21
+eibar-tenerife-2026-27,2026-08-16,Segunda,segunda,Eibar,eibar,Tenerife,tenerife,0.54,0.293,0.167,A,0.167,rebuilt,match-1,2026-12-21
+girona-leganes-2026-27,2026-08-16,Segunda,segunda,Girona,girona,Leganés,leganes,0.578,0.252,0.17,D,0.252,rebuilt,match-1,2026-12-21
+las-palmas-albacete-2026-27,2026-08-16,Segunda,segunda,Las Palmas,las-palmas,Albacete,albacete,0.53,0.272,0.198,H,0.53,rebuilt,match-1,2026-12-21
+almeria-eldense-2026-27,2026-08-17,Segunda,segunda,Almería,almeria,Eldense,eldense,0.621,0.226,0.153,H,0.621,rebuilt,match-1,2026-12-21
+sporting-gijon-sabadell-2026-27,2026-08-17,Segunda,segunda,Sporting de Gijón,sporting-gijon,Sabadell,sabadell,0.534,0.269,0.198,D,0.269,rebuilt,match-1,2026-12-21
+cordoba-girona-2026-27,2026-08-21,Segunda,segunda,Córdoba,cordoba,Girona,girona,0.324,0.263,0.413,H,0.324,rebuilt,match-1,2026-12-21
+albacete-real-sociedad-b-2026-27,2026-08-22,Segunda,segunda,Albacete,albacete,Real Sociedad B,real-sociedad-b,0.531,0.268,0.202,A,0.202,rebuilt,match-1,2026-12-21
+ceuta-las-palmas-2026-27,2026-08-22,Segunda,segunda,AD Ceuta,ceuta,Las Palmas,las-palmas,0.294,0.297,0.408,A,0.408,rebuilt,match-1,2026-12-21
+eldense-cadiz-2026-27,2026-08-22,Segunda,segunda,Eldense,eldense,Cádiz,cadiz,0.447,0.301,0.252,D,0.301,rebuilt,match-1,2026-12-21
+oviedo-leganes-2026-27,2026-08-22,Segunda,segunda,Real Oviedo,oviedo,Leganés,leganes,0.507,0.285,0.208,A,0.208,rebuilt,match-1,2026-12-21
+castellon-sabadell-2026-27,2026-08-23,Segunda,segunda,Castellón,castellon,Sabadell,sabadell,0.587,0.248,0.165,D,0.248,rebuilt,match-1,2026-12-21
+eibar-valladolid-2026-27,2026-08-23,Segunda,segunda,Eibar,eibar,Real Valladolid,valladolid,0.538,0.281,0.181,H,0.538,rebuilt,match-1,2026-12-21
+sporting-gijon-burgos-2026-27,2026-08-23,Segunda,segunda,Sporting de Gijón,sporting-gijon,Burgos,burgos,0.417,0.311,0.272,H,0.417,rebuilt,match-1,2026-12-21
+tenerife-almeria-2026-27,2026-08-23,Segunda,segunda,Tenerife,tenerife,Almería,almeria,0.332,0.291,0.376,H,0.332,rebuilt,match-1,2026-12-21
+celta-fortuna-andorra-2026-27,2026-08-24,Segunda,segunda,Celta Fortuna,celta-fortuna,FC Andorra,andorra,0.348,0.298,0.354,H,0.348,rebuilt,match-1,2026-12-21
+granada-mallorca-2026-27,2026-08-24,Segunda,segunda,Granada,granada,Mallorca,mallorca,0.288,0.29,0.422,H,0.288,rebuilt,match-1,2026-12-21
+tenerife-sporting-gijon-2026-27,2026-08-28,Segunda,segunda,Tenerife,tenerife,Sporting de Gijón,sporting-gijon,0.378,0.317,0.306,A,0.306,rebuilt,match-1,2026-12-21
+albacete-oviedo-2026-27,2026-08-29,Segunda,segunda,Albacete,albacete,Real Oviedo,oviedo,0.371,0.294,0.335,A,0.335,rebuilt,match-1,2026-12-21
+girona-las-palmas-2026-27,2026-08-29,Segunda,segunda,Girona,girona,Las Palmas,las-palmas,0.49,0.283,0.227,H,0.49,rebuilt,match-1,2026-12-21
+leganes-eldense-2026-27,2026-08-29,Segunda,segunda,Leganés,leganes,Eldense,eldense,0.537,0.277,0.186,H,0.537,rebuilt,match-1,2026-12-21
+sabadell-almeria-2026-27,2026-08-29,Segunda,segunda,Sabadell,sabadell,Almería,almeria,0.336,0.28,0.384,H,0.336,rebuilt,match-1,2026-12-21
+andorra-eibar-2026-27,2026-08-30,Segunda,segunda,FC Andorra,andorra,Eibar,eibar,0.422,0.298,0.28,A,0.28,rebuilt,match-1,2026-12-21
+cadiz-valladolid-2026-27,2026-08-30,Segunda,segunda,Cádiz,cadiz,Real Valladolid,valladolid,0.409,0.307,0.284,D,0.307,rebuilt,match-1,2026-12-21
+cordoba-granada-2026-27,2026-08-30,Segunda,segunda,Córdoba,cordoba,Granada,granada,0.465,0.276,0.258,A,0.258,rebuilt,match-1,2026-12-21
+mallorca-ceuta-2026-27,2026-08-30,Segunda,segunda,Mallorca,mallorca,AD Ceuta,ceuta,0.645,0.226,0.129,H,0.645,rebuilt,match-1,2026-12-21
+burgos-real-sociedad-b-2026-27,2026-08-31,Segunda,segunda,Burgos,burgos,Real Sociedad B,real-sociedad-b,0.52,0.289,0.192,D,0.289,rebuilt,match-1,2026-12-21
+celta-fortuna-castellon-2026-27,2026-08-31,Segunda,segunda,Celta Fortuna,celta-fortuna,Castellón,castellon,0.345,0.289,0.366,A,0.366,rebuilt,match-1,2026-12-21
+las-palmas-leganes-2026-27,2026-09-04,Segunda,segunda,Las Palmas,las-palmas,Leganés,leganes,0.517,0.285,0.197,D,0.285,rebuilt,match-1,2026-12-21
+ceuta-celta-fortuna-2026-27,2026-09-05,Segunda,segunda,AD Ceuta,ceuta,Celta Fortuna,celta-fortuna,0.43,0.288,0.282,A,0.282,rebuilt,match-1,2026-12-21
+eldense-mallorca-2026-27,2026-09-05,Segunda,segunda,Eldense,eldense,Mallorca,mallorca,0.237,0.28,0.483,D,0.28,rebuilt,match-1,2026-12-21
+real-sociedad-b-tenerife-2026-27,2026-09-05,Segunda,segunda,Real Sociedad B,real-sociedad-b,Tenerife,tenerife,0.427,0.311,0.261,D,0.311,rebuilt,match-1,2026-12-21
+sporting-gijon-girona-2026-27,2026-09-05,Segunda,segunda,Sporting de Gijón,sporting-gijon,Girona,girona,0.331,0.284,0.386,A,0.386,rebuilt,match-1,2026-12-21
+valladolid-andorra-2026-27,2026-09-05,Segunda,segunda,Real Valladolid,valladolid,FC Andorra,andorra,0.384,0.296,0.321,H,0.384,rebuilt,match-1,2026-12-21
+almeria-cadiz-2026-27,2026-09-06,Segunda,segunda,Almería,almeria,Cádiz,cadiz,0.617,0.235,0.148,H,0.617,rebuilt,match-1,2026-12-21
+castellon-albacete-2026-27,2026-09-06,Segunda,segunda,Castellón,castellon,Albacete,albacete,0.545,0.26,0.195,H,0.545,rebuilt,match-1,2026-12-21
+eibar-granada-2026-27,2026-09-06,Segunda,segunda,Eibar,eibar,Granada,granada,0.476,0.299,0.226,H,0.476,rebuilt,match-1,2026-12-21
+oviedo-burgos-2026-27,2026-09-06,Segunda,segunda,Real Oviedo,oviedo,Burgos,burgos,0.48,0.305,0.214,D,0.305,rebuilt,match-1,2026-12-21
+sabadell-cordoba-2026-27,2026-09-07,Segunda,segunda,Sabadell,sabadell,Córdoba,cordoba,0.414,0.289,0.297,H,0.414,rebuilt,match-1,2026-12-21
+burgos-ceuta-2026-27,2026-09-11,Segunda,segunda,Burgos,burgos,AD Ceuta,ceuta,0.551,0.28,0.169,H,0.551,rebuilt,match-1,2026-12-21
+andorra-real-sociedad-b-2026-27,2026-09-12,Segunda,segunda,FC Andorra,andorra,Real Sociedad B,real-sociedad-b,0.528,0.269,0.203,A,0.203,rebuilt,match-1,2026-12-21
+cadiz-las-palmas-2026-27,2026-09-12,Segunda,segunda,Cádiz,cadiz,Las Palmas,las-palmas,0.272,0.304,0.424,A,0.424,rebuilt,match-1,2026-12-21
+cordoba-almeria-2026-27,2026-09-12,Segunda,segunda,Córdoba,cordoba,Almería,almeria,0.393,0.26,0.347,A,0.347,rebuilt,match-1,2026-12-21
+girona-castellon-2026-27,2026-09-12,Segunda,segunda,Girona,girona,Castellón,castellon,0.529,0.254,0.217,A,0.217,rebuilt,match-1,2026-12-21
+granada-albacete-2026-27,2026-09-12,Segunda,segunda,Granada,granada,Albacete,albacete,0.474,0.284,0.242,D,0.284,rebuilt,match-1,2026-12-21
+mallorca-sabadell-2026-27,2026-09-13,Segunda,segunda,Mallorca,mallorca,Sabadell,sabadell,0.595,0.247,0.157,H,0.595,rebuilt,match-1,2026-12-21
+sporting-gijon-eldense-2026-27,2026-09-13,Segunda,segunda,Sporting de Gijón,sporting-gijon,Eldense,eldense,0.554,0.268,0.178,A,0.178,rebuilt,match-1,2026-12-21
+tenerife-leganes-2026-27,2026-09-13,Segunda,segunda,Tenerife,tenerife,Leganés,leganes,0.364,0.332,0.304,H,0.364,rebuilt,match-1,2026-12-21
+valladolid-oviedo-2026-27,2026-09-13,Segunda,segunda,Real Valladolid,valladolid,Real Oviedo,oviedo,0.315,0.312,0.373,A,0.373,rebuilt,match-1,2026-12-21
+celta-fortuna-eibar-2026-27,2026-09-14,Segunda,segunda,Celta Fortuna,celta-fortuna,Eibar,eibar,0.346,0.309,0.345,A,0.345,rebuilt,match-1,2026-12-21
+albacete-cordoba-2026-27,2026-09-18,Segunda,segunda,Albacete,albacete,Córdoba,cordoba,0.475,0.27,0.255,A,0.255,rebuilt,match-1,2026-12-21
+andorra-sporting-gijon-2026-27,2026-09-19,Segunda,segunda,FC Andorra,andorra,Sporting de Gijón,sporting-gijon,0.441,0.289,0.27,A,0.27,rebuilt,match-1,2026-12-21
+cadiz-girona-2026-27,2026-09-19,Segunda,segunda,Cádiz,cadiz,Girona,girona,0.23,0.277,0.493,A,0.493,rebuilt,match-1,2026-12-21
+castellon-tenerife-2026-27,2026-09-19,Segunda,segunda,Castellón,castellon,Tenerife,tenerife,0.556,0.276,0.169,H,0.556,rebuilt,match-1,2026-12-21
+eldense-eibar-2026-27,2026-09-19,Segunda,segunda,Eldense,eldense,Eibar,eibar,0.29,0.31,0.4,A,0.4,rebuilt,match-1,2026-12-21
+real-sociedad-b-mallorca-2026-27,2026-09-19,Segunda,segunda,Real Sociedad B,real-sociedad-b,Mallorca,mallorca,0.266,0.285,0.449,A,0.449,rebuilt,match-1,2026-12-21
+almeria-celta-fortuna-2026-27,2026-09-20,Segunda,segunda,Almería,almeria,Celta Fortuna,celta-fortuna,0.611,0.229,0.16,H,0.611,rebuilt,match-1,2026-12-21
+ceuta-valladolid-2026-27,2026-09-20,Segunda,segunda,AD Ceuta,ceuta,Real Valladolid,valladolid,0.412,0.297,0.291,D,0.297,rebuilt,match-1,2026-12-21
+las-palmas-burgos-2026-27,2026-09-20,Segunda,segunda,Las Palmas,las-palmas,Burgos,burgos,0.489,0.305,0.207,A,0.207,rebuilt,match-1,2026-12-21
+leganes-granada-2026-27,2026-09-20,Segunda,segunda,Leganés,leganes,Granada,granada,0.446,0.302,0.252,H,0.446,rebuilt,match-1,2026-12-21
+sabadell-oviedo-2026-27,2026-09-20,Segunda,segunda,Sabadell,sabadell,Real Oviedo,oviedo,0.31,0.303,0.387,H,0.31,rebuilt,match-1,2026-12-21
+girona-albacete-2026-27,2026-09-25,Segunda,segunda,Girona,girona,Albacete,albacete,0.606,0.231,0.163,H,0.606,rebuilt,match-1,2026-12-21
+celta-fortuna-sabadell-2026-27,2026-09-26,Segunda,segunda,Celta Fortuna,celta-fortuna,Sabadell,sabadell,0.409,0.296,0.296,D,0.296,rebuilt,match-1,2026-12-21
+ceuta-real-sociedad-b-2026-27,2026-09-26,Segunda,segunda,AD Ceuta,ceuta,Real Sociedad B,real-sociedad-b,0.4,0.291,0.309,H,0.4,rebuilt,match-1,2026-12-21
+granada-andorra-2026-27,2026-09-26,Segunda,segunda,Granada,granada,FC Andorra,andorra,0.463,0.279,0.258,A,0.258,rebuilt,match-1,2026-12-21
+tenerife-cadiz-2026-27,2026-09-26,Segunda,segunda,Tenerife,tenerife,Cádiz,cadiz,0.486,0.307,0.207,D,0.307,rebuilt,match-1,2026-12-21
+burgos-eldense-2026-27,2026-09-27,Segunda,segunda,Burgos,burgos,Eldense,eldense,0.544,0.284,0.172,H,0.544,rebuilt,match-1,2026-12-21
+eibar-las-palmas-2026-27,2026-09-27,Segunda,segunda,Eibar,eibar,Las Palmas,las-palmas,0.437,0.305,0.258,H,0.437,rebuilt,match-1,2026-12-21
+mallorca-almeria-2026-27,2026-09-27,Segunda,segunda,Mallorca,mallorca,Almería,almeria,0.532,0.255,0.213,A,0.213,rebuilt,match-1,2026-12-21
+oviedo-sporting-gijon-2026-27,2026-09-27,Segunda,segunda,Real Oviedo,oviedo,Sporting de Gijón,sporting-gijon,0.489,0.284,0.227,H,0.489,rebuilt,match-1,2026-12-21
+valladolid-cordoba-2026-27,2026-09-27,Segunda,segunda,Real Valladolid,valladolid,Córdoba,cordoba,0.415,0.284,0.301,H,0.415,rebuilt,match-1,2026-12-21
+leganes-castellon-2026-27,2026-09-28,Segunda,segunda,Leganés,leganes,Castellón,castellon,0.363,0.296,0.341,A,0.341,rebuilt,match-1,2026-12-21
+eldense-oviedo-2026-27,2026-10-02,Segunda,segunda,Eldense,eldense,Real Oviedo,oviedo,0.287,0.301,0.412,H,0.287,rebuilt,match-1,2026-12-21
+albacete-eibar-2026-27,2026-10-03,Segunda,segunda,Albacete,albacete,Eibar,eibar,0.338,0.302,0.36,A,0.36,rebuilt,match-1,2026-12-21
+almeria-burgos-2026-27,2026-10-03,Segunda,segunda,Almería,almeria,Burgos,burgos,0.497,0.282,0.221,H,0.497,rebuilt,match-1,2026-12-21
+cadiz-leganes-2026-27,2026-10-03,Segunda,segunda,Cádiz,cadiz,Leganés,leganes,0.341,0.313,0.346,H,0.341,rebuilt,match-1,2026-12-21
+castellon-ceuta-2026-27,2026-10-04,Segunda,segunda,Castellón,castellon,AD Ceuta,ceuta,0.668,0.214,0.118,D,0.214,rebuilt,match-1,2026-12-21
+girona-mallorca-2026-27,2026-10-04,Segunda,segunda,Girona,girona,Mallorca,mallorca,0.446,0.298,0.256,D,0.298,rebuilt,match-1,2026-12-21
+las-palmas-valladolid-2026-27,2026-10-04,Segunda,segunda,Las Palmas,las-palmas,Real Valladolid,valladolid,0.567,0.266,0.167,D,0.266,rebuilt,match-1,2026-12-21
+real-sociedad-b-granada-2026-27,2026-10-04,Segunda,segunda,Real Sociedad B,real-sociedad-b,Granada,granada,0.411,0.289,0.3,A,0.3,rebuilt,match-1,2026-12-21
+sabadell-andorra-2026-27,2026-10-04,Segunda,segunda,Sabadell,sabadell,FC Andorra,andorra,0.428,0.29,0.282,D,0.29,rebuilt,match-1,2026-12-21
+sporting-gijon-celta-fortuna-2026-27,2026-10-04,Segunda,segunda,Sporting de Gijón,sporting-gijon,Celta Fortuna,celta-fortuna,0.544,0.268,0.189,H,0.544,rebuilt,match-1,2026-12-21
+cordoba-tenerife-2026-27,2026-10-05,Segunda,segunda,Córdoba,cordoba,Tenerife,tenerife,0.469,0.29,0.24,H,0.469,rebuilt,match-1,2026-12-21
+celta-fortuna-real-sociedad-b-2026-27,2026-10-10,Segunda,segunda,Celta Fortuna,celta-fortuna,Real Sociedad B,real-sociedad-b,0.445,0.282,0.273,H,0.445,rebuilt,match-1,2026-12-21
+ceuta-sabadell-2026-27,2026-10-10,Segunda,segunda,AD Ceuta,ceuta,Sabadell,sabadell,0.399,0.298,0.303,A,0.303,rebuilt,match-1,2026-12-21
+eldense-cordoba-2026-27,2026-10-10,Segunda,segunda,Eldense,eldense,Córdoba,cordoba,0.416,0.279,0.305,H,0.416,rebuilt,match-1,2026-12-21
+almeria-leganes-2026-27,2026-10-11,Segunda,segunda,Almería,almeria,Leganés,leganes,0.576,0.249,0.175,H,0.576,rebuilt,match-1,2026-12-21
+andorra-castellon-2026-27,2026-10-11,Segunda,segunda,FC Andorra,andorra,Castellón,castellon,0.348,0.283,0.369,H,0.348,rebuilt,match-1,2026-12-21
+cadiz-sporting-gijon-2026-27,2026-10-11,Segunda,segunda,Cádiz,cadiz,Sporting de Gijón,sporting-gijon,0.353,0.301,0.346,A,0.346,rebuilt,match-1,2026-12-21
+mallorca-las-palmas-2026-27,2026-10-11,Segunda,segunda,Mallorca,mallorca,Las Palmas,las-palmas,0.516,0.283,0.201,H,0.516,rebuilt,match-1,2026-12-21
+burgos-granada-2026-27,2026-10-12,Segunda,segunda,Burgos,burgos,Granada,granada,0.483,0.295,0.222,A,0.222,rebuilt,match-1,2026-12-21
+oviedo-eibar-2026-27,2026-10-12,Segunda,segunda,Real Oviedo,oviedo,Eibar,eibar,0.416,0.303,0.281,H,0.416,rebuilt,match-1,2026-12-21
+tenerife-girona-2026-27,2026-10-12,Segunda,segunda,Tenerife,tenerife,Girona,girona,0.26,0.294,0.446,D,0.294,rebuilt,match-1,2026-12-21
+valladolid-albacete-2026-27,2026-10-12,Segunda,segunda,Real Valladolid,valladolid,Albacete,albacete,0.446,0.289,0.266,H,0.446,rebuilt,match-1,2026-12-21
+leganes-cordoba-2026-27,2026-10-16,Segunda,segunda,Leganés,leganes,Córdoba,cordoba,0.454,0.276,0.269,A,0.269,rebuilt,match-1,2026-12-21
+eibar-mallorca-2026-27,2026-10-17,Segunda,segunda,Eibar,eibar,Mallorca,mallorca,0.369,0.306,0.326,D,0.306,rebuilt,match-1,2026-12-21
+las-palmas-castellon-2026-27,2026-10-17,Segunda,segunda,Las Palmas,las-palmas,Castellón,castellon,0.425,0.285,0.29,A,0.29,rebuilt,match-1,2026-12-21
+real-sociedad-b-almeria-2026-27,2026-10-17,Segunda,segunda,Real Sociedad B,real-sociedad-b,Almería,almeria,0.29,0.267,0.443,A,0.443,rebuilt,match-1,2026-12-21
+sporting-gijon-albacete-2026-27,2026-10-17,Segunda,segunda,Sporting de Gijón,sporting-gijon,Albacete,albacete,0.53,0.267,0.203,H,0.53,rebuilt,match-1,2026-12-21
+burgos-sabadell-2026-27,2026-10-18,Segunda,segunda,Burgos,burgos,Sabadell,sabadell,0.48,0.305,0.215,H,0.48,rebuilt,match-1,2026-12-21
+ceuta-oviedo-2026-27,2026-10-18,Segunda,segunda,AD Ceuta,ceuta,Real Oviedo,oviedo,0.298,0.294,0.408,A,0.408,rebuilt,match-1,2026-12-21
+girona-andorra-2026-27,2026-10-18,Segunda,segunda,Girona,girona,FC Andorra,andorra,0.58,0.236,0.184,H,0.58,rebuilt,match-1,2026-12-21
+granada-cadiz-2026-27,2026-10-18,Segunda,segunda,Granada,granada,Cádiz,cadiz,0.538,0.271,0.191,H,0.538,rebuilt,match-1,2026-12-21
+valladolid-eldense-2026-27,2026-10-18,Segunda,segunda,Real Valladolid,valladolid,Eldense,eldense,0.486,0.285,0.229,A,0.229,rebuilt,match-1,2026-12-21
+celta-fortuna-tenerife-2026-27,2026-10-19,Segunda,segunda,Celta Fortuna,celta-fortuna,Tenerife,tenerife,0.435,0.302,0.263,D,0.302,rebuilt,match-1,2026-12-21
+granada-valladolid-2026-27,2026-10-23,Segunda,segunda,Granada,granada,Real Valladolid,valladolid,0.495,0.278,0.227,H,0.495,rebuilt,match-1,2026-12-21
+almeria-oviedo-2026-27,2026-10-24,Segunda,segunda,Almería,almeria,Real Oviedo,oviedo,0.496,0.264,0.24,D,0.264,rebuilt,match-1,2026-12-21
+cordoba-eibar-2026-27,2026-10-24,Segunda,segunda,Córdoba,cordoba,Eibar,eibar,0.358,0.283,0.36,H,0.358,rebuilt,match-1,2026-12-21
+girona-celta-fortuna-2026-27,2026-10-24,Segunda,segunda,Girona,girona,Celta Fortuna,celta-fortuna,0.65,0.213,0.137,H,0.65,rebuilt,match-1,2026-12-21
+las-palmas-real-sociedad-b-2026-27,2026-10-24,Segunda,segunda,Las Palmas,las-palmas,Real Sociedad B,real-sociedad-b,0.581,0.247,0.172,H,0.581,rebuilt,match-1,2026-12-21
+leganes-mallorca-2026-27,2026-10-24,Segunda,segunda,Leganés,leganes,Mallorca,mallorca,0.261,0.303,0.436,D,0.303,rebuilt,match-1,2026-12-21
+albacete-eldense-2026-27,2026-10-25,Segunda,segunda,Albacete,albacete,Eldense,eldense,0.455,0.284,0.261,H,0.455,rebuilt,match-1,2026-12-21
+cadiz-ceuta-2026-27,2026-10-25,Segunda,segunda,Cádiz,cadiz,AD Ceuta,ceuta,0.45,0.292,0.259,H,0.45,rebuilt,match-1,2026-12-21
+castellon-sporting-gijon-2026-27,2026-10-25,Segunda,segunda,Castellón,castellon,Sporting de Gijón,sporting-gijon,0.553,0.259,0.188,H,0.553,rebuilt,match-1,2026-12-21
+sabadell-tenerife-2026-27,2026-10-25,Segunda,segunda,Sabadell,sabadell,Tenerife,tenerife,0.452,0.313,0.235,D,0.313,rebuilt,match-1,2026-12-21
+andorra-burgos-2026-27,2026-10-26,Segunda,segunda,FC Andorra,andorra,Burgos,burgos,0.409,0.307,0.284,A,0.284,rebuilt,match-1,2026-12-21
+albacete-sabadell-2026-27,2026-10-31,Segunda,segunda,Albacete,albacete,Sabadell,sabadell,0.437,0.293,0.27,H,0.437,rebuilt,match-1,2026-12-21
+celta-fortuna-cordoba-2026-27,2026-10-31,Segunda,segunda,Celta Fortuna,celta-fortuna,Córdoba,cordoba,0.395,0.269,0.336,D,0.269,rebuilt,match-1,2026-12-21
+eibar-almeria-2026-27,2026-10-31,Segunda,segunda,Eibar,eibar,Almería,almeria,0.443,0.272,0.285,D,0.272,rebuilt,match-1,2026-12-21
+real-sociedad-b-girona-2026-27,2026-10-31,Segunda,segunda,Real Sociedad B,real-sociedad-b,Girona,girona,0.246,0.259,0.495,H,0.246,rebuilt,match-1,2026-12-21
+burgos-castellon-2026-27,2026-11-01,Segunda,segunda,Burgos,burgos,Castellón,castellon,0.361,0.304,0.334,D,0.304,rebuilt,match-1,2026-12-21
+ceuta-sporting-gijon-2026-27,2026-11-01,Segunda,segunda,AD Ceuta,ceuta,Sporting de Gijón,sporting-gijon,0.344,0.29,0.366,A,0.366,rebuilt,match-1,2026-12-21
+eldense-granada-2026-27,2026-11-01,Segunda,segunda,Eldense,eldense,Granada,granada,0.388,0.292,0.32,A,0.32,rebuilt,match-1,2026-12-21
+mallorca-cadiz-2026-27,2026-11-02,Segunda,segunda,Mallorca,mallorca,Cádiz,cadiz,0.641,0.233,0.125,H,0.641,rebuilt,match-1,2026-12-21
+oviedo-las-palmas-2026-27,2026-11-02,Segunda,segunda,Real Oviedo,oviedo,Las Palmas,las-palmas,0.483,0.287,0.231,A,0.231,rebuilt,match-1,2026-12-21
+tenerife-andorra-2026-27,2026-11-02,Segunda,segunda,Tenerife,tenerife,FC Andorra,andorra,0.403,0.306,0.291,D,0.306,rebuilt,match-1,2026-12-21
+valladolid-leganes-2026-27,2026-11-02,Segunda,segunda,Real Valladolid,valladolid,Leganés,leganes,0.448,0.295,0.257,H,0.448,rebuilt,match-1,2026-12-21
+burgos-celta-fortuna-2026-27,2026-11-07,Segunda,segunda,Burgos,burgos,Celta Fortuna,celta-fortuna,0.558,0.266,0.175,H,0.558,rebuilt,match-1,2026-12-21
+cadiz-oviedo-2026-27,2026-11-07,Segunda,segunda,Cádiz,cadiz,Real Oviedo,oviedo,0.293,0.297,0.41,A,0.41,rebuilt,match-1,2026-12-21
+cordoba-ceuta-2026-27,2026-11-07,Segunda,segunda,Córdoba,cordoba,AD Ceuta,ceuta,0.591,0.236,0.173,H,0.591,rebuilt,match-1,2026-12-21
+leganes-albacete-2026-27,2026-11-07,Segunda,segunda,Leganés,leganes,Albacete,albacete,0.459,0.286,0.255,A,0.255,rebuilt,match-1,2026-12-21
+girona-almeria-2026-27,2026-11-08,Segunda,segunda,Girona,girona,Almería,almeria,0.523,0.249,0.228,A,0.228,rebuilt,match-1,2026-12-21
+sporting-gijon-valladolid-2026-27,2026-11-08,Segunda,segunda,Sporting de Gijón,sporting-gijon,Real Valladolid,valladolid,0.519,0.269,0.212,A,0.212,rebuilt,match-1,2026-12-21
+las-palmas-eldense-2026-27,2026-11-09,Segunda,segunda,Las Palmas,las-palmas,Eldense,eldense,0.572,0.256,0.172,H,0.572,rebuilt,match-1,2026-12-21
+sabadell-real-sociedad-b-2026-27,2026-11-09,Segunda,segunda,Sabadell,sabadell,Real Sociedad B,real-sociedad-b,0.493,0.282,0.226,D,0.282,rebuilt,match-1,2026-12-21
+leganes-burgos-2026-27,2026-11-13,Segunda,segunda,Leganés,leganes,Burgos,burgos,0.349,0.317,0.334,H,0.349,rebuilt,match-1,2026-12-21
+almeria-andorra-2026-27,2026-11-14,Segunda,segunda,Almería,almeria,FC Andorra,andorra,0.584,0.23,0.185,H,0.584,rebuilt,match-1,2026-12-21
+mallorca-cordoba-2026-27,2026-11-14,Segunda,segunda,Mallorca,mallorca,Córdoba,cordoba,0.589,0.235,0.175,D,0.235,rebuilt,match-1,2026-12-21
+oviedo-girona-2026-27,2026-11-14,Segunda,segunda,Real Oviedo,oviedo,Girona,girona,0.385,0.3,0.315,A,0.315,rebuilt,match-1,2026-12-21
+real-sociedad-b-sporting-gijon-2026-27,2026-11-14,Segunda,segunda,Real Sociedad B,real-sociedad-b,Sporting de Gijón,sporting-gijon,0.371,0.291,0.338,D,0.291,rebuilt,match-1,2026-12-21
+valladolid-castellon-2026-27,2026-11-14,Segunda,segunda,Real Valladolid,valladolid,Castellón,castellon,0.313,0.281,0.406,A,0.406,rebuilt,match-1,2026-12-21
+eibar-cadiz-2026-27,2026-11-15,Segunda,segunda,Eibar,eibar,Cádiz,cadiz,0.604,0.253,0.144,D,0.253,rebuilt,match-1,2026-12-21
+eldense-sabadell-2026-27,2026-11-15,Segunda,segunda,Eldense,eldense,Sabadell,sabadell,0.407,0.304,0.289,H,0.407,rebuilt,match-1,2026-12-21
+granada-las-palmas-2026-27,2026-11-15,Segunda,segunda,Granada,granada,Las Palmas,las-palmas,0.411,0.29,0.299,H,0.411,rebuilt,match-1,2026-12-21
+tenerife-ceuta-2026-27,2026-11-15,Segunda,segunda,Tenerife,tenerife,AD Ceuta,ceuta,0.51,0.287,0.203,H,0.51,rebuilt,match-1,2026-12-21
+albacete-celta-fortuna-2026-27,2026-11-16,Segunda,segunda,Albacete,albacete,Celta Fortuna,celta-fortuna,0.516,0.262,0.222,H,0.516,rebuilt,match-1,2026-12-21
+andorra-leganes-2026-27,2026-11-20,Segunda,segunda,FC Andorra,andorra,Leganés,leganes,0.499,0.273,0.227,A,0.227,rebuilt,match-1,2026-12-21
+castellon-eldense-2026-27,2026-11-21,Segunda,segunda,Castellón,castellon,Eldense,eldense,0.645,0.227,0.128,H,0.645,rebuilt,match-1,2026-12-21
+real-sociedad-b-cadiz-2026-27,2026-11-21,Segunda,segunda,Real Sociedad B,real-sociedad-b,Cádiz,cadiz,0.472,0.286,0.242,A,0.242,rebuilt,match-1,2026-12-21
+sabadell-granada-2026-27,2026-11-21,Segunda,segunda,Sabadell,sabadell,Granada,granada,0.384,0.3,0.316,D,0.3,rebuilt,match-1,2026-12-21
+tenerife-mallorca-2026-27,2026-11-21,Segunda,segunda,Tenerife,tenerife,Mallorca,mallorca,0.259,0.309,0.431,D,0.309,rebuilt,match-1,2026-12-21
+burgos-albacete-2026-27,2026-11-22,Segunda,segunda,Burgos,burgos,Albacete,albacete,0.504,0.288,0.208,H,0.504,rebuilt,match-1,2026-12-21
+celta-fortuna-valladolid-2026-27,2026-11-22,Segunda,segunda,Celta Fortuna,celta-fortuna,Real Valladolid,valladolid,0.405,0.281,0.313,D,0.281,rebuilt,match-1,2026-12-21
+cordoba-oviedo-2026-27,2026-11-22,Segunda,segunda,Córdoba,cordoba,Real Oviedo,oviedo,0.402,0.271,0.326,H,0.402,rebuilt,match-1,2026-12-21
+girona-eibar-2026-27,2026-11-22,Segunda,segunda,Girona,girona,Eibar,eibar,0.529,0.267,0.205,H,0.529,rebuilt,match-1,2026-12-21
+sporting-gijon-las-palmas-2026-27,2026-11-22,Segunda,segunda,Sporting de Gijón,sporting-gijon,Las Palmas,las-palmas,0.412,0.293,0.296,A,0.296,rebuilt,match-1,2026-12-21
+ceuta-almeria-2026-27,2026-11-23,Segunda,segunda,AD Ceuta,ceuta,Almería,almeria,0.239,0.257,0.504,A,0.504,rebuilt,match-1,2026-12-21
+leganes-sabadell-2026-27,2026-11-27,Segunda,segunda,Leganés,leganes,Sabadell,sabadell,0.463,0.294,0.243,D,0.294,rebuilt,match-1,2026-12-21
+albacete-tenerife-2026-27,2026-11-28,Segunda,segunda,Albacete,albacete,Tenerife,tenerife,0.449,0.305,0.246,H,0.449,rebuilt,match-1,2026-12-21
+eibar-burgos-2026-27,2026-11-28,Segunda,segunda,Eibar,eibar,Burgos,burgos,0.47,0.302,0.228,H,0.47,rebuilt,match-1,2026-12-21
+eldense-girona-2026-27,2026-11-28,Segunda,segunda,Eldense,eldense,Girona,girona,0.255,0.279,0.466,H,0.255,rebuilt,match-1,2026-12-21
+las-palmas-andorra-2026-27,2026-11-28,Segunda,segunda,Las Palmas,las-palmas,FC Andorra,andorra,0.537,0.257,0.206,H,0.537,rebuilt,match-1,2026-12-21
+valladolid-real-sociedad-b-2026-27,2026-11-28,Segunda,segunda,Real Valladolid,valladolid,Real Sociedad B,real-sociedad-b,0.525,0.264,0.21,H,0.525,rebuilt,match-1,2026-12-21
+almeria-sporting-gijon-2026-27,2026-11-29,Segunda,segunda,Almería,almeria,Sporting de Gijón,sporting-gijon,0.583,0.237,0.18,H,0.583,rebuilt,match-1,2026-12-21
+cadiz-cordoba-2026-27,2026-11-29,Segunda,segunda,Cádiz,cadiz,Córdoba,cordoba,0.367,0.282,0.351,A,0.351,rebuilt,match-1,2026-12-21
+granada-ceuta-2026-27,2026-11-29,Segunda,segunda,Granada,granada,AD Ceuta,ceuta,0.607,0.237,0.156,H,0.607,rebuilt,match-1,2026-12-21
+mallorca-castellon-2026-27,2026-11-29,Segunda,segunda,Mallorca,mallorca,Castellón,castellon,0.469,0.282,0.248,D,0.282,rebuilt,match-1,2026-12-21
+oviedo-celta-fortuna-2026-27,2026-11-30,Segunda,segunda,Real Oviedo,oviedo,Celta Fortuna,celta-fortuna,0.593,0.24,0.168,D,0.24,rebuilt,match-1,2026-12-21
+andorra-oviedo-2026-27,2026-12-05,Segunda,segunda,FC Andorra,andorra,Real Oviedo,oviedo,0.392,0.274,0.334,H,0.392,rebuilt,match-1,2026-12-21
+real-sociedad-b-leganes-2026-27,2026-12-05,Segunda,segunda,Real Sociedad B,real-sociedad-b,Leganés,leganes,0.395,0.291,0.315,H,0.395,rebuilt,match-1,2026-12-21
+sabadell-eibar-2026-27,2026-12-05,Segunda,segunda,Sabadell,sabadell,Eibar,eibar,0.329,0.308,0.363,D,0.308,rebuilt,match-1,2026-12-21
+tenerife-eldense-2026-27,2026-12-05,Segunda,segunda,Tenerife,tenerife,Eldense,eldense,0.438,0.309,0.253,D,0.309,rebuilt,match-1,2026-12-21
+castellon-almeria-2026-27,2026-12-06,Segunda,segunda,Castellón,castellon,Almería,almeria,0.499,0.261,0.24,H,0.499,rebuilt,match-1,2026-12-21
+celta-fortuna-mallorca-2026-27,2026-12-06,Segunda,segunda,Celta Fortuna,celta-fortuna,Mallorca,mallorca,0.253,0.277,0.47,A,0.47,rebuilt,match-1,2026-12-21
+ceuta-albacete-2026-27,2026-12-06,Segunda,segunda,AD Ceuta,ceuta,Albacete,albacete,0.348,0.285,0.367,D,0.285,rebuilt,match-1,2026-12-21
+girona-valladolid-2026-27,2026-12-06,Segunda,segunda,Girona,girona,Real Valladolid,valladolid,0.609,0.233,0.158,H,0.609,rebuilt,match-1,2026-12-21
+sporting-gijon-granada-2026-27,2026-12-06,Segunda,segunda,Sporting de Gijón,sporting-gijon,Granada,granada,0.438,0.287,0.275,D,0.287,rebuilt,match-1,2026-12-21
+burgos-cadiz-2026-27,2026-12-07,Segunda,segunda,Burgos,burgos,Cádiz,cadiz,0.541,0.285,0.174,H,0.541,rebuilt,match-1,2026-12-21
+cordoba-las-palmas-2026-27,2026-12-07,Segunda,segunda,Córdoba,cordoba,Las Palmas,las-palmas,0.429,0.272,0.298,H,0.429,rebuilt,match-1,2026-12-21
+andorra-mallorca-2026-27,2026-12-09,Segunda,segunda,FC Andorra,andorra,Mallorca,mallorca,0.303,0.283,0.414,H,0.303,rebuilt,match-1,2026-12-21
+castellon-eibar-2026-27,2026-12-09,Segunda,segunda,Castellón,castellon,Eibar,eibar,0.524,0.274,0.202,H,0.524,rebuilt,match-1,2026-12-21
+granada-tenerife-2026-27,2026-12-09,Segunda,segunda,Granada,granada,Tenerife,tenerife,0.514,0.289,0.197,A,0.197,rebuilt,match-1,2026-12-21
+almeria-albacete-2026-27,2026-12-11,Segunda,segunda,Almería,almeria,Albacete,albacete,0.592,0.236,0.172,D,0.236,rebuilt,match-1,2026-12-21
+cadiz-sabadell-2026-27,2026-12-12,Segunda,segunda,Cádiz,cadiz,Sabadell,sabadell,0.401,0.308,0.291,D,0.308,rebuilt,match-1,2026-12-21
+las-palmas-celta-fortuna-2026-27,2026-12-12,Segunda,segunda,Las Palmas,las-palmas,Celta Fortuna,celta-fortuna,0.609,0.236,0.155,D,0.236,rebuilt,match-1,2026-12-21
+leganes-ceuta-2026-27,2026-12-12,Segunda,segunda,Leganés,leganes,AD Ceuta,ceuta,0.549,0.264,0.187,D,0.264,rebuilt,match-1,2026-12-21
+oviedo-real-sociedad-b-2026-27,2026-12-12,Segunda,segunda,Real Oviedo,oviedo,Real Sociedad B,real-sociedad-b,0.565,0.25,0.184,H,0.565,rebuilt,match-1,2026-12-21
+cordoba-castellon-2026-27,2026-12-13,Segunda,segunda,Córdoba,cordoba,Castellón,castellon,0.366,0.274,0.36,A,0.36,rebuilt,match-1,2026-12-21
+eibar-sporting-gijon-2026-27,2026-12-13,Segunda,segunda,Eibar,eibar,Sporting de Gijón,sporting-gijon,0.516,0.279,0.205,D,0.279,rebuilt,match-1,2026-12-21
+granada-girona-2026-27,2026-12-13,Segunda,segunda,Granada,granada,Girona,girona,0.324,0.287,0.389,D,0.287,rebuilt,match-1,2026-12-21
+mallorca-burgos-2026-27,2026-12-13,Segunda,segunda,Mallorca,mallorca,Burgos,burgos,0.532,0.289,0.179,H,0.532,rebuilt,match-1,2026-12-21
+valladolid-tenerife-2026-27,2026-12-13,Segunda,segunda,Real Valladolid,valladolid,Tenerife,tenerife,0.46,0.3,0.24,H,0.46,rebuilt,match-1,2026-12-21
+eldense-andorra-2026-27,2026-12-14,Segunda,segunda,Eldense,eldense,FC Andorra,andorra,0.411,0.286,0.303,A,0.303,rebuilt,match-1,2026-12-21
+almeria-valladolid-2026-27,2026-12-19,Segunda,segunda,Almería,almeria,Real Valladolid,valladolid,0.597,0.233,0.17,A,0.17,rebuilt,match-1,2026-12-21
+burgos-girona-2026-27,2026-12-19,Segunda,segunda,Burgos,burgos,Girona,girona,0.332,0.307,0.361,H,0.332,rebuilt,match-1,2026-12-21
+ceuta-eibar-2026-27,2026-12-19,Segunda,segunda,AD Ceuta,ceuta,Eibar,eibar,0.263,0.286,0.451,A,0.451,rebuilt,match-1,2026-12-21
+real-sociedad-b-cordoba-2026-27,2026-12-19,Segunda,segunda,Real Sociedad B,real-sociedad-b,Córdoba,cordoba,0.344,0.269,0.387,D,0.269,rebuilt,match-1,2026-12-21
+sabadell-las-palmas-2026-27,2026-12-19,Segunda,segunda,Sabadell,sabadell,Las Palmas,las-palmas,0.345,0.307,0.348,H,0.345,rebuilt,match-1,2026-12-21
+albacete-mallorca-2026-27,2026-12-20,Segunda,segunda,Albacete,albacete,Mallorca,mallorca,0.305,0.298,0.398,D,0.298,rebuilt,match-1,2026-12-21
+andorra-cadiz-2026-27,2026-12-20,Segunda,segunda,FC Andorra,andorra,Cádiz,cadiz,0.552,0.259,0.188,H,0.552,rebuilt,match-1,2026-12-21
+castellon-granada-2026-27,2026-12-20,Segunda,segunda,Castellón,castellon,Granada,granada,0.614,0.242,0.144,H,0.614,rebuilt,match-1,2026-12-21
+sporting-gijon-leganes-2026-27,2026-12-20,Segunda,segunda,Sporting de Gijón,sporting-gijon,Leganés,leganes,0.503,0.282,0.215,H,0.503,rebuilt,match-1,2026-12-21
+tenerife-oviedo-2026-27,2026-12-20,Segunda,segunda,Tenerife,tenerife,Real Oviedo,oviedo,0.351,0.313,0.337,D,0.313,rebuilt,match-1,2026-12-21
+celta-fortuna-eldense-2026-27,2026-12-21,Segunda,segunda,Celta Fortuna,celta-fortuna,Eldense,eldense,0.442,0.283,0.275,A,0.275,rebuilt,match-1,2026-12-21

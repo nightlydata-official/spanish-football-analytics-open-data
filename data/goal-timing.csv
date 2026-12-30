@@ -1,0 +1,253 @@
+team,team_id,league,league_id,minutes,goals_for,for_share_pct,goals_against,against_share_pct,data_to
+Athletic Club,athletic-club,LaLiga,laliga,1-15,1,3.6,2,11.1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,16-30,4,14.3,4,22.2,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,31-45+,7,25.0,2,11.1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,46-60,4,14.3,5,27.8,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,61-75,6,21.4,1,5.6,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,76-90+,6,21.4,4,22.2,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,1-15,6,15.4,0,0.0,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,16-30,4,10.3,3,13.6,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,31-45+,7,17.9,4,18.2,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,46-60,5,12.8,7,31.8,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,61-75,5,12.8,3,13.6,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,76-90+,12,30.8,5,22.7,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,1-15,2,14.3,1,4.8,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,16-30,1,7.1,4,19.0,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,31-45+,3,21.4,3,14.3,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,46-60,2,14.3,4,19.0,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,61-75,2,14.3,4,19.0,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,76-90+,4,28.6,5,23.8,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,1-15,2,7.4,2,8.3,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,16-30,3,11.1,2,8.3,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,31-45+,3,11.1,7,29.2,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,46-60,3,11.1,5,20.8,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,61-75,6,22.2,4,16.7,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,76-90+,10,37.0,4,16.7,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,1-15,2,10.0,2,7.4,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,16-30,4,20.0,6,22.2,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,31-45+,3,15.0,4,14.8,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,46-60,2,10.0,4,14.8,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,61-75,4,20.0,3,11.1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,76-90+,5,25.0,8,29.6,2026-12-21
+Elche,elche,LaLiga,laliga,1-15,0,0.0,6,21.4,2026-12-21
+Elche,elche,LaLiga,laliga,16-30,4,23.5,3,10.7,2026-12-21
+Elche,elche,LaLiga,laliga,31-45+,1,5.9,5,17.9,2026-12-21
+Elche,elche,LaLiga,laliga,46-60,2,11.8,2,7.1,2026-12-21
+Elche,elche,LaLiga,laliga,61-75,5,29.4,5,17.9,2026-12-21
+Elche,elche,LaLiga,laliga,76-90+,5,29.4,7,25.0,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,1-15,4,21.1,4,23.5,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,16-30,3,15.8,3,17.6,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,31-45+,4,21.1,0,0.0,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,46-60,2,10.5,0,0.0,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,61-75,3,15.8,2,11.8,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,76-90+,3,15.8,8,47.1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,1-15,11,15.5,5,27.8,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,16-30,10,14.1,3,16.7,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,31-45+,11,15.5,1,5.6,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,46-60,10,14.1,2,11.1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,61-75,13,18.3,1,5.6,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,76-90+,16,22.5,6,33.3,2026-12-21
+Getafe,getafe,LaLiga,laliga,1-15,0,0.0,3,11.5,2026-12-21
+Getafe,getafe,LaLiga,laliga,16-30,1,11.1,4,15.4,2026-12-21
+Getafe,getafe,LaLiga,laliga,31-45+,0,0.0,4,15.4,2026-12-21
+Getafe,getafe,LaLiga,laliga,46-60,1,11.1,1,3.8,2026-12-21
+Getafe,getafe,LaLiga,laliga,61-75,3,33.3,6,23.1,2026-12-21
+Getafe,getafe,LaLiga,laliga,76-90+,4,44.4,8,30.8,2026-12-21
+Levante,levante,LaLiga,laliga,1-15,1,4.5,4,12.9,2026-12-21
+Levante,levante,LaLiga,laliga,16-30,5,22.7,3,9.7,2026-12-21
+Levante,levante,LaLiga,laliga,31-45+,3,13.6,5,16.1,2026-12-21
+Levante,levante,LaLiga,laliga,46-60,3,13.6,5,16.1,2026-12-21
+Levante,levante,LaLiga,laliga,61-75,1,4.5,6,19.4,2026-12-21
+Levante,levante,LaLiga,laliga,76-90+,9,40.9,8,25.8,2026-12-21
+Málaga,malaga,LaLiga,laliga,1-15,3,20.0,4,9.3,2026-12-21
+Málaga,malaga,LaLiga,laliga,16-30,1,6.7,9,20.9,2026-12-21
+Málaga,malaga,LaLiga,laliga,31-45+,3,20.0,10,23.3,2026-12-21
+Málaga,malaga,LaLiga,laliga,46-60,2,13.3,6,14.0,2026-12-21
+Málaga,malaga,LaLiga,laliga,61-75,2,13.3,4,9.3,2026-12-21
+Málaga,malaga,LaLiga,laliga,76-90+,4,26.7,10,23.3,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,1-15,3,17.6,4,12.5,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,16-30,2,11.8,5,15.6,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,31-45+,2,11.8,4,12.5,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,46-60,5,29.4,5,15.6,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,61-75,3,17.6,6,18.8,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,76-90+,2,11.8,8,25.0,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,1-15,4,16.0,5,12.5,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,16-30,6,24.0,5,12.5,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,31-45+,4,16.0,12,30.0,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,46-60,4,16.0,3,7.5,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,61-75,4,16.0,5,12.5,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,76-90+,3,12.0,10,25.0,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,1-15,4,19.0,3,9.4,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,16-30,4,19.0,7,21.9,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,31-45+,2,9.5,5,15.6,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,46-60,9,42.9,4,12.5,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,61-75,2,9.5,5,15.6,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,76-90+,0,0.0,8,25.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,1-15,2,6.9,2,8.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,16-30,1,3.4,3,12.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,31-45+,10,34.5,3,12.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,46-60,6,20.7,5,20.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,61-75,3,10.3,7,28.0,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,76-90+,7,24.1,5,20.0,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,1-15,3,6.4,1,7.1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,16-30,10,21.3,2,14.3,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,31-45+,7,14.9,1,7.1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,46-60,4,8.5,4,28.6,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,61-75,10,21.3,3,21.4,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,76-90+,13,27.7,3,21.4,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,1-15,4,14.3,6,16.2,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,16-30,5,17.9,1,2.7,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,31-45+,5,17.9,4,10.8,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,46-60,4,14.3,6,16.2,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,61-75,6,21.4,11,29.7,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,76-90+,4,14.3,9,24.3,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,1-15,5,15.6,3,13.0,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,16-30,4,12.5,3,13.0,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,31-45+,2,6.2,2,8.7,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,46-60,6,18.8,4,17.4,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,61-75,2,6.2,5,21.7,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,76-90+,13,40.6,6,26.1,2026-12-21
+Valencia,valencia,LaLiga,laliga,1-15,1,6.7,3,12.0,2026-12-21
+Valencia,valencia,LaLiga,laliga,16-30,2,13.3,5,20.0,2026-12-21
+Valencia,valencia,LaLiga,laliga,31-45+,3,20.0,4,16.0,2026-12-21
+Valencia,valencia,LaLiga,laliga,46-60,1,6.7,3,12.0,2026-12-21
+Valencia,valencia,LaLiga,laliga,61-75,5,33.3,4,16.0,2026-12-21
+Valencia,valencia,LaLiga,laliga,76-90+,3,20.0,6,24.0,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,1-15,4,13.8,2,9.5,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,16-30,3,10.3,2,9.5,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,31-45+,7,24.1,7,33.3,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,46-60,3,10.3,3,14.3,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,61-75,3,10.3,3,14.3,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,76-90+,9,31.0,4,19.0,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,1-15,1,6.2,3,7.0,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,16-30,1,6.2,10,23.3,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,31-45+,4,25.0,4,9.3,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,46-60,2,12.5,8,18.6,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,61-75,2,12.5,9,20.9,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,76-90+,6,37.5,9,20.9,2026-12-21
+Albacete,albacete,Segunda,segunda,1-15,6,27.3,3,10.3,2026-12-21
+Albacete,albacete,Segunda,segunda,16-30,2,9.1,5,17.2,2026-12-21
+Albacete,albacete,Segunda,segunda,31-45+,3,13.6,6,20.7,2026-12-21
+Albacete,albacete,Segunda,segunda,46-60,2,9.1,5,17.2,2026-12-21
+Albacete,albacete,Segunda,segunda,61-75,3,13.6,6,20.7,2026-12-21
+Albacete,albacete,Segunda,segunda,76-90+,6,27.3,4,13.8,2026-12-21
+Almería,almeria,Segunda,segunda,1-15,4,11.8,3,14.3,2026-12-21
+Almería,almeria,Segunda,segunda,16-30,9,26.5,2,9.5,2026-12-21
+Almería,almeria,Segunda,segunda,31-45+,8,23.5,4,19.0,2026-12-21
+Almería,almeria,Segunda,segunda,46-60,4,11.8,2,9.5,2026-12-21
+Almería,almeria,Segunda,segunda,61-75,5,14.7,4,19.0,2026-12-21
+Almería,almeria,Segunda,segunda,76-90+,4,11.8,6,28.6,2026-12-21
+Burgos,burgos,Segunda,segunda,1-15,2,7.1,8,32.0,2026-12-21
+Burgos,burgos,Segunda,segunda,16-30,5,17.9,6,24.0,2026-12-21
+Burgos,burgos,Segunda,segunda,31-45+,4,14.3,6,24.0,2026-12-21
+Burgos,burgos,Segunda,segunda,46-60,4,14.3,1,4.0,2026-12-21
+Burgos,burgos,Segunda,segunda,61-75,6,21.4,1,4.0,2026-12-21
+Burgos,burgos,Segunda,segunda,76-90+,7,25.0,3,12.0,2026-12-21
+Castellón,castellon,Segunda,segunda,1-15,7,20.0,2,33.3,2026-12-21
+Castellón,castellon,Segunda,segunda,16-30,7,20.0,0,0.0,2026-12-21
+Castellón,castellon,Segunda,segunda,31-45+,2,5.7,2,33.3,2026-12-21
+Castellón,castellon,Segunda,segunda,46-60,7,20.0,1,16.7,2026-12-21
+Castellón,castellon,Segunda,segunda,61-75,6,17.1,0,0.0,2026-12-21
+Castellón,castellon,Segunda,segunda,76-90+,6,17.1,1,16.7,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,1-15,4,16.7,5,14.7,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,16-30,3,12.5,8,23.5,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,31-45+,3,12.5,6,17.6,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,46-60,5,20.8,7,20.6,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,61-75,1,4.2,4,11.8,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,76-90+,8,33.3,4,11.8,2026-12-21
+Cádiz,cadiz,Segunda,segunda,1-15,3,11.5,1,3.4,2026-12-21
+Cádiz,cadiz,Segunda,segunda,16-30,4,15.4,3,10.3,2026-12-21
+Cádiz,cadiz,Segunda,segunda,31-45+,2,7.7,8,27.6,2026-12-21
+Cádiz,cadiz,Segunda,segunda,46-60,5,19.2,7,24.1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,61-75,5,19.2,7,24.1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,76-90+,7,26.9,3,10.3,2026-12-21
+Córdoba,cordoba,Segunda,segunda,1-15,8,21.1,4,12.1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,16-30,6,15.8,4,12.1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,31-45+,5,13.2,3,9.1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,46-60,8,21.1,4,12.1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,61-75,6,15.8,8,24.2,2026-12-21
+Córdoba,cordoba,Segunda,segunda,76-90+,5,13.2,10,30.3,2026-12-21
+Eibar,eibar,Segunda,segunda,1-15,6,21.4,4,21.1,2026-12-21
+Eibar,eibar,Segunda,segunda,16-30,3,10.7,3,15.8,2026-12-21
+Eibar,eibar,Segunda,segunda,31-45+,5,17.9,3,15.8,2026-12-21
+Eibar,eibar,Segunda,segunda,46-60,4,14.3,4,21.1,2026-12-21
+Eibar,eibar,Segunda,segunda,61-75,7,25.0,2,10.5,2026-12-21
+Eibar,eibar,Segunda,segunda,76-90+,3,10.7,3,15.8,2026-12-21
+Eldense,eldense,Segunda,segunda,1-15,3,13.0,5,18.5,2026-12-21
+Eldense,eldense,Segunda,segunda,16-30,1,4.3,5,18.5,2026-12-21
+Eldense,eldense,Segunda,segunda,31-45+,6,26.1,5,18.5,2026-12-21
+Eldense,eldense,Segunda,segunda,46-60,4,17.4,3,11.1,2026-12-21
+Eldense,eldense,Segunda,segunda,61-75,3,13.0,2,7.4,2026-12-21
+Eldense,eldense,Segunda,segunda,76-90+,6,26.1,7,25.9,2026-12-21
+FC Andorra,andorra,Segunda,segunda,1-15,4,16.0,7,21.9,2026-12-21
+FC Andorra,andorra,Segunda,segunda,16-30,3,12.0,3,9.4,2026-12-21
+FC Andorra,andorra,Segunda,segunda,31-45+,4,16.0,7,21.9,2026-12-21
+FC Andorra,andorra,Segunda,segunda,46-60,5,20.0,4,12.5,2026-12-21
+FC Andorra,andorra,Segunda,segunda,61-75,5,20.0,3,9.4,2026-12-21
+FC Andorra,andorra,Segunda,segunda,76-90+,4,16.0,8,25.0,2026-12-21
+Girona,girona,Segunda,segunda,1-15,5,16.1,2,10.0,2026-12-21
+Girona,girona,Segunda,segunda,16-30,5,16.1,1,5.0,2026-12-21
+Girona,girona,Segunda,segunda,31-45+,7,22.6,3,15.0,2026-12-21
+Girona,girona,Segunda,segunda,46-60,6,19.4,6,30.0,2026-12-21
+Girona,girona,Segunda,segunda,61-75,2,6.5,3,15.0,2026-12-21
+Girona,girona,Segunda,segunda,76-90+,6,19.4,5,25.0,2026-12-21
+Granada,granada,Segunda,segunda,1-15,2,8.0,6,31.6,2026-12-21
+Granada,granada,Segunda,segunda,16-30,3,12.0,2,10.5,2026-12-21
+Granada,granada,Segunda,segunda,31-45+,1,4.0,2,10.5,2026-12-21
+Granada,granada,Segunda,segunda,46-60,7,28.0,4,21.1,2026-12-21
+Granada,granada,Segunda,segunda,61-75,5,20.0,1,5.3,2026-12-21
+Granada,granada,Segunda,segunda,76-90+,7,28.0,4,21.1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,1-15,2,7.1,4,13.3,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,16-30,5,17.9,5,16.7,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,31-45+,2,7.1,0,0.0,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,46-60,6,21.4,7,23.3,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,61-75,5,17.9,5,16.7,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,76-90+,8,28.6,9,30.0,2026-12-21
+Leganés,leganes,Segunda,segunda,1-15,2,10.0,2,6.1,2026-12-21
+Leganés,leganes,Segunda,segunda,16-30,5,25.0,10,30.3,2026-12-21
+Leganés,leganes,Segunda,segunda,31-45+,3,15.0,4,12.1,2026-12-21
+Leganés,leganes,Segunda,segunda,46-60,3,15.0,8,24.2,2026-12-21
+Leganés,leganes,Segunda,segunda,61-75,3,15.0,4,12.1,2026-12-21
+Leganés,leganes,Segunda,segunda,76-90+,4,20.0,5,15.2,2026-12-21
+Mallorca,mallorca,Segunda,segunda,1-15,1,4.8,1,8.3,2026-12-21
+Mallorca,mallorca,Segunda,segunda,16-30,5,23.8,2,16.7,2026-12-21
+Mallorca,mallorca,Segunda,segunda,31-45+,1,4.8,1,8.3,2026-12-21
+Mallorca,mallorca,Segunda,segunda,46-60,3,14.3,3,25.0,2026-12-21
+Mallorca,mallorca,Segunda,segunda,61-75,5,23.8,2,16.7,2026-12-21
+Mallorca,mallorca,Segunda,segunda,76-90+,6,28.6,3,25.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,1-15,3,12.5,1,4.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,16-30,4,16.7,7,28.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,31-45+,4,16.7,1,4.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,46-60,3,12.5,4,16.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,61-75,4,16.7,4,16.0,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,76-90+,6,25.0,8,32.0,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,1-15,4,17.4,5,14.7,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,16-30,3,13.0,3,8.8,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,31-45+,5,21.7,7,20.6,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,46-60,4,17.4,5,14.7,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,61-75,1,4.3,5,14.7,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,76-90+,6,26.1,9,26.5,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,1-15,7,22.6,4,14.8,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,16-30,8,25.8,3,11.1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,31-45+,7,22.6,2,7.4,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,46-60,5,16.1,6,22.2,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,61-75,2,6.5,6,22.2,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,76-90+,2,6.5,6,22.2,2026-12-21
+Sabadell,sabadell,Segunda,segunda,1-15,2,11.8,5,29.4,2026-12-21
+Sabadell,sabadell,Segunda,segunda,16-30,3,17.6,2,11.8,2026-12-21
+Sabadell,sabadell,Segunda,segunda,31-45+,1,5.9,5,29.4,2026-12-21
+Sabadell,sabadell,Segunda,segunda,46-60,4,23.5,2,11.8,2026-12-21
+Sabadell,sabadell,Segunda,segunda,61-75,0,0.0,2,11.8,2026-12-21
+Sabadell,sabadell,Segunda,segunda,76-90+,7,41.2,1,5.9,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,1-15,3,15.8,4,20.0,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,16-30,4,21.1,3,15.0,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,31-45+,2,10.5,2,10.0,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,46-60,2,10.5,4,20.0,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,61-75,4,21.1,0,0.0,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,76-90+,4,21.1,7,35.0,2026-12-21
+Tenerife,tenerife,Segunda,segunda,1-15,4,19.0,4,16.7,2026-12-21
+Tenerife,tenerife,Segunda,segunda,16-30,4,19.0,6,25.0,2026-12-21
+Tenerife,tenerife,Segunda,segunda,31-45+,4,19.0,2,8.3,2026-12-21
+Tenerife,tenerife,Segunda,segunda,46-60,4,19.0,2,8.3,2026-12-21
+Tenerife,tenerife,Segunda,segunda,61-75,3,14.3,5,20.8,2026-12-21
+Tenerife,tenerife,Segunda,segunda,76-90+,2,9.5,5,20.8,2026-12-21

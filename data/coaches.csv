@@ -1,0 +1,59 @@
+team,team_id,league,league_id,coach,order,matches,points_per_match,expected_points_per_match,difference,model_version,data_to
+Athletic Club,athletic-club,LaLiga,laliga,Edin Terzić,1,17,1.59,1.43,0.16,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,Diego Simeone,1,18,2.11,1.64,0.47,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,Claudio Giráldez,1,17,0.82,1.27,-0.45,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,Quique Sánchez Flores,1,17,1.41,1.28,0.14,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,Antonio Hidalgo,1,17,1.12,1.17,-0.05,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,Martín Anselmi,1,15,0.73,1.05,-0.32,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,Pepe Contreras,2,2,0.5,1.18,-0.68,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,Manolo González,1,10,0.8,1.22,-0.42,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,Sergio García,2,1,3.0,0.61,2.39,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,Eder Sarabia,3,6,1.67,1.34,0.33,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,Hansi Flick,1,17,2.82,2.31,0.52,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,José Bordalás,1,17,0.94,1.15,-0.21,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,Luís Castro,1,17,0.76,1.17,-0.41,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,Juan Funes,1,15,0.33,1.13,-0.79,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,Paco López,3,1,0.0,0.72,-0.72,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,Luis Miguel Ramis,1,8,1.0,1.22,-0.22,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,Jagoba Arrasate,2,9,1.22,1.17,0.05,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,José Alberto López,1,17,1.24,1.24,-0.01,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,Beñat San José,1,17,1.24,1.33,-0.1,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,Manuel Pellegrini,1,17,1.82,1.47,0.35,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,José Mourinho,1,18,2.39,2.06,0.33,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,Pellegrino Matarazzo,1,18,1.39,1.25,0.14,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,Luis García Plaza,1,17,1.71,1.22,0.48,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,Carlos Corberán,1,5,0.2,1.19,-0.99,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,Óscar Sánchez,2,2,1.5,1.28,0.22,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,Javier Aguirre,3,10,1.3,1.16,0.14,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,Iñigo Pérez,1,17,1.59,1.61,-0.02,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,José Juan Romero,1,13,0.38,1.16,-0.78,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,Sergio Lobera,2,6,0.33,1.07,-0.74,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,Alberto González,1,8,0.12,1.24,-1.12,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,Joseba Etxeberria,2,11,1.64,1.28,0.35,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,Xavi García Pimienta,1,19,2.05,1.58,0.47,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,Sergio Francisco,1,19,1.74,1.43,0.3,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,Pablo Hernández,1,19,2.42,1.53,0.89,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,Fredi Álvarez,1,19,0.84,1.19,-0.35,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,Albert Celades,1,10,0.7,1.2,-0.5,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,Borja Jiménez,2,9,0.89,1.11,-0.22,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,Iván Ania,1,19,1.58,1.32,0.26,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,Jokin Aranbarri,1,19,1.68,1.49,0.19,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,Claudio Barragán,1,4,0.5,1.07,-0.57,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,Josep Ferrando,2,1,3.0,0.78,2.22,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,Javier Calleja,3,14,1.36,1.17,0.19,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,Carles Manso,1,19,1.21,1.35,-0.14,match-1,2026-12-21
+Girona,girona,Segunda,segunda,Quique Álvarez,1,19,1.63,1.64,-0.01,match-1,2026-12-21
+Granada,granada,Segunda,segunda,Pacheta,1,19,1.68,1.31,0.38,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,Rubén de la Barrera,1,9,1.22,1.46,-0.24,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,Juan Manuel Rodríguez,2,2,1.5,1.73,-0.23,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,Albert Sánchez,3,8,1.62,1.44,0.18,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,Rubén Albés,1,10,1.1,1.26,-0.16,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,Luis Carrión,2,9,1.0,1.32,-0.32,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,Luis García,1,19,1.68,1.65,0.04,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,Julián Calero,1,13,1.62,1.45,0.17,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,Raúl González Blanco,2,6,0.83,1.49,-0.65,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,Ion Ansotegi,1,19,0.89,1.19,-0.3,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,Fran Escribá,1,19,1.47,1.23,0.24,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,Ferran Costa,1,19,1.32,1.25,0.07,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,Nicolás Larcamón,1,19,1.47,1.39,0.08,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,Álvaro Cervera,1,19,1.26,1.26,0.0,match-1,2026-12-21

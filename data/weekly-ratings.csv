@@ -1,0 +1,651 @@
+team,team_id,league,league_id,week_start,rating,model_version,data_to
+Athletic Club,athletic-club,LaLiga,laliga,2026-08-17,1479,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-08-24,1489,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-08-31,1501,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-09-07,1500,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-09-14,1499,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-10-12,1499,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-10-19,1503,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-10-26,1507,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-11-02,1508,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-11-16,1501,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-11-23,1507,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-11-30,1510,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-12-07,1531,match-1,2026-12-21
+Athletic Club,athletic-club,LaLiga,laliga,2026-12-21,1534,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-08-17,1576,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-08-24,1584,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-08-31,1571,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-09-07,1584,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-09-14,1601,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-10-05,1606,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-10-12,1609,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-10-19,1609,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-10-26,1614,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-11-02,1611,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-11-16,1622,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-11-23,1627,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-11-30,1619,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-12-07,1613,match-1,2026-12-21
+Atlético de Madrid,atletico-madrid,LaLiga,laliga,2026-12-14,1621,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-08-17,1496,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-08-24,1473,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-08-31,1474,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-09-07,1473,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-09-14,1488,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-10-05,1489,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-10-12,1491,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-10-19,1489,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-10-26,1480,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-11-02,1479,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-11-16,1479,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-11-23,1474,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-11-30,1471,match-1,2026-12-21
+Celta de Vigo,celta,LaLiga,laliga,2026-12-14,1464,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-08-10,1464,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-08-17,1467,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-08-24,1472,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-08-31,1480,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-09-07,1479,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-09-14,1472,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-10-05,1467,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-10-12,1465,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-10-19,1463,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-10-26,1457,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-11-02,1457,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-11-16,1466,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-11-23,1478,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-11-30,1477,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-12-07,1478,match-1,2026-12-21
+Deportivo Alavés,alaves,LaLiga,laliga,2026-12-14,1486,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-08-17,1443,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-08-24,1452,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-08-31,1461,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-09-07,1462,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-09-14,1455,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-10-05,1454,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-10-12,1452,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-10-19,1452,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-11-02,1457,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-11-16,1448,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-11-23,1439,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-11-30,1447,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-12-07,1446,match-1,2026-12-21
+Deportivo de A Coruña,deportivo,LaLiga,laliga,2026-12-14,1438,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-08-17,1438,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-08-24,1436,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-09-07,1433,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-09-14,1441,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-10-05,1440,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-10-12,1444,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-10-19,1460,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-10-26,1453,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-11-02,1444,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-11-23,1441,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-11-30,1434,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-12-07,1434,match-1,2026-12-21
+Elche,elche,LaLiga,laliga,2026-12-14,1427,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-08-10,1448,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-08-17,1444,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-08-24,1441,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-08-31,1440,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-09-07,1452,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-09-14,1438,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-10-05,1440,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-10-12,1436,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-10-19,1431,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-10-26,1441,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-11-02,1440,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-11-16,1447,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-11-30,1447,match-1,2026-12-21
+Espanyol,espanyol,LaLiga,laliga,2026-12-14,1458,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-08-17,1709,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-08-24,1712,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-08-31,1730,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-09-07,1733,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-09-14,1746,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-10-05,1749,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-10-12,1758,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-10-19,1748,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-10-26,1755,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-11-02,1759,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-11-16,1759,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-11-23,1768,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-11-30,1771,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-12-07,1781,match-1,2026-12-21
+FC Barcelona,barcelona,LaLiga,laliga,2026-12-14,1781,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-08-10,1440,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-08-17,1444,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-08-31,1441,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-09-07,1439,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-09-14,1440,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-10-05,1437,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-10-19,1424,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-10-26,1432,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-11-02,1427,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-11-16,1416,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-11-30,1403,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-12-07,1397,match-1,2026-12-21
+Getafe,getafe,LaLiga,laliga,2026-12-14,1402,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-08-10,1449,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-08-24,1463,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-08-31,1464,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-09-07,1461,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-09-14,1457,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-10-12,1457,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-10-19,1460,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-10-26,1454,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-11-02,1455,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-11-23,1443,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-11-30,1438,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-12-07,1437,match-1,2026-12-21
+Levante,levante,LaLiga,laliga,2026-12-14,1431,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-08-17,1452,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-08-24,1444,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-08-31,1443,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-09-07,1445,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-09-14,1432,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-10-05,1430,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-10-12,1416,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-10-19,1418,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-10-26,1417,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-11-02,1409,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-11-16,1406,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-11-23,1400,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-12-07,1376,match-1,2026-12-21
+Málaga,malaga,LaLiga,laliga,2026-12-14,1375,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-08-24,1458,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-08-31,1453,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-09-07,1441,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-09-14,1429,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-10-05,1422,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-10-12,1434,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-10-26,1427,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-11-02,1421,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-11-16,1425,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-11-23,1428,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-11-30,1435,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-12-07,1426,match-1,2026-12-21
+Osasuna,osasuna,LaLiga,laliga,2026-12-14,1420,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-08-10,1488,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-08-17,1484,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-08-24,1486,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-08-31,1482,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-09-07,1484,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-09-14,1461,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-10-05,1458,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-10-12,1447,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-10-19,1452,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-10-26,1445,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-11-02,1452,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-11-16,1455,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-11-23,1465,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-11-30,1458,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-12-07,1460,match-1,2026-12-21
+Racing de Santander,racing-santander,LaLiga,laliga,2026-12-14,1447,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-08-10,1486,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-08-17,1482,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-08-31,1482,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-09-07,1476,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-09-14,1481,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-10-19,1467,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-10-26,1477,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-11-02,1474,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-11-16,1467,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-11-23,1476,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-11-30,1481,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-12-07,1458,match-1,2026-12-21
+Rayo Vallecano,rayo-vallecano,LaLiga,laliga,2026-12-14,1460,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-08-17,1539,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-08-24,1532,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-08-31,1537,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-09-14,1548,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-10-05,1555,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-10-12,1545,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-10-19,1547,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-10-26,1548,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-11-02,1557,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-11-16,1553,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-11-23,1543,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-11-30,1551,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-12-07,1548,match-1,2026-12-21
+Real Betis,real-betis,LaLiga,laliga,2026-12-21,1544,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-08-17,1668,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-08-24,1679,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-08-31,1674,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-09-07,1680,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-09-14,1676,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-10-05,1676,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-10-12,1679,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-10-19,1690,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-10-26,1697,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-11-02,1706,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-11-16,1705,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-11-23,1693,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-11-30,1702,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-12-07,1711,match-1,2026-12-21
+Real Madrid,real-madrid,LaLiga,laliga,2026-12-14,1719,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-08-17,1474,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-08-24,1473,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-08-31,1471,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-09-07,1463,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-09-14,1471,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-10-05,1473,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-10-12,1486,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-10-19,1489,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-10-26,1485,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-11-02,1488,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-11-16,1486,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-11-23,1474,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-11-30,1459,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-12-07,1465,match-1,2026-12-21
+Real Sociedad,real-sociedad,LaLiga,laliga,2026-12-14,1465,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-08-10,1444,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-08-17,1455,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-08-24,1448,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-08-31,1449,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-09-07,1453,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-09-14,1455,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-10-12,1454,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-10-26,1453,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-11-02,1452,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-11-16,1456,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-11-23,1467,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-12-07,1481,match-1,2026-12-21
+Sevilla,sevilla,LaLiga,laliga,2026-12-14,1495,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-08-17,1474,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-08-24,1461,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-08-31,1447,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-09-07,1443,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-09-14,1443,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-10-05,1446,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-10-12,1446,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-10-19,1442,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-10-26,1449,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-11-02,1440,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-11-16,1447,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-11-23,1444,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-11-30,1458,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-12-07,1464,match-1,2026-12-21
+Valencia,valencia,LaLiga,laliga,2026-12-14,1453,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-08-10,1572,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-08-17,1576,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-08-24,1572,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-08-31,1562,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-09-14,1567,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-10-05,1567,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-10-12,1564,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-10-19,1568,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-10-26,1558,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-11-02,1563,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-11-16,1563,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-11-23,1568,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-11-30,1572,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-12-07,1576,match-1,2026-12-21
+Villarreal,villarreal,LaLiga,laliga,2026-12-14,1582,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-08-10,1437,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-08-17,1430,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-08-24,1425,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-08-31,1417,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-09-07,1414,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-09-14,1412,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-09-21,1421,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-09-28,1428,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-10-05,1423,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-10-12,1419,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-10-19,1413,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-10-26,1405,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-11-02,1400,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-11-09,1394,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-11-23,1390,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-11-30,1387,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-12-07,1389,match-1,2026-12-21
+AD Ceuta,ceuta,Segunda,segunda,2026-12-14,1383,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-08-10,1499,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-08-17,1492,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-08-24,1485,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-08-31,1479,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-09-07,1482,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-09-14,1475,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-09-21,1474,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-09-28,1467,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-10-12,1451,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-10-19,1458,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-10-26,1459,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-11-02,1468,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-11-16,1468,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-11-23,1479,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-11-30,1482,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-12-07,1486,match-1,2026-12-21
+Albacete,albacete,Segunda,segunda,2026-12-14,1485,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-08-17,1547,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-08-24,1541,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-08-31,1543,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-09-07,1550,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-09-14,1555,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-09-21,1562,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-09-28,1565,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-10-05,1573,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-10-12,1576,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-10-19,1571,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-10-26,1572,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-11-02,1580,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-11-09,1579,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-11-23,1581,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-11-30,1575,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-12-07,1571,match-1,2026-12-21
+Almería,almeria,Segunda,segunda,2026-12-14,1563,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-08-10,1519,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-08-17,1514,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-08-31,1512,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-09-07,1515,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-09-14,1522,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-09-21,1522,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-09-28,1519,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-10-12,1517,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-10-26,1522,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-11-02,1526,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-11-09,1518,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-11-16,1520,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-11-23,1513,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-12-07,1514,match-1,2026-12-21
+Burgos,burgos,Segunda,segunda,2026-12-14,1522,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-08-10,1551,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-08-17,1547,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-08-31,1556,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-09-07,1566,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-09-14,1575,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-09-28,1579,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-10-05,1571,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-10-12,1586,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-10-19,1594,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-10-26,1593,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-11-09,1597,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-11-16,1599,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-11-23,1603,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-11-30,1609,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-12-07,1623,match-1,2026-12-21
+Castellón,castellon,Segunda,segunda,2026-12-14,1620,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-08-10,1437,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-08-24,1457,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-08-31,1463,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-09-14,1435,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-09-21,1433,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-09-28,1432,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-10-05,1446,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-10-19,1434,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-10-26,1435,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-11-02,1431,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-11-16,1424,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-11-30,1429,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-12-07,1435,match-1,2026-12-21
+Celta Fortuna,celta-fortuna,Segunda,segunda,2026-12-21,1423,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-08-10,1420,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-08-17,1422,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-08-24,1419,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-08-31,1416,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-09-07,1412,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-09-14,1409,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-09-21,1412,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-09-28,1428,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-10-05,1423,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-10-12,1419,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-10-19,1425,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-11-02,1420,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-11-09,1423,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-11-16,1437,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-11-23,1426,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-12-07,1425,match-1,2026-12-21
+Cádiz,cadiz,Segunda,segunda,2026-12-14,1422,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-08-10,1494,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-08-17,1499,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-08-24,1488,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-09-07,1475,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-09-14,1483,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-09-21,1475,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-10-05,1477,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-10-12,1484,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-10-19,1495,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-10-26,1494,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-11-02,1500,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-11-09,1502,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-11-16,1515,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-11-23,1526,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-12-07,1526,match-1,2026-12-21
+Córdoba,cordoba,Segunda,segunda,2026-12-14,1527,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-08-10,1532,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-08-17,1532,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-08-24,1535,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-08-31,1544,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-09-14,1558,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-09-21,1561,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-09-28,1568,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-10-12,1562,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-10-19,1551,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-10-26,1550,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-11-09,1548,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-11-16,1547,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-11-23,1554,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-11-30,1554,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-12-07,1549,match-1,2026-12-21
+Eibar,eibar,Segunda,segunda,2026-12-14,1556,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-08-17,1424,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-08-24,1422,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-08-31,1423,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-09-07,1430,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-09-14,1428,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-09-21,1428,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-09-28,1443,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-10-05,1445,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-10-12,1452,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-10-19,1445,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-10-26,1439,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-11-09,1443,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-11-16,1441,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-11-23,1452,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-11-30,1453,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-12-14,1450,match-1,2026-12-21
+Eldense,eldense,Segunda,segunda,2026-12-21,1460,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-08-10,1522,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-08-24,1509,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-08-31,1506,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-09-07,1495,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-09-14,1487,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-09-21,1493,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-09-28,1493,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-10-05,1500,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-10-12,1497,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-10-26,1493,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-11-02,1495,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-11-09,1496,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-11-16,1486,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-11-23,1479,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-11-30,1485,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-12-07,1494,match-1,2026-12-21
+FC Andorra,andorra,Segunda,segunda,2026-12-14,1499,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-08-10,1607,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-08-17,1601,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-08-24,1608,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-08-31,1614,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-09-07,1604,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-09-14,1608,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-09-21,1609,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-09-28,1609,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-10-12,1611,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-10-19,1618,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-10-26,1610,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-11-02,1603,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-11-09,1608,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-11-16,1609,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-11-23,1598,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-11-30,1600,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-12-07,1599,match-1,2026-12-21
+Girona,girona,Segunda,segunda,2026-12-14,1591,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-08-10,1485,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-08-24,1505,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-08-31,1496,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-09-07,1493,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-09-14,1489,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-09-21,1482,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-09-28,1487,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-10-12,1496,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-10-19,1498,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-10-26,1504,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-11-09,1506,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-11-16,1506,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-11-23,1509,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-11-30,1508,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-12-07,1496,match-1,2026-12-21
+Granada,granada,Segunda,segunda,2026-12-14,1498,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-08-10,1564,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-08-17,1570,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-08-24,1562,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-08-31,1559,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-09-07,1563,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-09-14,1556,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-09-21,1553,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-09-28,1548,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-10-05,1542,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-10-12,1528,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-10-19,1529,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-11-02,1534,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-11-09,1537,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-11-16,1546,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-11-23,1554,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-12-07,1540,match-1,2026-12-21
+Las Palmas,las-palmas,Segunda,segunda,2026-12-14,1534,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-08-10,1494,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-08-17,1500,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-08-24,1501,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-08-31,1505,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-09-07,1497,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-09-14,1502,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-09-28,1476,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-10-05,1468,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-10-12,1461,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-10-19,1464,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-11-02,1453,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-11-09,1460,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-11-16,1470,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-11-23,1468,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-11-30,1459,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-12-07,1456,match-1,2026-12-21
+Leganés,leganes,Segunda,segunda,2026-12-14,1451,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-08-10,1615,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-08-24,1609,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-08-31,1608,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-09-07,1611,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-09-14,1614,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-09-21,1608,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-09-28,1607,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-10-05,1613,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-10-12,1612,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-10-19,1610,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-11-02,1611,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-11-09,1609,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-11-16,1607,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-11-23,1604,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-11-30,1607,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-12-07,1599,match-1,2026-12-21
+Mallorca,mallorca,Segunda,segunda,2026-12-14,1600,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-08-10,1549,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-08-17,1543,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-08-24,1549,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-08-31,1546,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-09-07,1557,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-09-14,1546,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-09-21,1552,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-09-28,1538,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-10-12,1548,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-10-19,1553,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-11-02,1551,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-11-09,1546,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-11-16,1533,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-11-30,1520,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-12-07,1523,match-1,2026-12-21
+Real Oviedo,oviedo,Segunda,segunda,2026-12-14,1522,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-08-10,1440,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-08-17,1447,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-08-31,1449,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-09-07,1459,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-09-14,1457,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-09-21,1448,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-09-28,1443,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-10-05,1434,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-10-12,1431,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-10-19,1430,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-10-26,1438,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-11-09,1439,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-11-16,1425,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-11-23,1422,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-11-30,1431,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-12-07,1428,match-1,2026-12-21
+Real Sociedad B,real-sociedad-b,Segunda,segunda,2026-12-14,1427,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-08-10,1449,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-08-17,1448,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-08-24,1451,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-08-31,1454,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-09-07,1443,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-09-14,1446,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-09-21,1454,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-09-28,1459,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-10-12,1465,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-10-19,1464,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-11-02,1474,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-11-09,1471,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-11-16,1473,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-11-23,1475,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-11-30,1473,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-12-07,1477,match-1,2026-12-21
+Real Valladolid,valladolid,Segunda,segunda,2026-12-14,1485,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-08-17,1450,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-08-24,1456,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-09-07,1458,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-09-14,1470,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-09-21,1472,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-09-28,1472,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-10-05,1477,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-10-12,1472,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-10-19,1471,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-10-26,1470,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-11-09,1459,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-11-16,1460,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-11-23,1462,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-11-30,1463,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-12-07,1462,match-1,2026-12-21
+Sabadell,sabadell,Segunda,segunda,2026-12-14,1468,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-08-17,1511,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-08-24,1514,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-08-31,1509,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-09-07,1501,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-09-14,1511,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-09-21,1506,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-09-28,1506,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-10-05,1510,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-10-12,1513,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-10-19,1505,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-10-26,1514,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-11-02,1506,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-11-09,1506,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-11-16,1497,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-11-23,1497,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-11-30,1498,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-12-07,1498,match-1,2026-12-21
+Sporting de Gijón,sporting-gijon,Segunda,segunda,2026-12-14,1504,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-08-10,1457,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-08-17,1462,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-08-24,1458,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-08-31,1460,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-09-07,1467,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-09-14,1459,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-09-21,1457,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-10-05,1452,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-10-12,1453,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-10-19,1456,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-11-02,1454,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-11-09,1460,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-11-16,1461,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-11-23,1450,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-11-30,1450,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-12-07,1458,match-1,2026-12-21
+Tenerife,tenerife,Segunda,segunda,2026-12-14,1458,match-1,2026-12-21
